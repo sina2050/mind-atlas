@@ -1,0 +1,1802 @@
+{
+  "pe-d1": {
+    "p": "Interpersonalna inteligencija, u ovom atlasu, jest:",
+    "c": [
+      "Vještina čitanja namjere, afekta i statusa, pa odgovor rečenicom koja odradi posao",
+      "Biti pričljiv",
+      "Visok rezultat na ugodnosti",
+      "Uvijek čuvati mir"
+    ],
+    "e": "Vještina pod vremenskim pritiskom, ne rezultat osobnosti. Ispit je sljedeća rečenica."
+  },
+  "pe-d2": {
+    "p": "Teorija uma, ovdje, znači:",
+    "c": [
+      "Dijeliti svaki osjećaj",
+      "Predstaviti da druga osoba može držati lažan ili drukčiji model",
+      "Pristajati da te vole",
+      "Nazvati neslaganje manom osobnosti"
+    ],
+    "e": "Mogu biti u krivu. I dalje moraš govoriti modelu koji stvarno imaju."
+  },
+  "pe-d3": {
+    "p": "Obraz, u ovoj stazi, jest:",
+    "c": [
+      "Trajanje kontakta očima",
+      "Koliko često se smiješe",
+      "Javna tvrdnja o kompetenciji u ulozi za koju su plaćeni",
+      "Fotografija na iskaznici"
+    ],
+    "e": "Oduzmi tu tvrdnju pred javnošću i borit će se prljavo. To je obraz."
+  },
+  "pe-d4": {
+    "p": "Neprijateljska rečenica prvo se čita kao:",
+    "c": [
+      "Rječnički spor",
+      "Dokaz lošeg karaktera",
+      "Zahtjev da se specifikacija odbaci",
+      "Površinski predmet koji sjedi na skrivenom ulogu"
+    ],
+    "e": "Izrečena pritužba često je zamjena. Imenuj ulog prije nego što raspravljaš predmet."
+  },
+  "pe-d5": {
+    "p": "Empatija, kako je ovaj atlas rabi, jest:",
+    "c": [
+      "Točno primanje tuđeg stanja, koje zatim smiješ upotrijebiti — ne stapanje s njim",
+      "Plakati na znak",
+      "Uvijek popustiti u stvari",
+      "Uskladiti se s njihovom glasnoćom"
+    ],
+    "e": "Vještina, ne topljenje. Možeš razumjeti bijes kojem se ne pridružuješ."
+  },
+  "pe-d6": {
+    "p": "Deeskalacija koja drži odgovornost znači:",
+    "c": [
+      "Odbaciti specifikaciju dok se ne nasmiješe",
+      "Spustiti žar dok posao i ime na njemu ostaju",
+      "Šutjeti dok soba ne zaboravi",
+      "Zamijeniti standard za mir"
+    ],
+    "e": "Obje polovice. Žar dolje, standard gore. Jedno bez drugoga drugi je potez."
+  },
+  "pe-d7": {
+    "p": "„Sljedeća rečenica, ne ljepši osjećaj” znači da:",
+    "c": [
+      "Prvo utješiš, a posao odložiš",
+      "Štitiš svako raspoloženje dok se specifikacija ne rastopi",
+      "U jednoj rečenici imenuješ ulog, standard i sljedeći potez",
+      "Čekaš da stigne pravi osjećaj"
+    ],
+    "e": "Osjećaj može doći poslije. Vježba je rečenica koja odradi oba posla."
+  },
+  "pe-d8": {
+    "p": "Kad se ton i riječi ne slažu, prvi potez jest:",
+    "c": [
+      "Objaviti da si uhvatio laž",
+      "Vjerovati samo prezentaciji",
+      "Zanemariti tijelo kao kazalište",
+      "Držanje uzeti kao drugi kanal — zatim ga provjeriti, ne mistificirati"
+    ],
+    "e": "Curenje je trag, ne presuda. I dalje treba provjeriti."
+  },
+  "pe-d9": {
+    "p": "Status u živoj sobi jest:",
+    "c": [
+      "Tko može izgubiti javnu kompetenciju bez puta natrag — to će braniti",
+      "Naziv radnog mjesta otisnut na dnevnom redu",
+      "Tko drži kliker",
+      "Tko govori prvi"
+    ],
+    "e": "Titula je kostim. Status je ono što se ne smije izgubiti pred svjedocima."
+  },
+  "pe-d10": {
+    "p": "„Uvijek me potkopavaš na stand-upu.” Ako raspravljaš koliko često, promašiš:",
+    "c": [
+      "Predviđeno trajanje sastanka",
+      "Obraz i rang pred grupom",
+      "Je li stand-up svakodnevan",
+      "Tko je rezervirao sobu"
+    ],
+    "e": "Javna ispravka prijeti rangu. Učestalost je mamac."
+  },
+  "pe-d11": {
+    "p": "Dvije službene priče koje ne mogu obje biti istinite. Prvo:",
+    "c": [
+      "Izabrati pobjednika u deset sekundi",
+      "Otići dok se ne umore",
+      "Staviti svaku priču na stol kao priču, još je ne ocjenjujući",
+      "Ismijati obje"
+    ],
+    "e": "Presuda prva i jedna je strana već ponižena; činjenice se sakriju."
+  },
+  "pe-d12": {
+    "p": "Temporoparijetalni spoj je ovdje naveden jer prati:",
+    "c": [
+      "Boju kose",
+      "Položaj prsta",
+      "Visinu pjesme",
+      "Zauzimanje perspektive / teoriju uma"
+    ],
+    "e": "TPJ je u ovom poglavlju čvorište teorije uma, ne osjetilna igračka."
+  },
+  "pe-d13": {
+    "p": "Zrcalni sustavi, kako se ovdje rabe, daju:",
+    "c": [
+      "Brzu tjelesnu procjenu što drugi radi — ne sudsku presudu",
+      "Dokaz namjere koji smiješ objaviti",
+      "Dijagnozu koju treba izgovoriti naglas",
+      "Dopuštenje da optužiš"
+    ],
+    "e": "Procjena, pa provjera. Zrcalo nije čitanje misli."
+  },
+  "pe-d14": {
+    "p": "Medijalni prefrontalni korteks je na ovom popisu jer pomaže da:",
+    "c": [
+      "Pomakneš stopalo",
+      "Držiš da je tuđi um tuđi",
+      "Spremiš melodiju",
+      "Vidiš rubove"
+    ],
+    "e": "Model drugoga. Ne motorika, ne visina tona."
+  },
+  "pe-d15": {
+    "p": "Posao amigdale u ovom poglavlju jest:",
+    "c": [
+      "Sintaksa pritužbe",
+      "Metar govora",
+      "Označavanje istaknutosti i prijetnje da primijetiš ulog",
+      "Slovkanje imena"
+    ],
+    "e": "Oznaka prijetnje, ne politika. Rečenicu i dalje biraš ti."
+  },
+  "pe-d16": {
+    "p": "„Čujem te”, dobro uporabljeno, jest:",
+    "c": [
+      "Medicinska tvrdnja o sluhu",
+      "Slaganje sa sadržajem",
+      "Potpuni ustupak činjenica",
+      "Primanje osobe bez da se tvrdnja još ustupi"
+    ],
+    "e": "Potvrda primitka, ne predaja. Sljedeće je potroši na bit."
+  },
+  "pe-d17": {
+    "p": "Odgovornost bez žara zvuči ovako:",
+    "c": [
+      "Brojka je i dalje kriva. Ispravit ćemo je, i nećemo to raditi kao kazalište",
+      "Kako god hoćeš",
+      "Idiot si",
+      "Brojke više nikad nećemo spominjati"
+    ],
+    "e": "Posao ostaje. Uvreda odlazi."
+  },
+  "pe-d18": {
+    "p": "Mlađi suradnik koji istinitu brojku stavlja nasuprot direktoru treba:",
+    "c": [
+      "Reći „u krivu si, očito”",
+      "Izvesti spor na listove i zatražiti usklađivanje — ponuditi svijet u kojem nitko nije glup",
+      "Šutjeti i prepustiti odboru da odluči na laži",
+      "Čekati dok osoba ne ode iz tvrtke"
+    ],
+    "e": "Artefakti smiju biti krivi pred javnošću. Ljudi ne smiju. Upotrijebi artefakt."
+  },
+  "pe-d19": {
+    "p": "Skriveni ulog naspram izrečene pritužbe:",
+    "c": [
+      "Uvijek su isto",
+      "Pritužba je uvijek laž",
+      "Izrečeni predmet često je zamjena za obraz, odgovornost za štetu ili rang",
+      "Treba zanemariti oboje"
+    ],
+    "e": "Imenuj zamjenu. Zatim se vrati na predmet sa standardom netaknutim."
+  },
+  "pe-d20": {
+    "p": "Koja rečenica predaje standard?",
+    "c": [
+      "I dalje ću to ispraviti — nasamo, danas",
+      "Specifikacija i dalje traži X; označi promašaje",
+      "Upiši praznine u registar koji moraju voditi",
+      "Dobro, uvijek si u pravu"
+    ],
+    "e": "Mir kupljen specifikacijom uči sobu da žar piše posao."
+  },
+  "pe-d21": {
+    "p": "Koja rečenica gazi status i diže žar?",
+    "c": [
+      "Smiri se i potpiši. Sabotaža je velika riječ",
+      "Pokaži mi tri puta koji se ne smiju preskočiti",
+      "Neće te se tražiti da staviš ime na skriveni rizik",
+      "Stavi praznine u registar koji vode izvršni"
+    ],
+    "e": "Borba oko riječi i zahtjev za potpisom gaženje su statusa."
+  },
+  "pe-d22": {
+    "p": "„U redu”, stisnuta čeljust. Sljedeća rečenica:",
+    "c": [
+      "Upiši „u redu” u zapisnik i odi",
+      "„U redu” može značiti da si pristao, ili „dosta mi je borbe u ovoj sobi” — što od toga?",
+      "Preglasati ih",
+      "Dodati im posla na tanjur"
+    ],
+    "e": "Imenuj račvanje. Ne uzimaj jeftino „u redu”."
+  },
+  "pe-d23": {
+    "p": "Neverbalno čitanje padne kad:",
+    "c": [
+      "Primijetiš sukob kanala",
+      "Postaviš čisto pitanje",
+      "Mikroizraz uzmeš kao presudu i objaviš „uhvatio sam te”",
+      "Sukob držiš kao trag"
+    ],
+    "e": "Optužba zaključava obraz. Pitanje im daje da se pomaknu."
+  },
+  "pe-d24": {
+    "p": "Pregovaračka rečenica u ovom atlasu mora:",
+    "c": [
+      "Raspodijeliti svaku razliku napola",
+      "Nagraditi najglasnijega",
+      "Zaštititi svaki osjećaj po cijenu posla",
+      "Dati oboma obrazima mjesto na kojem mogu stajati, a da ne pojede standard"
+    ],
+    "e": "Obraz plus posao. Dijeljenje razlike napola može darovati specifikaciju."
+  },
+  "pe-d25": {
+    "p": "Ova se vještina trenira:",
+    "c": [
+      "Uvježbavanjem sljedeće rečenice pod vremenskim pritiskom",
+      "Čekanjem da se rodiš ekstravertiran",
+      "Izbjegavanjem sukoba zauvijek",
+      "Pamćenjem oznaka osobnosti"
+    ],
+    "e": "Diplomati se, dijelom, stvaraju uvježbavanjem."
+  },
+  "pe-d26": {
+    "p": "„Neću potpisati.” Prvo skriveno čitanje:",
+    "c": [
+      "Mrze testere",
+      "Njihovo ime upravo će pokriti neuspjeh koji već vide",
+      "Žele dulji ručak",
+      "Zaboravili su što je test"
+    ],
+    "e": "„Neću potpisati” je samozaštita. Tako je i čitaj."
+  },
+  "pe-d27": {
+    "p": "Da bi potvrdio legitimni ulog:",
+    "c": [
+      "Priznaš uvredu kao nalaz",
+      "Odbaciš specifikaciju da se osjete viđenima",
+      "Imenuješ prijetnju (ugled, odgovornost za štetu, rang) a da ne ustupiš imenicu-mamac",
+      "Preuzmeš krivnju na sebe"
+    ],
+    "e": "Zaštiti ulog ako je stvaran. Ne kupuj pridjev."
+  },
+  "pe-d28": {
+    "p": "Odbiti mamac površinskog spora znači:",
+    "c": [
+      "Nikad se ne vratiti na QA, brojke ili specifikaciju",
+      "Prihvatiti „sabotažu” u zapisnik",
+      "Parničiti svaki pridjev prije ijednog puta",
+      "Preskočiti borbu oko imenice i odgovoriti na odgovornost za štetu"
+    ],
+    "e": "Imenica je mamac. Glagol koji im treba jest zaštita imena."
+  },
+  "pe-d29": {
+    "p": "Ono što osoba pred sobom ne smije izgubiti jest:",
+    "c": [
+      "Javna tvrdnja da može raditi ovaj posao",
+      "Tko je kliknuo na sljedeći slajd",
+      "Duljina naziva radnog mjesta",
+      "Je li govorio prvi"
+    ],
+    "e": "Obraz je ta tvrdnja. Oduzmi je i neće čuti predmet."
+  },
+  "pe-d30": {
+    "p": "Radno pravilo ove staze:",
+    "c": [
+      "Uvijek prvo raspravljati površinski predmet",
+      "Zaštititi legitimni ulog, zatim se vratiti na predmet sa standardom netaknutim",
+      "Zamijeniti specifikaciju za tihu sobu",
+      "Prepustiti najglasnijoj osobi zapisnik"
+    ],
+    "e": "Ulog, zatim predmet, standard netaknut. To je vježba."
+  },
+  "pe-t1": {
+    "p": "Što je interpersonalna inteligencija kako je ovaj atlas rabi?",
+    "c": [
+      "Sljedeća rečenica koja pročita ulog i drži standard",
+      "Govoriti više od drugih",
+      "Nikad se ne suprotstaviti",
+      "Dobiti svaki spor"
+    ],
+    "e": "Analiza i prijenos, ne čavrljanje ni pobjeda."
+  },
+  "pe-t2": {
+    "p": "Netko vjeruje laž o tvojoj namjeri. Teorija uma kaže da:",
+    "c": [
+      "Svoju namjeru ponoviš glasnije",
+      "Govoriš modelu koji imaju, pa ponudiš provjerljivu ispravku",
+      "Odustaneš od stvari",
+      "Prvo ih nazoveš lažljivcima"
+    ],
+    "e": "Odgovaraš modelu koji stvarno vrte, pa mu daš provjeru."
+  },
+  "pe-t3": {
+    "p": "Javna ispravka opasna je ponajprije jer prijeti:",
+    "c": [
+      "Zidnom satu",
+      "Broju stranica dnevnog reda",
+      "Obrazu — kompetenciji na oku pred svjedocima",
+      "Tko je tipkao dokument"
+    ],
+    "e": "Publika je oružje. Rang je ono što se reže."
+  },
+  "pe-t4": {
+    "p": "„Ovaj proces je pokvaren i izgledam budalasto dok ga slijedim.” Skriveni ulog jest:",
+    "c": [
+      "Teorija humora",
+      "Font",
+      "Postoje li procesi",
+      "Rang i protraćena kompetencija — izgledaju budalasto na pokvarenom putu"
+    ],
+    "e": "Brane javnu tvrdnju o kompetenciji, ne dijagram toka."
+  },
+  "pe-t5": {
+    "p": "Što je empatija bez stapanja?",
+    "c": [
+      "Vidim da štitiš svoje ime. Izdanje i dalje traži da se imenuju tri puta",
+      "Osjećam točno ono što ti osjećaš, pa specifikacija može čekati",
+      "Uskladit ću se s tvojom glasnoćom dok ne staneš",
+      "Slažem se, samo da me voliš"
+    ],
+    "e": "Primanje, pa standard. Stapanje odbaci drugu polovicu."
+  },
+  "pe-t6": {
+    "p": "Koji je par deeskalacija plus odgovornost?",
+    "c": [
+      "Žao mi je što se tako osjećaš; preskočit ćemo provjeru",
+      "Neću te ispravljati pred sobom. Pogrešku ću i dalje ispraviti danas, nasamo",
+      "Preosjetljiv si",
+      "Nikad ne provjeravajmo"
+    ],
+    "e": "Obraz vraćen, posao zadržan. To su oba posla."
+  },
+  "pe-t7": {
+    "p": "Ljepši osjećaj bez sljedećeg poteza promašaj je jer:",
+    "c": [
+      "Osjećaji su lažni",
+      "Potezi su nepristojni",
+      "Vježba je rečenica koja miče posao, ne sam popravak raspoloženja",
+      "Šutnja je uvijek bolja"
+    ],
+    "e": "Raspoloženje bez vlasnika i roka nije vještina."
+  },
+  "pe-t8": {
+    "p": "Riječi kažu „dobro sam”. Ramena gore, čeljust stisnuta. Ti:",
+    "c": [
+      "Zapišeš „dobro” i zatvoriš",
+      "Zanemariš tijelo",
+      "Kažeš „lažeš”",
+      "Postaviš čisto pitanje koje imenuje račvanje, bez zamke"
+    ],
+    "e": "Sukob kanala: pitaj, ne vodi postupak."
+  },
+  "pe-t9": {
+    "p": "Nizak status, a točna brojka. Najgori potez:",
+    "c": [
+      "Javni dvoboj koji tjera na priznanje",
+      "Staviti oba lista na stol i zatražiti usklađivanje",
+      "Pričekati isti dan privatni termin ako je rang jedini problem",
+      "Zatražiti usklađivanje nakon slajda"
+    ],
+    "e": "Priznanje pred svjedocima egzekucija je statusa. Upotrijebi artefakt."
+  },
+  "pe-t10": {
+    "p": "Medijator čuje dvije priče. Ocijeniti jednu istinitom u prvoj minuti:",
+    "c": [
+      "Uvijek štedi vrijeme",
+      "Ponižava jednu stranu pa činjenice odu u podzemlje",
+      "Dokazuje hrabrost",
+      "Pravednost to traži"
+    ],
+    "e": "Brza presuda troši obraz. Gubitnička priča se sakrije."
+  },
+  "pe-t11": {
+    "p": "Zauzimanje perspektive najbliže je:",
+    "c": [
+      "Oponašanju naglaska",
+      "Usklađivanju glasnoće",
+      "Držanju njihovog modela dovoljno dugo da mu se odgovori",
+      "Slağanju"
+    ],
+    "e": "Drži, pa odgovori. Usklađivanje i slaganje drugi su potezi."
+  },
+  "pe-t12": {
+    "p": "Amigdala označi prijetnju. Tvoj je posao zatim:",
+    "c": [
+      "Poslušati oznaku i napasti",
+      "Poslušati oznaku i slediti se",
+      "Poslušati oznaku i odbaciti specifikaciju",
+      "Primijetiti oznaku i ipak izabrati rečenicu koja drži oba posla"
+    ],
+    "e": "Oznaka je informacija. Rečenica je vještina."
+  },
+  "pe-t13": {
+    "p": "„Bilježimo vaše primjedbe.” U najboljem slučaju to je:",
+    "c": [
+      "Potvrda primitka koja kupuje vrijeme — koje zatim moraš potrošiti na bit",
+      "Predaja",
+      "Konačna nagodba",
+      "Vježba izgovora"
+    ],
+    "e": "Nepotrošena, potvrda primitka postane uvreda."
+  },
+  "pe-t14": {
+    "p": "Koja sljedeća rečenica drži promašenu brojku pod odgovornošću?",
+    "c": [
+      "Brojke su osjećaji",
+      "Slajd je kriv. Točna brojka u sljedećih deset minuta, ime na ispravci",
+      "Nemojmo ispravljati, da poštedimo sram",
+      "Tko je ovo napravio, leti van"
+    ],
+    "e": "Ispravka, ime, rok. Bez progona, bez magle."
+  },
+  "pe-t15": {
+    "p": "Sarkazam nakon otkazivanja, prvo čitanje:",
+    "c": [
+      "Nikad ih nije bilo briga",
+      "Žele povišicu",
+      "Oklop nad gubitkom koji još ne smije biti služben",
+      "Dokaz nekompetencije"
+    ],
+    "e": "Prvo čitaj oklop. Okrutnost i dalje smiješ odbiti."
+  },
+  "pe-t16": {
+    "p": "Složiti se s nasilnikom da se sačuva mir uči sobu:",
+    "c": [
+      "Preciznosti",
+      "Boljim testovima",
+      "Dobroti kao jedinoj politici",
+      "Da žar piše specifikaciju"
+    ],
+    "e": "Publika uči fiziku koju pokažeš."
+  },
+  "pe-t17": {
+    "p": "Najbolji prvi odgovor na „Uprava nas sabotira”:",
+    "c": [
+      "Tvoj potpis je tvoj ugled. Nećeš pokriti skrivenu prazninu. Imenuj tri puta koji se ne smiju preskočiti",
+      "Sabotaža je pravni termin; povuci to",
+      "Smiri se",
+      "Onda dobivaš otkaz"
+    ],
+    "e": "Zaštiti ime, zadrži putove, preskoči borbu oko imenice."
+  },
+  "pe-t18": {
+    "p": "Nasamo ispravka nakon javne pogreške treba biti:",
+    "c": [
+      "Sljedeće godine",
+      "Uskoro, konkretno, i po istom standardu koji bi primijenio na bilo koga drugoga",
+      "Nikad",
+      "Na javnom kanalu da se izjednači račun"
+    ],
+    "e": "Odgoda je politika. Javnost je kazalište. Nasamo + uskoro + jednako."
+  },
+  "pe-t19": {
+    "p": "Dva odjela trebaju jedan drugoga kao zlikovca. Pitaj:",
+    "c": [
+      "Tko je zao?",
+      "Tko viče?",
+      "Što bi svatko izgubio, iznutra, da drugi nije kriv?",
+      "Možemo li spojiti logotipe?"
+    ],
+    "e": "Svađa često nosi teret. Pitaj što drži."
+  },
+  "pe-t20": {
+    "p": "Imenovati zajedničko treće ograničenje (rok, regulator) pomaže kad:",
+    "c": [
+      "To je zgodna laž",
+      "Treba ti osoba kao žrtveni jarac",
+      "Puniš eter",
+      "Dovoljno je istinito da oba obraza mogu na njemu stajati a da ne pojedu svoju priču cijelu"
+    ],
+    "e": "Stvarno treće ograničenje može držati oba obraza. Lažno se poslije sruši."
+  },
+  "pe-t21": {
+    "p": "„Prestani dramatizirati” padne jer:",
+    "c": [
+      "Napada obraz i odbaci priliku da se zadrži standard",
+      "Ima dvije riječi",
+      "Rabi pridjev",
+      "Potpuna je rečenica"
+    ],
+    "e": "Prezir potroši obraz koji ti je trebao da zadržiš posao."
+  },
+  "pe-t22": {
+    "p": "Šutnja zauvijek kao odgovor:",
+    "c": [
+      "Drži standard",
+      "Odbaci i odnos i ispravku",
+      "Odrasli je potez",
+      "Štiti specifikaciju"
+    ],
+    "e": "Nema rečenice, nema standarda, nema popravka."
+  },
+  "pe-t23": {
+    "p": "„Vratimo se na to nekad” padne jer:",
+    "c": [
+      "Pristojno je",
+      "Rabi „mi”",
+      "Ne imenuje rok, ni vlasnika, ni standard",
+      "Kratko je"
+    ],
+    "e": "Magla nije deeskalacija. To je izostala sljedeća rečenica."
+  },
+  "pe-t24": {
+    "p": "Što je strukturirani zaključak, ne čitanje misli?",
+    "c": [
+      "Znam što stvarno misliš",
+      "Tvoj tip to uvijek radi",
+      "Vidim ti djetinjstvo",
+      "Riječi i držanje se sukobljavaju; pitam, ne objavljujem motiv"
+    ],
+    "e": "Zaključak pod vremenskim pritiskom, provjeren. Ne presuda."
+  },
+  "pe-t25": {
+    "p": "Upijati svaku krivnju da se sačuva mir uči organizaciju da:",
+    "c": [
+      "Skriva rizik na osobi koja uvijek kaže „moja krivnja”",
+      "Poboljša QA bez poticaja",
+      "Jasno imenuje vlasnike",
+      "Podigne standard"
+    ],
+    "e": "Upijanje je skrivena stavka osiguranja. Ljudi je iscrpe do kraja."
+  },
+  "pe-t26": {
+    "p": "Cijena javnog dvoboja oko brojke jest:",
+    "c": [
+      "Automatski bolji podatci",
+      "Jedna osoba mora biti glupa pred sobom, pa će braniti radije nego pogledati",
+      "Brži sastanci",
+      "Jasniji zapisnik"
+    ],
+    "e": "Učini osobu pogreškom i ne može si priuštiti da je vidi."
+  },
+  "pe-t27": {
+    "p": "Diplomat radi posao kad:",
+    "c": [
+      "Dobije pridjev",
+      "Drži sve nasmijanima i odbaci papir",
+      "Spusti žar i ipak stavi preostali rizik na imenovanog vlasnika",
+      "Govori zadnji"
+    ],
+    "e": "Temperatura dolje, vlasnik i dalje na stranici."
+  },
+  "pe-t28": {
+    "p": "Koja je rečenica ljepši osjećaj, a standarda nema?",
+    "c": [
+      "Specifikacija i dalje traži X; označimo promašaje",
+      "Ispravit ću nasamo danas",
+      "Točna brojka za deset minuta, ime na njoj",
+      "Nemojmo nikoga sramotiti, pa nemojmo ni ispravljati"
+    ],
+    "e": "Dostojanstvo bez ispravke je magla. Magla nije vještina."
+  },
+  "pe-t29": {
+    "p": "Čitanje namjere u ovoj stazi jest:",
+    "c": [
+      "Zaključak pod vremenskim pritiskom, provjeren pitanjem ili artefaktom",
+      "Mistički pristup",
+      "Uvijek optuživati",
+      "Uvijek vjerovati riječima"
+    ],
+    "e": "Strukturirani zaključak. Provjeri ga."
+  },
+  "pe-t30": {
+    "p": "Znaš da je rečenica deeskalacije sjela kad:",
+    "c": [
+      "Dugo se ispričavaju",
+      "Žar padne, a standard je i dalje na stolu s vlasnikom",
+      "Specifikacije nema",
+      "Ti si govorio najdulje"
+    ],
+    "e": "Oba posla vidljiva: niži žar, standard netaknut."
+  },
+  "pf-d1": {
+    "p": "„Uvijek me potkopavaš na stand-upu.” Skriveni ulog obično jest:",
+    "c": [
+      "Obraz i status pred grupom — ne termin u kalendaru",
+      "Rječničko značenje riječi „uvijek”",
+      "Kava",
+      "Wi-fi"
+    ],
+    "e": "Javna ispravka prijeti rangu. Raspravljaj kalendar i promašiš prijetnju."
+  },
+  "pf-d2": {
+    "p": "Koji odgovor deeskalira i drži standard?",
+    "c": [
+      "„Prestani dramatizirati.”",
+      "„Neću te ispravljati pred sobom. Pogrešku ću i dalje ispraviti — nasamo, danas.”",
+      "„Dobro, uvijek si u pravu.”",
+      "Šutnja zauvijek."
+    ],
+    "e": "Vraćaš obraz i zadržavaš posao. Samo isprika ili samo prezir svaki odbaci jednu polovicu."
+  },
+  "pf-d3": {
+    "p": "Teorija uma jest:",
+    "c": [
+      "Čitanje iz taloga čaja",
+      "Slağanje sa svima",
+      "Predstaviti da druga osoba ima drukčiji model svijeta",
+      "IQ u krinki"
+    ],
+    "e": "Mogu vjerovati nešto lažno. Tom uvjerenju i dalje možeš govoriti."
+  },
+  "pf-d4": {
+    "p": "Kad se riječi i držanje ne slažu, prvo čitanje jest:",
+    "c": [
+      "Uvijek vjerovati prezentaciji",
+      "Zanemariti osobu",
+      "Vikati",
+      "Tijelo uzeti kao drugi kanal — zatim ga provjeriti, ne mistificirati"
+    ],
+    "e": "Curenje je trag, ne presuda. I dalje treba provjeriti."
+  },
+  "pf-d5": {
+    "p": "Mlađi suradnik mora ispraviti direktorovu brojku na sastanku. Oblik koji spašava obraz jest:",
+    "c": [
+      "„Možda imam prošlotjednu inačicu — moj list pokazuje 14%, ne 40%. Možemo li uskladiti nakon ovog slajda?”",
+      "„U krivu si, očito.”",
+      "Ne reći ništa i prepustiti odboru da odluči na laži",
+      "Šala o direktorovim godinama"
+    ],
+    "e": "Ponudi mogući svijet u kojem nitko nije glup, i ipak stavi brojku na stol."
+  },
+  "pf-d6": {
+    "p": "Empatija u ovom atlasu jest:",
+    "c": [
+      "Plakati na znak",
+      "Točno primanje tuđeg stanja, koje zatim smiješ upotrijebiti — ne stapanje s njim",
+      "Uvijek popuštati",
+      "Tip osobnosti koji se ne može trenirati"
+    ],
+    "e": "Vještina, ne topljenje. Možeš razumjeti bijes kojem se ne pridružuješ."
+  },
+  "pf-d7": {
+    "p": "Šala na sastanku naciljana u nečiju kompetenciju. Interpersonalna cijena jest:",
+    "c": [
+      "Samo sat",
+      "Samo glasnoća",
+      "Prijetnja rangu u ruhu lakoumnosti — obraz je i dalje ulog",
+      "Samo predložak slajda"
+    ],
+    "e": "Lakoumnost ne poništava publiku. Rang se ipak pomaknuo."
+  },
+  "pf-d8": {
+    "p": "Treba ti „ne” od kolege koji ne smije ispasti slab. Oblik je:",
+    "c": [
+      "Ne, i budala si",
+      "Šutnja dok to sami ne zaključe",
+      "Javno rangiranje njihova zahtjeva",
+      "Ovaj tjedan to ne mogu preuzeti; evo tko može"
+    ],
+    "e": "Odbijanje plus put. To čuva obraz i ipak kaže ne."
+  },
+  "pf-d9": {
+    "p": "Skriveni ulog pod „Ovaj pregled je lov na vještice”:",
+    "c": [
+      "Očekuju da će pregled pred javnošću skinuti kompetenciju, ne naći činjenice",
+      "Mrze sve preglede kao kategoriju",
+      "Zaboravili su dnevni red",
+      "Žele dulji termin"
+    ],
+    "e": "Lov na vještice imenuje egzekuciju obraza. Odgovori na format i ulog, ne na folklornu imenicu."
+  },
+  "pf-d10": {
+    "p": "Deeskalacija koja drži prag zapošljavanja:",
+    "c": [
+      "Preskočit ćemo provjere referenci da se smire",
+      "Prag je i dalje X. Možemo promijeniti vrijeme razgovora, ne prag",
+      "Zaposliti da se žar ugasi",
+      "Raspravljati njihov ton dvadeset minuta"
+    ],
+    "e": "Ton i rok smiju se pomaknuti. Prag ne."
+  },
+  "pf-d11": {
+    "p": "Dvije službene kronologije istog ispada. Prvi medijacijski potez:",
+    "c": [
+      "Proglasiti jednu kronologiju istinitom",
+      "Spojiti timove danas",
+      "Zapisati obje kronologije kao tvrdnje s vlasnicima i zajedničkom cijenom svađe",
+      "Uzeti inačicu autora višeg ranga"
+    ],
+    "e": "Priče na stolu, cijena imenovana, pobjednika još nema."
+  },
+  "pf-d12": {
+    "p": "Spašavanje obraza za propušteni rok koji se i dalje ne da sakriti:",
+    "c": [
+      "Glumiti da je stigao",
+      "Okriviti šutljivog mlađeg",
+      "Ismijati kalendar",
+      "Datum se pomaknuo. Evo novog roka i tko vodi proklizavanje — rečeno bez presude o karakteru"
+    ],
+    "e": "Činjenica, rok, vlasnik. Bez igre karakterom."
+  },
+  "pf-d13": {
+    "p": "Koje pitanje ispituje teoriju uma u sobi?",
+    "c": [
+      "Koji model moje namjere vrte, i što bi ga opovrgnulo?",
+      "Koliko glasan trebam biti?",
+      "Tko ima titulu?",
+      "Koje je boje prezentacija?"
+    ],
+    "e": "Tuđi model plus provjera. To je teorija uma kao operacija."
+  },
+  "pf-d14": {
+    "p": "Držanje zatvoreno, riječi otvorene. Ne:",
+    "c": [
+      "Pitaš što ovdje znači „da”",
+      "Objaviš „tijelo kaže ne, dakle lažeš”",
+      "Ponudiš privatni kanal",
+      "Ponoviš odluku i mogućnost izlaska"
+    ],
+    "e": "Zamka zaključava obraz. Pitaj ili ponudi kanal."
+  },
+  "pf-d15": {
+    "p": "Empatija uporabljena kao stapanje izgleda ovako:",
+    "c": [
+      "Točno primanje, pa standard",
+      "Potvrda primitka plus rok",
+      "Pridružiti se bijesu tako potpuno da specifikacija postane neobvezna",
+      "Imenovati ulog a da se uvreda ne ustupi"
+    ],
+    "e": "Stapanje daruje posao. Primanje ne mora."
+  },
+  "pf-d16": {
+    "p": "Potez statusa: ispraviti kolegu preko šefa. Uobičajeni ulog za kolegu jest:",
+    "c": [
+      "Font poruke",
+      "Vremenska zona sastanka",
+      "Duljina niza",
+      "Javni dokaz da im se ne može vjerovati da čuju ispravku izravno"
+    ],
+    "e": "Publika je bila poanta. Obraz, ne usmjeravanje informacije."
+  },
+  "pf-d17": {
+    "p": "Sljedeća rečenica nakon „Nitko ne poštuje moju funkciju”:",
+    "c": [
+      "Poštovanje ovdje je stvarni veto ili stvarni unos — pokaži mi zadnje tri odluke u kojima se tvoj unos mogao preskočiti, i na sljedeću ćemo staviti vrata",
+      "Ljudi su grozni",
+      "Poštuju te; opusti se",
+      "Dodajmo slajd o vrijednostima"
+    ],
+    "e": "Pretvori tvrdnju-osjećaj u artefakt i vrata. To je posao."
+  },
+  "pf-d18": {
+    "p": "Medijacija: priča jedne strane nosi teret njihovog proračuna. Ti:",
+    "c": [
+      "Raspršiš je pred javnošću prvog dana",
+      "Daš da se priča izrekne kao priča, pa pitaš koju stavku proračuna drži — nasamo ako treba",
+      "Zanemariš proračun kao nešto prljavo",
+      "Izabereš jeftiniju priču"
+    ],
+    "e": "Pitaj što priča plaća prije nego što je srušiš."
+  },
+  "pf-d19": {
+    "p": "Neprijateljski: „HR ih pokriva.” Skriveno:",
+    "c": [
+      "HR kao imenica za parnicu",
+      "PDF politike za citat",
+      "Strah da će postupak oprati prijetnju obrazu koju ne mogu podnijeti",
+      "Tlocrt zgrade"
+    ],
+    "e": "Postupak-kao-pranje ulog je. Odgovori na put, ne na ime odjela."
+  },
+  "pf-d20": {
+    "p": "Držati odgovornost za propušteni SLA bez kazališta:",
+    "c": [
+      "Očito si podbacio",
+      "SLA-ove sad preskačemo",
+      "Prvo osjećaji, brojke nikad",
+      "SLA je propušten. Vlasnik, praznina, rok oporavka — bez igre karakterom"
+    ],
+    "e": "Promašaj, vlasnik, rok. To je odgovornost."
+  },
+  "pf-d21": {
+    "p": "Što nije teorija uma?",
+    "c": [
+      "Projicirati vlastiti model i nazvati ga njihovim",
+      "Pitati što vide sa svoje stolice",
+      "Provjeriti uvjerenje za koje misliš da ga drže",
+      "Dopustiti da mogu biti u krivu"
+    ],
+    "e": "Projekcija je tvoj model s njihovim imenom. Teorija uma je tuđi model."
+  },
+  "pf-d22": {
+    "p": "Voditelj nekoga šalom spusti na stand-upu. Tvoja nasamo rečenica voditelju:",
+    "c": [
+      "Nastavi, to veže tim",
+      "Soba je čula potez ranga. Ako je posao bio kriv, ispravi posao bez publike",
+      "Mogu to podnijeti",
+      "Radi to češće"
+    ],
+    "e": "Imenuj potez ranga. Vrati ispravku na posao."
+  },
+  "pf-d23": {
+    "p": "Dvije proizvodne priče: „korisnici žele brzinu” naspram „korisnici žele sigurnost”. Medijator:",
+    "c": [
+      "Izaberi brzinu",
+      "Izaberi sigurnost",
+      "Stavi obje kao provjerljive tvrdnje s istim korisničkim dokazom na stolu, i imenuj zajedničku cijenu vjerske svađe",
+      "Prosječi to dvoje u slogan"
+    ],
+    "e": "Tvrdnje, dokaz, zajednička cijena. Ne natjecanje vjera."
+  },
+  "pf-d24": {
+    "p": "Deeskaliraj klijenta: „Lažeš o računu.”",
+    "c": [
+      "Lažeš.",
+      "Kako god.",
+      "Prijetnja.",
+      "Redak 4 u tvojoj zadnjoj poruci ne odgovara računu. Prođi ga sa mnom."
+    ],
+    "e": "Imenuj nesklad i sljedeći zajednički potez. To je sljedeća rečenica."
+  },
+  "pf-d25": {
+    "p": "Obraz i povratna informacija: uporabljiv oblik jest:",
+    "c": [
+      "Konkretno ponašanje, nasamo ako je rang u riziku, isti standard za svakoga u ulozi",
+      "Oznaka karaktera pred javnošću",
+      "Šala na njihov račun",
+      "Šutnja mjesecima"
+    ],
+    "e": "Ponašanje, publika, jednakost. Oznake karaktera žanju rang."
+  },
+  "pf-d26": {
+    "p": "„Gotov sam” u pregovoru često znači:",
+    "c": [
+      "Rječnik riječi gotov",
+      "Ne mogu izgubiti još obraza u ovom formatu — promijeni format ili rok, ne juri pridjev",
+      "Pravno su dali ostavku",
+      "Žele da sastanak traje dulje"
+    ],
+    "e": "Format je prijetnja. Promijeni format prije nego što juriš „gotov”."
+  },
+  "pf-d27": {
+    "p": "Amigdala plus neprijateljska imenica. Tvoj slijed:",
+    "c": [
+      "Borba oko imenice, pa ljudi",
+      "Slediti se dok ne stanu",
+      "Imenovati oznaku prijetnje, zaštititi legitimni ulog, staviti predmet na artefakt",
+      "Uskladiti se s njihovom glasnoćom"
+    ],
+    "e": "Oznaka, ulog, artefakt. Preskoči suđenje imenici."
+  },
+  "pf-d28": {
+    "p": "Čisto odbijanje koje čuva obraz:",
+    "c": [
+      "Ne, i krivo si me procijenio",
+      "Zanijemiti na zahtjev",
+      "Sarkastično da",
+      "Ne ovaj tjedan; evo osobe koja može, i kad mogu opet pogledati"
+    ],
+    "e": "Ne plus put plus rok. Obraz netaknut."
+  },
+  "pf-d29": {
+    "p": "Standard koji zadržiš nakon deeskalacije mora biti:",
+    "c": [
+      "Isti test koji bi primijenio da su bili mirni",
+      "Niži test, kao nagrada za žar",
+      "Što god viču",
+      "Skriven od zapisnika"
+    ],
+    "e": "Inače soba nauči da žar piše specifikaciju."
+  },
+  "pf-d30": {
+    "p": "Zapisnik nakon svađe treba zabilježiti:",
+    "c": [
+      "Tko je bio emotivan",
+      "Odluku, vlasnika, rok — ne roman krivnje",
+      "Svaki uporabljeni pridjev",
+      "Ništa, da se sačuva mir"
+    ],
+    "e": "Odluka, vlasnik, rok. Romani krivnje ponovno pale svađu."
+  },
+  "pf-t1": {
+    "p": "„Uprava sabotira QA i neću potpisati.” Skrivena prijetnja:",
+    "c": [
+      "Osobna odgovornost za štetu i ugled ako izdanje padne",
+      "Mrze testere",
+      "Žele dulji ručak",
+      "Zaboravili su riječ „test”"
+    ],
+    "e": "„Neću potpisati” je potez samozaštite. Tako ga i čitaj."
+  },
+  "pf-t2": {
+    "p": "Najgori prvi odgovor tom arhitektu:",
+    "c": [
+      "„Pokaži mi tri puta koji se ne smiju preskočiti. Tvoje ime neće pokriti skriveni rizik.”",
+      "„Sabotaža je velika riječ — smiri se i potpiši.”",
+      "„Zapišimo praznine u registar rizika koji izvršni moraju voditi.”",
+      "„Neće te se tražiti da staviš ime na skriveni rizik.”"
+    ],
+    "e": "Borba oko riječi i zahtjev za potpisom gaženje su statusa. Diže žar."
+  },
+  "pf-t3": {
+    "p": "Dvije službene priče koje ne mogu obje biti istinite. Prvi posao medijatora jest:",
+    "c": [
+      "Izabrati pobjednika u deset sekundi",
+      "Izaći iz sobe",
+      "Staviti svaku priču na stol kao priču, još je ne ocjenjujući, i imenovati zajedničku cijenu svađe",
+      "Šaliti se o objema"
+    ],
+    "e": "Ako prvo presudiš, jedna je strana već ponižena i činjenice se sakriju."
+  },
+  "pf-t4": {
+    "p": "Osoba pred javnošću ne smije izgubiti svoj:",
+    "c": [
+      "Olovku",
+      "Lijevu čarapu",
+      "Srednje ime",
+      "Tvrdnju o kompetenciji u ulozi za koju je plaćena"
+    ],
+    "e": "Obraz je javna tvrdnja „mogu raditi ovaj posao”. Oduzmi to i borit će se prljavo."
+  },
+  "pf-t5": {
+    "p": "Mikroizraz naspram sadržaja: korisno pravilo jest:",
+    "c": [
+      "Kad se sukobe, postavi čisto pitanje radije nego da objaviš „uhvatio sam te”",
+      "Sadržaj je uvijek laž",
+      "Nikad ne gledati lica",
+      "Uvijek optuživati"
+    ],
+    "e": "Optužba zaključava obraz. Pitanje im daje da se pomaknu."
+  },
+  "pf-t6": {
+    "p": "Koja rečenica drži odgovornost bez žara?",
+    "c": [
+      "„Kako god, radi što hoćeš.”",
+      "„Brojka je i dalje kriva. Ispravit ćemo je, i nećemo to raditi kao kazalište.”",
+      "„Idiote.”",
+      "„Nemojmo nikad spominjati brojke.”"
+    ],
+    "e": "Posao ostaje. Uvreda odlazi. To je cijeli trik."
+  },
+  "pf-t7": {
+    "p": "TPJ je u ovom poglavlju vezan uz:",
+    "c": [
+      "Propriocepciju nožnog prsta",
+      "Boju kose",
+      "Zauzimanje perspektive / teoriju uma",
+      "Visinu tona flaute"
+    ],
+    "e": "Temporoparijetalni spoj je čvorište teorije uma, ne flauta."
+  },
+  "pf-t8": {
+    "p": "Talac uljudnosti kaže „u redu” stisnute čeljusti. Sljedeći potez:",
+    "c": [
+      "Upiši „u redu” u zapisnik i odi",
+      "Govori glasnije",
+      "Dodijeli im još posla",
+      "„U redu” može značiti više stvari. Misliš li da si pristao, ili „dosta mi je borbe u ovoj sobi”?"
+    ],
+    "e": "Imenuj račvanje. Ne uzimaj jeftino „u redu”."
+  },
+  "pf-t9": {
+    "p": "„Ostavio si me na cjedilu u tom forumu.” Skriveno:",
+    "c": [
+      "Izgubili su obraz u sobi koja ih još može ozlijediti, i žele put koji ga vraća, ne samo lažnu ispriku",
+      "Mrze forume kao medij",
+      "Žele novo prijenosno računalo",
+      "Ne sviđa im se riječ forum"
+    ],
+    "e": "Javno ostavljanje je rana ranga. Vrati put; ne samo utješi."
+  },
+  "pf-t10": {
+    "p": "Najgora deeskalacija od četiri:",
+    "c": [
+      "Neću te ispravljati u sobi; i dalje ću to ispraviti danas",
+      "Smiri se — neprofesionalan si, a brojka stoji jer ja tako kažem",
+      "Stavimo oba lista na stol",
+      "Privatni termin u 14:00, isti standard"
+    ],
+    "e": "Policija tona plus moć je gaženje. Diže žar i ne čuva dostojanstvo."
+  },
+  "pf-t11": {
+    "p": "Dvije analize nakon ispada, dva zlikovca, jedan ispad. Prvo:",
+    "c": [
+      "Objaviti pobjednika",
+      "Otpustiti oba voditelja",
+      "Odvojiti priče od cijena: svaka priča kao priča, pa zajednički račun ispada",
+      "Čekati godinu"
+    ],
+    "e": "Prvo priče, zajednički račun imenovan. Pobjednici poslije."
+  },
+  "pf-t12": {
+    "p": "Direktor traži od mlađeg da „samo bude timski igrač” oko lažne brojke.",
+    "c": [
+      "Mlađi treba lagati",
+      "Mlađi treba dvoboj o karakteru",
+      "Mlađi treba na licu mjesta dati ostavku",
+      "Mlađi izvede spor na dva lista i zatraži usklađivanje, nudeći svijet bez idiota"
+    ],
+    "e": "Timski igrač je značka. Brojka i dalje mora živjeti."
+  },
+  "pf-t13": {
+    "p": "Sukob mikroizraza. Korisno sljedeće:",
+    "c": [
+      "Pitaj: „Jesmo li se složili, ili nam je dosta borbe u ovoj sobi?”",
+      "Reci „uhvatio sam taj cerek”",
+      "Zanemari i idi dalje kao da je potpisano",
+      "Podigni glas da se uskladiš"
+    ],
+    "e": "Imenuj račvanje. Ne vodi postupak protiv obraza."
+  },
+  "pf-t14": {
+    "p": "Empatija naspram politike:",
+    "c": [
+      "Empatija tjera politiku da se rastopi",
+      "Primanje njihova stanja, pa ista politika koju bi primijenio na bilo koga u ulozi",
+      "Preskoči politiku ako su uznemireni",
+      "Politika je uvijek okrutnost"
+    ],
+    "e": "Primanje, pa isti prag. To su oba posla."
+  },
+  "pf-t15": {
+    "p": "„Bilježimo” kao diplomatski glagol jest:",
+    "c": [
+      "Ustupak tvrdnje",
+      "Vježba izgovora",
+      "Potvrda primitka govornog čina bez obveze",
+      "Konačna nagodba"
+    ],
+    "e": "Primanje, ne slaganje. Zatim potroši vrijeme na bit."
+  },
+  "pf-t16": {
+    "p": "Zlikovac koji nosi teret. Dijagnostičko pitanje:",
+    "c": [
+      "Tko je zao?",
+      "Tko je glasniji?",
+      "Spojiti marke?",
+      "Što svaka strana gubi iznutra ako druga nije kriva?"
+    ],
+    "e": "Pitaj što zlikovac drži."
+  },
+  "pf-t17": {
+    "p": "Držati odgovornost za zakašnjelu isporuku:",
+    "c": [
+      "Isporučeno sa zakašnjenjem. Evo roka oporavka i imena na praznini. Bez progona, bez magle",
+      "Isporuke su osjećaji",
+      "Nikad nikoga ne imenovati",
+      "Izgnaj autora večeras"
+    ],
+    "e": "Zakašnjenje, rok, ime. Kazalište isključeno."
+  },
+  "pf-t18": {
+    "p": "Javna naspram nasamo ispravke:",
+    "c": [
+      "Uvijek javno, radi pravednosti",
+      "Stavi činjenicu na stol bez presude o karakteru; popravak ranga nasamo, uskoro, po istom standardu",
+      "Uvijek čekati godinu",
+      "Ispravljati na društvenim mrežama"
+    ],
+    "e": "Činjenica smije biti javna. Popravak ranga je nasamo. Prag ostaje jednak."
+  },
+  "pf-t19": {
+    "p": "Neprijateljska rečenica: „Pravna služba sve blokira.” Skriveno je često:",
+    "c": [
+      "Odvjetnici kao vrsta",
+      "Zgrada",
+      "Strah da će im datum isporuke umrijeti i da će ispasti u zakašnjenju — pravna služba je dostupni zlikovac",
+      "Font ugovora"
+    ],
+    "e": "Datum i obraz, ne pravna znanost. Odgovori na put datuma."
+  },
+  "pf-t20": {
+    "p": "Sljedeća rečenica, ne ljepši osjećaj:",
+    "c": [
+      "Čujem da je ovo teško",
+      "Žao mi je što se tako osjećaš",
+      "Udahimo i vratimo se tome jednom",
+      "Specifikacija i dalje traži X; označit ćemo svaki promašaj i popraviti te retke"
+    ],
+    "e": "Dostojanstvo plus test. Ne primirje sa specifikacijom."
+  },
+  "pf-t21": {
+    "p": "Teorija uma padne kad:",
+    "c": [
+      "Pretpostaviš da imaju tvoj model i tvoje poticaje",
+      "Pitaš što mogu vidjeti",
+      "Dopustiš da je neko njihovo uvjerenje lažno",
+      "Provjeriš zaključak prije nego što ga objaviš"
+    ],
+    "e": "Tvoj model s njihovim imenom nije teorija uma."
+  },
+  "pf-t22": {
+    "p": "Zahtjev „budi timski igrač” koji znači „sakrij brojku”:",
+    "c": [
+      "Kultura u najboljem izdanju",
+      "Zamka obraza i odgovornosti za štetu; odgovori na brojku, ne na značku",
+      "Mora se poslušati",
+      "Uvijek je ljubazan"
+    ],
+    "e": "Značke su mamac. Brojka je predmet."
+  },
+  "pf-t23": {
+    "p": "Medijator imenuje zajedničkog neprijatelja koji je lažan. Poslije:",
+    "c": [
+      "Drži zauvijek",
+      "Spasi tjedan bez cijene",
+      "Sruši se, i obje strane osjete da su igrane",
+      "Ponavljanjem postane istinit"
+    ],
+    "e": "Lažno treće ograničenje je zajam. Dospijeva."
+  },
+  "pf-t24": {
+    "p": "Što drži sigurnosnu provjeru nakon vike:",
+    "c": [
+      "Preskoči provjeru; uznemireni su",
+      "Viči natrag",
+      "Nazovi ih nesigurnom osobom",
+      "Provjera i dalje ide. Možemo promijeniti ton i publiku, ne provjeru"
+    ],
+    "e": "Publika i ton smiju se pomaknuti. Provjera ne."
+  },
+  "pf-t25": {
+    "p": "Oprez oko zrcalnog sustava:",
+    "c": [
+      "Brza tjelesna procjena, pa pitanje — ne uzimaj simulaciju kao dokaz",
+      "Simulacija je dokaz motiva",
+      "Nikad ne gledati tijela",
+      "Uvijek optužiti iz trzaja"
+    ],
+    "e": "Procjena, pa provjera. Simulacija nije presuda."
+  },
+  "pf-t26": {
+    "p": "„Odbijam biti zlikovac u tvojoj priči.” Koristan odgovor:",
+    "c": [
+      "Ti si zlikovac",
+      "Onda ćemo priču pisati kao artefakte i vlasnike, ne kao moralitet",
+      "Da, jesi",
+      "Nemojmo pisati ništa"
+    ],
+    "e": "Prijeđi s moraliteta na artefakte. Obraz može stajati; vlasnici ostaju."
+  },
+  "pf-t27": {
+    "p": "Ispravka koja traži žar (samo dok soba gleda) signalizira:",
+    "c": [
+      "Pedagogiju",
+      "Dobrotu",
+      "Žetvu statusa, ne standard",
+      "Učinkovitost"
+    ],
+    "e": "Publika je poanta. To je rang, ne prag."
+  },
+  "pf-t28": {
+    "p": "Najbolja uporaba stanke u neprijateljskom potezu:",
+    "c": [
+      "Naslagati još pridjeva",
+      "Otići zauvijek",
+      "Ismijati imenicu",
+      "Odvojiti ulog koji ćeš zaštititi od imenice koju nećeš parničiti"
+    ],
+    "e": "Stanka da se ulog odvoji od mamca. Onda govori."
+  },
+  "pf-t29": {
+    "p": "Ako odbaciš standard da utješiš, organizacija nauči:",
+    "c": [
+      "Žar je pisaljka specifikacije",
+      "Preciznost",
+      "Dobrotu kao jedino dobro",
+      "Ništa što će upotrijebiti"
+    ],
+    "e": "Pokazana fizika. Žar je napisao specifikaciju."
+  },
+  "pf-t30": {
+    "p": "Temeljni potez u jednoj rečenici:",
+    "c": [
+      "Raspravljati svaku površinsku imenicu",
+      "Zaštititi legitimni ulog, staviti preostali rizik na imenovanog vlasnika, vratiti se na predmet",
+      "Upiti svu krivnju",
+      "Zaštititi svaki osjećaj po bilo kojoj cijeni"
+    ],
+    "e": "Ulog, vlasnik, predmet. To je potez."
+  },
+  "pa-d1": {
+    "p": "Arhitekt je rekao „sabotaža”. Trebaš:",
+    "c": [
+      "Zanemariti imenicu i odgovoriti na odgovornost za štetu: potpis, registar rizika, tko vodi preostali rizik",
+      "Parničiti imenicu",
+      "Otpustiti ih",
+      "Ukinuti QA zauvijek"
+    ],
+    "e": "Imenica je mamac. Glagol koji im treba jest zaštita imena."
+  },
+  "pa-d2": {
+    "p": "Koja rečenica radi oba posla (obraz + standard)?",
+    "c": [
+      "„Potpiši ili idi.”",
+      "„Tvoj potpis je tvoj ugled. Neće te se tražiti da pokriješ skrivenu prazninu. Stavi tri puta koja se ne smiju preskočiti na jednu stranicu. Ako izvršni nastave, stranica pokazuje čiji je rizik.”",
+      "„Tako mi je žao zbog tebe.”",
+      "„Vratimo se na to nekad.”"
+    ],
+    "e": "Ugled imenovan, praznina imenovana, vlasnik imenovan. Bez zagrljaja, bez prijetnje."
+  },
+  "pa-d3": {
+    "p": "Zamka statusa: složiti se s nasilnikom da se sačuva mir. Cijena je:",
+    "c": [
+      "Nikakva",
+      "Bolje specifikacije",
+      "Ostatak sobe nauči da žar piše specifikaciju",
+      "Besplatna kava"
+    ],
+    "e": "Publika uči. Mir kupljen standardom uči krivu fiziku."
+  },
+  "pa-d4": {
+    "p": "Dva odjela svaki trebaju da drugi bude zlikovac. Dijagnostičko pitanje medijatora jest:",
+    "c": [
+      "„Tko je zao?”",
+      "„Možemo li spojiti logotipe?”",
+      "„Tko viče glasnije?”",
+      "„Što bi svatko izgubio, iznutra, da drugi nije kriv?”"
+    ],
+    "e": "Svađa je često priča koja nosi teret. Pitaj što drži."
+  },
+  "pa-d5": {
+    "p": "Čista nasamo ispravka nakon javne pogreške treba se dogoditi:",
+    "c": [
+      "Uskoro, konkretno, i po istom standardu koji bi primijenio na bilo koga drugoga",
+      "Sljedeće godine",
+      "Nikad, da se poštede osjećaji",
+      "Na društvenim mrežama"
+    ],
+    "e": "Odgoda se čita kao politika. Javnost se čita kao kazalište. Nasamo + uskoro + jednako."
+  },
+  "pa-d6": {
+    "p": "Ti si osoba niskog statusa s točnom brojkom. Potez koji obično radi:",
+    "c": [
+      "Dvoboj",
+      "Izvesti sukob na artefakte („dva se lista ne slažu”) i zatražiti usklađivanje, ne priznanje",
+      "Meme",
+      "Krivotvoriti brojku"
+    ],
+    "e": "Artefakti smiju biti krivi. Ljudi, pred javnošću, ne smiju. Upotrijebi artefakt."
+  },
+  "pa-d7": {
+    "p": "Izvršni kaže „treba mi da si usklađen” kad je brojka lažna. Usklađenost ovdje jest:",
+    "c": [
+      "Slogan timskog sporta",
+      "Zahtjev u kalendaru",
+      "Zahtjev da daruješ obraz i odgovornost za štetu; odgovori artefaktom koji moraju voditi ako nastave",
+      "Test osobnosti"
+    ],
+    "e": "Usklađenost na laži je darovanje imena. Stavi list u njihovu ruku."
+  },
+  "pa-d8": {
+    "p": "Dvije službene priče, obje iznutra nagrađene. Medijacija koja samo „traži istinu”:",
+    "c": [
+      "Uvijek radi",
+      "Sama je dovoljna",
+      "Dobrota je potpuna",
+      "Padne ako ne imenuješ i što svaka priča plaća unutar svoje organizacije"
+    ],
+    "e": "Pričama koje nose teret treba imenovati platni spisak, inače se vrate."
+  },
+  "pa-d9": {
+    "p": "Ne možeš deeskalirati osobu čiji je jedini preostali status svađa. Prvo:",
+    "c": [
+      "Daj im izlaz koji nosi status, a ne piše specifikaciju: imenovano područje koje i dalje vode",
+      "Bori se dok ne puknu",
+      "Ignoriraj ih dok ne odu",
+      "Unaprijedi ih da se to završi"
+    ],
+    "e": "Ako je svađa njihov zadnji rang, ne mogu stati. Ponudi rang koji nije specifikacija."
+  },
+  "pa-d10": {
+    "p": "Nizak status, točna brojka, neprijateljska soba. Slijed:",
+    "c": [
+      "Dvoboj o karakteru",
+      "Stavi oba artefakta u isti okvir, zatraži usklađivanje, odbij javnog idiota",
+      "Čekaj godinu",
+      "Promijeni brojku da odgovara rangu"
+    ],
+    "e": "Prvo artefakti. Priznanje nije potrebno."
+  },
+  "pa-d11": {
+    "p": "Medijator koji prvo presudi da „uštedi vrijeme”:",
+    "c": [
+      "Spašava činjenice",
+      "Spašava obraz",
+      "Troši obraz i skriva činjenice — jedna je strana već službeni gubitnik",
+      "Pravednost to traži"
+    ],
+    "e": "Brzina je ovdje poniženje. Činjenice odu u podzemlje."
+  },
+  "pa-d12": {
+    "p": "Odgovornost nakon zamalo-incidenta koji je netko sakrio:",
+    "c": [
+      "Progon kao kazalište",
+      "Slajd o vrijednostima",
+      "Javno sramoćenje",
+      "Imenuj skrivanje kao povredu, stavi provjeru na put, zadrži osobu ako standard i dalje može ići"
+    ],
+    "e": "Skrivanje je povreda. Učini pokazivanje jeftinijim od skrivanja."
+  },
+  "pa-d13": {
+    "p": "Neprijateljski: „Da si iz tehnike, razumio bi.” Ulog:",
+    "c": [
+      "Potez ranga koji neslaganje prikaže kao nekompetenciju — ne sjedni na njihov ispit; stavi test na stol",
+      "Ponuda podučavanja",
+      "Zahtjev za udžbenikom",
+      "Bilješka o terminu"
+    ],
+    "e": "Zamka kompetencije. Odbi ispit koji su postavili; ponudi provjerljiv test."
+  },
+  "pa-d14": {
+    "p": "Rad na obrazu koji odbaci standard jest:",
+    "c": [
+      "Potvrda primitka plus rok",
+      "Mir kao kamuflaža za nepotpisani rizik",
+      "Nasamo ispravka po istom pragu",
+      "Usklađivanje artefakata"
+    ],
+    "e": "Ako rizik nije potpisan, mir je skrovište. Imenuj vlasnika."
+  },
+  "pa-d15": {
+    "p": "Dva ministarstva, dva priopćenja. Prva stranica diplomata:",
+    "c": [
+      "Pobjednik",
+      "Treće, šaljivo priopćenje",
+      "Svaka priča u vlastitim ustima, zajednička cijena, i jedan artefakt koji oba moraju potpisati ili oba odbiti",
+      "Procurivanje"
+    ],
+    "e": "Dvoja usta, jedna zajednička cijena, jedan zajednički artefakt. Bez ranog pobjednika."
+  },
+  "pa-d16": {
+    "p": "Sljedeća rečenica nakon sarkastičnog „sjajno vodstvo” na stand-upu:",
+    "c": [
+      "Otpuštanje zbog tona",
+      "Predavanje o vrijednostima",
+      "Rasprava o sarkazmu kao gramatici",
+      "Otkazivanje je gubitak. Ako postoji prigovor na posao, stavi ga u registar; oklop nije veto"
+    ],
+    "e": "Oklop imenovan, prigovor usmjeren, standard otvoren."
+  },
+  "pa-d17": {
+    "p": "Zamka statusa odanog zamjenika koji upija:",
+    "c": [
+      "Organizacija parkira skriveni rizik na njima i zove to kulturom; prestani upijati, počni imenovati vlasnike",
+      "Odanost u najboljem izdanju",
+      "Učinkovitost",
+      "Dobrota bez ostatka"
+    ],
+    "e": "Upijanje je stavka osiguranja. Zatvori je imenovanjem vlasnika."
+  },
+  "pa-d18": {
+    "p": "Kad su obje priče službene, „kompromis” koji prosječi činjenice:",
+    "c": [
+      "Znanost je",
+      "Proizvede treću priču koju nitko ne može voditi; medijiraj vlasnike i testove, ne aritmetiku tvrdnji",
+      "Uvijek pravedan",
+      "Automatski spašava obraz"
+    ],
+    "e": "Prosječene činjenice ne mogu se voditi. Vlasnici i testovi, ne aritmetika."
+  },
+  "pa-d19": {
+    "p": "Član odbora rabi jezik dobrote da ubije kontrolu. Čitaj:",
+    "c": [
+      "Dobrota potpuna",
+      "Teorija ljudskih resursa",
+      "Potez obraza: protivljenje će izgledati okrutno. Odgovori na kontrolu, ne na značku dobrote",
+      "Dar sobi"
+    ],
+    "e": "Borba oko značke je mamac. Zadrži kontrolu."
+  },
+  "pa-d20": {
+    "p": "Traže da to „prebaciš izvan sastanka” u trenutku kad točna brojka dođe na slajd.",
+    "c": [
+      "Uvijek poslušati",
+      "Uvijek odbiti i vikati",
+      "Ponoviti brojku triput",
+      "Staviti brojku u sobu u jednoj rečenici, pa popravak ranga prebaciti izvan sastanka"
+    ],
+    "e": "Izvan sastanka često umre standard. Činjenica ostaje; rad na obrazu smije se pomaknuti."
+  },
+  "pa-d21": {
+    "p": "Skriveni ulog pod „ovo je povratna informacija iz zasjede”:",
+    "c": [
+      "Nisu dobili put da izgledaju kompetentno pred svjedocima — format je prijetnja, ne samo sadržaj",
+      "Mrze povratnu informaciju kao takvu",
+      "Žele dulji termin",
+      "Ne sviđa im se riječ zasjeda"
+    ],
+    "e": "Format je skinuo obraz. Popravi format; zadrži sadržaj ako je istinit."
+  },
+  "pa-d22": {
+    "p": "Scenarij deeskalacije koji drži regulatorni prag:",
+    "c": [
+      "Podnijet ćemo kasnije ako viču",
+      "Podnesak i dalje dospijeva. Možemo promijeniti tko govori i kojim redom; ne možemo promijeniti rok dospijeća",
+      "Raspravljati ton cijeli sat",
+      "Preskočiti podnesak"
+    ],
+    "e": "Govornik i red smiju se pomaknuti. Rok ne."
+  },
+  "pa-d23": {
+    "p": "Medijacija dvaju pisama nakon incidenta već poslanih tisku.",
+    "c": [
+      "Izabrati jedno pismo",
+      "Napisati smješnije pismo",
+      "Dobiti od svakog autora što ne mogu povući a da iznutra ne umru, pa nacrtati treći tekst koji ni jednima ne nameće to samoubojstvo",
+      "Zanemariti tisak"
+    ],
+    "e": "Znaj koja bi unutarnja smrt svako povlačenje bilo. Nacrtaj oko tih redaka koji nose teret."
+  },
+  "pa-d24": {
+    "p": "Rečenica koja je samo ljepši osjećaj:",
+    "c": [
+      "Praznine na jednoj stranici, izvršni vode preostali rizik",
+      "Točna brojka za deset minuta, ime na njoj",
+      "Specifikacija i dalje traži X; označi promašaje",
+      "Tako mi je žao zbog tebe; vratimo se na to nekad"
+    ],
+    "e": "Žalost plus magla. Nema vlasnika, nema roka, nema standarda."
+  },
+  "pa-d25": {
+    "p": "Neprijateljsko čitanje „nemojmo igrati igru okrivljavanja”:",
+    "c": [
+      "Često ponuda da vlasnici ostanu prazni dok priča govornika ostaje službena — odgovori vlasnicima, ne romanom krivnje",
+      "Uvijek mudrost",
+      "Bilješka o gramatici",
+      "Zahtjev za igrama"
+    ],
+    "e": "Prazni vlasnici su skrovište. Imenuj vlasnike bez romana."
+  },
+  "pa-d26": {
+    "p": "Kolega u sobi prepiše tvoju ideju. Obraz plus standard:",
+    "c": [
+      "Dvoboj o karakteru",
+      "„Inačica koju sam poslao u 09:00 je na stranici 2; radimo iz tog teksta da se ne svađamo oko pamćenja” — artefakt, ne suđenje za krađu",
+      "Šutnja zauvijek",
+      "Javna optužba za krađu"
+    ],
+    "e": "Artefakt iznad suđenja. Soba može nastaviti raditi; obraz nije pogubljen."
+  },
+  "pa-d27": {
+    "p": "TPJ i mPFK u praksi na ovoj razini:",
+    "c": [
+      "Pamtiti nazive vijuga",
+      "Oponašanje držanja",
+      "Držati njihov model, tvoj model i artefakt koji bi oba natjerao na ažuriranje",
+      "Usklađivanje visine tona"
+    ],
+    "e": "Dva modela plus test. To je teorija uma sa standardom."
+  },
+  "pa-d28": {
+    "p": "Kad zaštitiš nelegitimni ulog (taština ranga bez posla pod njim):",
+    "c": [
+      "Dobrota",
+      "Diplomacija potpuna",
+      "Teorija uma u najboljem izdanju",
+      "Učiš sobu da je prazan rang osiguran. Štiti samo legitimne uloge"
+    ],
+    "e": "Osiguraj ugled za posao, ne prazan rang."
+  },
+  "pa-d29": {
+    "p": "Nakon „odbijam potpisati”, zamka koju treba odbiti jest:",
+    "c": [
+      "Prisiliti potpis tako da moraju birati između samopoštovanja i poslušnosti — makni prisilni potpis, prikači rizik onome koji inzistira",
+      "Ponuditi registar rizika",
+      "Imenovati neprovjerene putove",
+      "Ne tražiti da pokriju skrivenu prazninu"
+    ],
+    "e": "Prisilni potpis je zamka. Makni ga; preostali rizik ostaje kod onoga koji inzistira."
+  },
+  "pa-d30": {
+    "p": "Napredna interpersonalna operacija:",
+    "c": [
+      "Govoriti dok se svi ne umore",
+      "Izabrati rečenicu koju neprijateljski slušatelj ne može čuti ni kao predaju ni kao gaženje statusa",
+      "Dobiti imenicu",
+      "Biti voljen"
+    ],
+    "e": "Neprijateljsko slušanje je ispit. I predaja i gaženje padaju na njemu."
+  },
+  "pa-t1": {
+    "p": "Najbolja sljedeća rečenica nakon „Odbijam potpisati”:",
+    "c": [
+      "„Onda te nećemo ni tražiti. Zapisat ćemo neprovjerene putove tako da ih vode oni koji inzistiraju na isporuci.”",
+      "„Onda dobivaš otkaz.”",
+      "„Molim?”",
+      "„Sabotaža je protuzakonita.”"
+    ],
+    "e": "Makni prisilni potpis, prikači rizik onome koji inzistira. Temperatura padne jer zamke nema."
+  },
+  "pa-t2": {
+    "p": "Zašto u toj minuti ne raspravljati broj ciklusa QA?",
+    "c": [
+      "Brojevi nikad nisu važni",
+      "Izrečeni predmet je zamjena; brojevi poslije, kad osoba ne brani vrat",
+      "QA je lažan",
+      "Vrijeme je lažno"
+    ],
+    "e": "Rad na razini predmeta nastavlja se kad ja nije na suđenju."
+  },
+  "pa-t3": {
+    "p": "Voditelj koji uvijek „čuva mir” upijajući krivnju uči organizaciju da:",
+    "c": [
+      "Bude precizna",
+      "Piše bolje testove",
+      "Parkira rizik na onome koji upija i skriva ga",
+      "Više spava"
+    ],
+    "e": "Upijanje je skrivena stavka osiguranja. Ljudi je iscrpe do kraja."
+  },
+  "pa-t4": {
+    "p": "U zastoju dviju priča, imenovati zajedničkog neprijatelja (rok, regulator) korisno je kad:",
+    "c": [
+      "To je laž",
+      "Treba ti osoba kao žrtveni jarac",
+      "Dosadno ti je",
+      "Dovoljno je istinito da obje strane mogu na njemu stajati a da ne pojedu svoju priču cijelu"
+    ],
+    "e": "Stvarno treće ograničenje može držati oba obraza. Lažno se poslije sruši."
+  },
+  "pa-t5": {
+    "p": "Sarkazam na stand-upu nakon otkazivanja često je:",
+    "c": [
+      "Oklop — žalost koja još ne smije biti službena",
+      "Dokaz lijenosti",
+      "Zahtjev za promaknuće",
+      "Sintaktička pogreška"
+    ],
+    "e": "Prvo čitaj oklop. Okrutnost i dalje smiješ odbiti; ne moraš je krivo pročitati kao radnu etiku."
+  },
+  "pa-t6": {
+    "p": "Rečenica koja čuva odgovornost za promašenu brojku:",
+    "c": [
+      "„Brojke su osjećaji.”",
+      "„Slajd je kriv. Točnu brojku stavit ćemo u sljedećih deset minuta, s imenom na ispravci.”",
+      "„Nemojmo nikoga sramotiti, pa nemojmo ni ispravljati.”",
+      "„Tko je ovo napravio, leti van.”"
+    ],
+    "e": "Ispravka + ime + rok. Bez progona, bez magle."
+  },
+  "pa-t7": {
+    "p": "Diplomatsko „bilježimo vaše primjedbe” ljutom sugovorniku, u najboljem slučaju, jest:",
+    "c": [
+      "Predaja",
+      "Vježba izgovora",
+      "Potvrda primitka koja kupuje vrijeme bez ustupka tvrdnje — koje zatim moraš potrošiti na bit",
+      "Konačna nagodba"
+    ],
+    "e": "Ako vrijeme nikad ne potrošiš na bit, potvrda primitka postane uvreda."
+  },
+  "pa-t8": {
+    "p": "Izaberi pravilo:",
+    "c": [
+      "Uvijek raspravljati površinski predmet",
+      "Zaštititi svaki osjećaj po cijenu posla",
+      "Najglasnija osoba vodi specifikaciju",
+      "Naći skriveni ulog, zaštititi ga ako je legitimni, zatim se vratiti na predmet sa standardom netaknutim"
+    ],
+    "e": "To je cijela interpersonalna vježba u jednoj rečenici."
+  },
+  "pa-t9": {
+    "p": "Arhitekt: „sabotaža”. Zašto zanemariti imenicu?",
+    "c": [
+      "Imenica je mamac; glagol koji im treba jest zaštita imena i vlasnik preostalog rizika",
+      "Imenice nikad nisu važne",
+      "QA je lažan",
+      "Vrijeme je lažno"
+    ],
+    "e": "Imenica-mamac, stvarni glagol: zaštiti ime i smjesti preostali rizik."
+  },
+  "pa-t10": {
+    "p": "Dvije priče, obje istinite iznutra. Način pada brzog pobjednika:",
+    "c": [
+      "Brzina kao takva",
+      "Unutarnja priča jedne strane koja nosi teret umre pred javnošću, pa će nagodbu poslije spaliti",
+      "Pravednost kao takva",
+      "Znanost kao takva"
+    ],
+    "e": "Ubij priču koja nosi teret pred javnošću i nagodba je potpala."
+  },
+  "pa-t11": {
+    "p": "Dobrota uporabljena da ubije kontrolu:",
+    "c": [
+      "Uvijek je dobrota",
+      "Teorija ljudskih resursa",
+      "Potez statusa koji kontrolu prikaže okrutnom; zadrži kontrolu, odbi borbu oko značke",
+      "Osjećaj koji prvo treba počastiti"
+    ],
+    "e": "Zadrži kontrolu. Ne sjedni na ispit okrutnosti."
+  },
+  "pa-t12": {
+    "p": "Prebaciti točnu brojku izvan sastanka u trenutku kad se pojavi:",
+    "c": [
+      "Učinkovito je",
+      "Ljubazno je",
+      "Neutralna je logistika",
+      "Često ponuda da se standard ubije izvan zapisnika; ostavi činjenicu, pomakni samo rad na obrazu"
+    ],
+    "e": "Činjenica ostaje u sobi. Popravak ranga može otići."
+  },
+  "pa-t13": {
+    "p": "Nelegitimni ulog (prazan rang):",
+    "c": [
+      "Ne osiguravaj ga. Štiti ugled-za-posao, ne rang-bez-posla",
+      "Zaštititi svaki osjećaj",
+      "Zaštititi sav rang",
+      "Zaštititi najglasnijega"
+    ],
+    "e": "Prazan rang nije legitimni ulog."
+  },
+  "pa-t14": {
+    "p": "Najbolja sljedeća rečenica, klijent „lažeš”:",
+    "c": [
+      "I ti lažeš",
+      "Redak 4 se ne poklapa. Prođi ga. To je posao",
+      "Kako god kažeš",
+      "Prijetnja"
+    ],
+    "e": "Nesklad plus zajednički potez. Ne ljepši osjećaj, ne dvoboj."
+  },
+  "pa-t15": {
+    "p": "Zamjenik uvijek upija. Napredna cijena:",
+    "c": [
+      "Nikakva",
+      "Odanost bez ostatka",
+      "Skrivena stavka osiguranja: ljudi je iscrpe do kraja i standard se ugasi",
+      "Bolje specifikacije"
+    ],
+    "e": "Onaj koji upija postane odlagalište. Zatvori odlagalište."
+  },
+  "pa-t16": {
+    "p": "Potez zajedničkog neprijatelja pošten je kad:",
+    "c": [
+      "Treba ti osoba za spaliti",
+      "Puniš vrijeme",
+      "To je laž koja drži tjedan",
+      "Treće ograničenje dovoljno je stvarno da oboje mogu na njemu stajati a da ne pojedu svoju priču cijelu"
+    ],
+    "e": "Stvarno treće ograničenje. Lažna poslije propadnu."
+  },
+  "pa-t17": {
+    "p": "„Usklađen” preko lažne brojke. Odgovor:",
+    "c": [
+      "Mogu se uskladiti oko sljedećeg poteza. Ne mogu se uskladiti oko brojke koju list ne drži. Evo lista",
+      "Da",
+      "Ne, i bezobziran si",
+      "Šutnja"
+    ],
+    "e": "Uskladi se oko poteza. Ne daruj brojku."
+  },
+  "pa-t18": {
+    "p": "Format povratne informacije iz zasjede. Popravak:",
+    "c": [
+      "Radi to više, radi iskrenosti",
+      "Sadržaj može ostati; daj put da se izgleda kompetentno — najava, nasamo, pa javni standard ako je pogreška bila javna",
+      "Nikad ne davati povratnu informaciju",
+      "Samo javna vješanja"
+    ],
+    "e": "Popravi format koji je skinuo obraz. Zadrži istiniti sadržaj."
+  },
+  "pa-t19": {
+    "p": "Dva pisma tisku već vani. Treba ti:",
+    "c": [
+      "Smješniji autor",
+      "Autor višeg ranga",
+      "Što svatko ne može povući bez unutarnje smrti, pa treći tekst koji tu smrt ne traži",
+      "Nikakav daljnji tekst"
+    ],
+    "e": "Prvo redci koji nose teret. Nacrtaj oko njih."
+  },
+  "pa-t20": {
+    "p": "„Nemoj igrati igru okrivljavanja.” Neprijateljska glosa:",
+    "c": [
+      "Digresija iz teorije igara",
+      "Zahtjev za sportom",
+      "Mudrost uvijek",
+      "Ponuda za prazne vlasnike dok službena priča ostaje gore; odgovori vlasnicima"
+    ],
+    "e": "Prazni vlasnici su skrovište. Imenuj ih bez romana."
+  },
+  "pa-t21": {
+    "p": "Prepisivanje u sobi. Sljedeća rečenica:",
+    "c": [
+      "Tekst od 09:00 je na stranici 2; radi iz tog artefakta. Bez suđenja za krađu pred publikom",
+      "Lopov",
+      "Lijepa ideja, svaka čast",
+      "Šala o krađi"
+    ],
+    "e": "Artefakt, ne suđenje. Posao može nastaviti."
+  },
+  "pa-t22": {
+    "p": "Držati tri modela (njihov, tvoj, artefakt) jest:",
+    "c": [
+      "Misticizam",
+      "Praktični oblik teorije uma plus standard: što bi oba natjeralo na ažuriranje",
+      "Oponašanje",
+      "Naziv vijuge za recitiranje"
+    ],
+    "e": "Dva uma, jedan test. To je operacija."
+  },
+  "pa-t23": {
+    "p": "Prisilni potpis kao test poslušnosti:",
+    "c": [
+      "Gradi kulturu",
+      "Štedi vrijeme",
+      "Samopoštovanje i poslušnost čini jednim izborom — makni silu, prikači preostali rizik onome koji inzistira",
+      "Uvijek je zakonski obvezan"
+    ],
+    "e": "Zamka je prisilni izbor. Makni ga."
+  },
+  "pa-t24": {
+    "p": "Znaš da je napredna rečenica sjela kad:",
+    "c": [
+      "Zaplaču",
+      "Dobio si pridjev",
+      "Soba šuti od straha",
+      "Neprijateljski slušatelj ne može te citirati ni kao „popustili su” ni kao „zgazili su nas”, a vlasnik i dalje postoji"
+    ],
+    "e": "Nema citata predaje, nema citata gaženja, vlasnik je i dalje na stranici."
+  },
+  "pa-t25": {
+    "p": "Regulatorni prag pod vikom:",
+    "c": [
+      "Podnesak i dalje dospijeva. Promijeni govornika i red ako treba; ne mijenjaj rok",
+      "Podnesi kasnije iz dobrote",
+      "Raspravljaj ton cijeli dan",
+      "Preskoči podnesak"
+    ],
+    "e": "Rok drži. Obrazi se mogu presložiti."
+  },
+  "pa-t26": {
+    "p": "Javna pogreška, nasamo popravak ranga, jednak standard. Zašto jednak?",
+    "c": [
+      "Stariji su izuzeti",
+      "Odgoda je politika, a nasamo prolaz je protekcija; uskoro, nasamo, isti prag",
+      "Uvijek javno, radi pravednosti",
+      "Nikad ne ispravljati starije"
+    ],
+    "e": "Nejednak prag je protekcija. Odgoda je politika. Uskoro + nasamo + jednako."
+  },
+  "pa-t27": {
+    "p": "Prosječiti dvije službene činjenice:",
+    "c": [
+      "Pravednost",
+      "Znanost",
+      "Treća priča koja se ne može voditi; medijiraj testove i vlasnike",
+      "Mir koji traje"
+    ],
+    "e": "Aritmetika tvrdnji nije medijacija."
+  },
+  "pa-t28": {
+    "p": "„Da si iz tehnike, razumio bi.”",
+    "c": [
+      "Sjesti na ispit koji su postavili",
+      "Citirati vjerodajnice",
+      "Ispričati se što nisi oni",
+      "Odbiti zamku kompetencije; staviti provjerljiv test na stol"
+    ],
+    "e": "Ne sjedni na njihov ispit. Ponudi test koji oboje mogu vidjeti."
+  },
+  "pa-t29": {
+    "p": "Sarkazam kao oklop. I dalje smiješ:",
+    "c": [
+      "Odbiti okrutnost a da je ne pročitaš krivo kao radnu etiku, i tražiti da svaki prigovor na posao sjedne u registar",
+      "Uskladiti se sa sarkazmom",
+      "Zanemariti stvarni prigovor zauvijek",
+      "Otpustiti samo zbog tona"
+    ],
+    "e": "Oklop nije veto. Okrutnost se i dalje odbija. Posao ide u registar."
+  },
+  "pa-t30": {
+    "p": "Cijela vježba, otporna na neprijateljsko čitanje:",
+    "c": [
+      "Površinski predmet zauvijek",
+      "Naći skriveni ulog, zaštititi ga ako je legitimni, odbiti prazan rang, vratiti se na predmet s vlasnikom i rokom",
+      "Ljepši osjećaj kao isporuka",
+      "Najglasniji vodi specifikaciju"
+    ],
+    "e": "Ulog, filtar legitimnosti, predmet, vlasnik, rok."
+  }
+}

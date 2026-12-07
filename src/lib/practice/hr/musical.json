@@ -1,0 +1,1802 @@
+{
+  "ue-d1": {
+    "p": "Visina tona jest:",
+    "c": [
+      "Koliko je zvuk visok ili nizak",
+      "Koliko je zvuk glasan",
+      "Koliko nota traje",
+      "Koji instrument svira"
+    ],
+    "e": "Visina tona prati frekvenciju. Glasnoća, trajanje i boja zvuka druge su osi."
+  },
+  "ue-d2": {
+    "p": "Glasnoća jest:",
+    "c": [
+      "Koliko visoko nota sjedi",
+      "Koliko je zvuk jak ili tih",
+      "Koliko nota traje",
+      "Grupiranje doba"
+    ],
+    "e": "Forte i piano označuju glasnoću, ne visinu tona ni metar."
+  },
+  "ue-d3": {
+    "p": "Boja zvuka jest:",
+    "c": [
+      "Tonalitet skladbe",
+      "Brzina doba",
+      "Zašto flauta i truba na istoj visini tona i dalje zvuče različito",
+      "Koliko stanka traje"
+    ],
+    "e": "Ista visina, ista glasnoća, različit izvor — ostatak je boja zvuka."
+  },
+  "ue-d4": {
+    "p": "Trajanje jest:",
+    "c": [
+      "Koliko je nota visoka",
+      "Koliko je nota glasna",
+      "Koji instrument svira",
+      "Koliko nota ili stanka traje"
+    ],
+    "e": "Trajanje je duljina u vremenu. Visina tona, glasnoća i boja zvuka odvojeni su."
+  },
+  "ue-d5": {
+    "p": "Ljestvica jest:",
+    "c": [
+      "Uređen skup visina tona koje pripadaju tonalitetu",
+      "Jedan akord od tri tona",
+      "Taktovska oznaka",
+      "Dinamička oznaka kao forte"
+    ],
+    "e": "Ljestvica niže tonove tonaliteta redom, obično od tonike do tonike."
+  },
+  "ue-d6": {
+    "p": "3/4 naspram 4/4:",
+    "c": [
+      "Isti su metar s različitim nazivima",
+      "3/4 grupira tri doba u taktu; 4/4 grupira četiri",
+      "3/4 je uvijek sporiji od 4/4",
+      "4/4 nema teško doba"
+    ],
+    "e": "Gornji broj broji doba u taktu. Tempo je neovisan."
+  },
+  "ue-d7": {
+    "p": "U C-duru tonički trozvuk jest:",
+    "c": [
+      "F-dur",
+      "G-dur",
+      "C-dur",
+      "D-mol"
+    ],
+    "e": "Tonika je građena na 1. stupnju: C–E–G."
+  },
+  "ue-d8": {
+    "p": "U C-duru dominantni trozvuk jest:",
+    "c": [
+      "C-dur",
+      "F-dur",
+      "A-mol",
+      "G-dur"
+    ],
+    "e": "Dominanta je građena na 5. stupnju: G–B–D."
+  },
+  "ue-d9": {
+    "p": "Vodilica u duru želi:",
+    "c": [
+      "Dići se polustepen do tonike",
+      "Pasti kvintu do subdominante",
+      "Ostati kao pedal",
+      "Skočiti oktavu nadolje"
+    ],
+    "e": "Si ide u do. Taj polustepen vuče u toniku."
+  },
+  "ue-d10": {
+    "p": "U C-duru vodilica je ton:",
+    "c": [
+      "C",
+      "B",
+      "F",
+      "G"
+    ],
+    "e": "7. stupanj C-dura jest B. Diže se u C."
+  },
+  "ue-d11": {
+    "p": "Metar je najbliži:",
+    "c": [
+      "Boji violine",
+      "Koliko visoko melodija sjedi",
+      "Kako se doba grupiraju u taktove (3/4 naspram 4/4)",
+      "Kako se akordi slažu"
+    ],
+    "e": "Metar okuplja doba. Boja zvuka je boja; harmonija je složena visina."
+  },
+  "ue-d12": {
+    "p": "Ritam je najbliži:",
+    "c": [
+      "Predznacima",
+      "Koji instrument svira",
+      "Koliko je akord glasan",
+      "Uzorak dugih i kratkih nota na doba"
+    ],
+    "e": "Ritam je uzorak trajanja. Metar je mreža na kojoj ta trajanja sjede."
+  },
+  "ue-d13": {
+    "p": "Harmonija jest:",
+    "c": [
+      "Kako visine tona zvuče zajedno i kako se ti slogovi miču",
+      "Jedna pjevana linija",
+      "Brzina pulsa",
+      "Boja jednog instrumenta"
+    ],
+    "e": "Okomiti slogovi plus njihovo gibanje. Melodija je rođak u jednoj liniji."
+  },
+  "ue-d14": {
+    "p": "Melodija jest:",
+    "c": [
+      "Dva akorda odjednom",
+      "Jedna linija visina tona u vremenu",
+      "Taktovska oznaka",
+      "Dinamička oznaka"
+    ],
+    "e": "Melodija je uzastopna visina. Harmonija je istodobna visina."
+  },
+  "ue-d15": {
+    "p": "Polustepen (poluton) jest:",
+    "c": [
+      "Oktava",
+      "Čista kvinta",
+      "Najmanji standardni korak u zapadnom ugađanju",
+      "Cijela stanka"
+    ],
+    "e": "C do C♯, ili B do C. Dva polustepena čine cijeli stepen."
+  },
+  "ue-d16": {
+    "p": "Predznaci C-dura imaju:",
+    "c": [
+      "Jednu povisilicu",
+      "Jednu snizilicu",
+      "Dvije povisilice",
+      "Nijednu povisilicu ni snizilicu"
+    ],
+    "e": "C-dur / A-mol: prazni predznaci. G-dur dodaje F♯."
+  },
+  "ue-d17": {
+    "p": "Oktava jest:",
+    "c": [
+      "Raspon od tona do sljedećeg istog slovnog naziva",
+      "Velika terca",
+      "Takt 4/4",
+      "Vrsta stanke"
+    ],
+    "e": "C4 do C5 jest oktava: isto ime, dvostruka (ili polovična) frekvencija."
+  },
+  "ue-d18": {
+    "p": "Trozvuk jest:",
+    "c": [
+      "Dva tona udaljena za kvintu",
+      "Akord od tri tona: osnovni ton, terca i kvinta",
+      "Ljestvica od sedam tonova",
+      "Taktovska oznaka 3/4"
+    ],
+    "e": "C–E–G je trozvuk. Dodaj B i imaš septakord."
+  },
+  "ue-d19": {
+    "p": "Tempo imenuje:",
+    "c": [
+      "Koliko su note visoke",
+      "Kako se akordi odnose",
+      "Koliko brzo ide doba",
+      "Koji instrument svira"
+    ],
+    "e": "Allegro, andante, bpm: brzina pulsa, ne visina tona."
+  },
+  "ue-d20": {
+    "p": "Stanka jest:",
+    "c": [
+      "Glasan naglasak",
+      "Povišena visina tona",
+      "Promjena tonaliteta",
+      "Mjerena tišina"
+    ],
+    "e": "Stanke zauzimaju trajanje bez visine tona. I dalje se broje u metru."
+  },
+  "ue-d21": {
+    "p": "Doba jest:",
+    "c": [
+      "Stalan puls koji se može kucati",
+      "Složeni akord",
+      "Boja zvuka",
+      "Naziv tonaliteta"
+    ],
+    "e": "Doba je izohroni puls. Ritam na njemu igra dugo i kratko."
+  },
+  "ue-d22": {
+    "p": "Dinamičke oznake kao p, mf i f pokazuju:",
+    "c": [
+      "Visinski razred",
+      "Glasnoću",
+      "Metar",
+      "Koja je ljestvica na snazi"
+    ],
+    "e": "Piano, mezzo-forte, forte jesu glasnoća, ne visina ni grupiranje."
+  },
+  "ue-d23": {
+    "p": "Povisilica:",
+    "c": [
+      "Snižava ton za polustepen",
+      "Udvostručuje trajanje note",
+      "Povisuje ton za polustepen",
+      "Mijenja taktovsku oznaku"
+    ],
+    "e": "F u F♯ jest jedan poluton gore. Razrješnica to poništava."
+  },
+  "ue-d24": {
+    "p": "Snizilica:",
+    "c": [
+      "Povisuje ton za polustepen",
+      "Prepolovljuje trajanje note",
+      "Dodaje doba u takt",
+      "Snižava ton za polustepen"
+    ],
+    "e": "B u B♭ jest jedan poluton dolje."
+  },
+  "ue-d25": {
+    "p": "U 4/4 četvrtinka traje:",
+    "c": [
+      "Jedno doba",
+      "Cijeli takt",
+      "Tri doba",
+      "Pola doba"
+    ],
+    "e": "Donja 4 znači da je četvrtinka doba. Četiri ih pune takt."
+  },
+  "ue-d26": {
+    "p": "Valcer u 3/4 tipično se osjeća kao:",
+    "c": [
+      "Dva jednaka jaka doba",
+      "Jedno jako doba plus dva slabija",
+      "Četiri ravna doba",
+      "Nikakav puls"
+    ],
+    "e": "Teško–lako–lako. Ista tri doba kao u maršu 3/4, drugo tijelo."
+  },
+  "ue-d27": {
+    "p": "1. stupanj ljestvice zove se:",
+    "c": [
+      "Dominanta",
+      "Vodilica",
+      "Tonika",
+      "Subdominanta"
+    ],
+    "e": "Dom. U C-duru 1. stupanj jest C."
+  },
+  "ue-d28": {
+    "p": "5. stupanj ljestvice zove se:",
+    "c": [
+      "Tonika",
+      "Medijanta",
+      "Submedijanta",
+      "Dominanta"
+    ],
+    "e": "U C-duru 5. stupanj jest G. Akord V gradi se ondje."
+  },
+  "ue-d29": {
+    "p": "7. stupanj u duru jest:",
+    "c": [
+      "Vodilica",
+      "Tonika",
+      "Subdominanta",
+      "Dominanta"
+    ],
+    "e": "Sedmi stupanj, polustepen ispod tonike, vuče prema gore."
+  },
+  "ue-d30": {
+    "p": "Visina tona i glasnoća jesu:",
+    "c": [
+      "Isto svojstvo pod dva naziva",
+      "Različite osi zvuka (visina naspram jakosti)",
+      "Obje vrste metra",
+      "Obje vrste boje zvuka"
+    ],
+    "e": "Visok ton može biti tih; nizak ton može biti glasan. Neovisne kontrole."
+  },
+  "ue-t1": {
+    "p": "Flauta i violina sviraju A440 istom glasnoćom jednako dugo. Što se i dalje razlikuje?",
+    "c": [
+      "Visina tona",
+      "Trajanje",
+      "Boja zvuka",
+      "Glasnoća"
+    ],
+    "e": "Frekvencija, trajanje i amplituda se podudaraju. Ostaje boja izvora."
+  },
+  "ue-t2": {
+    "p": "Koji par jest visina tona naspram glasnoće?",
+    "c": [
+      "Visoko/nisko naspram forte/piano",
+      "3/4 naspram 4/4",
+      "Boja flaute naspram klarineta",
+      "Četvrtinka naspram polovinke"
+    ],
+    "e": "Visina je visina tona; jakost je glasnoća. Ostalo su metar, boja zvuka, trajanje."
+  },
+  "ue-t3": {
+    "p": "U 4/4 cijela nota traje:",
+    "c": [
+      "Jedno doba",
+      "Dva doba",
+      "Tri doba",
+      "Četiri doba"
+    ],
+    "e": "Četiri doba četvrtinke. To je jedan puni takt običnog vremena."
+  },
+  "ue-t4": {
+    "p": "Koji je takt u 3/4, a ne u 4/4?",
+    "c": [
+      "Četiri četvrtinke",
+      "Tri četvrtinke",
+      "Dvije polovinke",
+      "Jedna cijela nota"
+    ],
+    "e": "Tri četvrtinke pune 3/4. Četiri četvrtinke, dvije polovinke ili cijela pune 4/4."
+  },
+  "ue-t5": {
+    "p": "U C-duru koji je akord tonika?",
+    "c": [
+      "G-dur",
+      "F-dur",
+      "C-dur",
+      "B umanjeno"
+    ],
+    "e": "I = C–E–G. G je V; F je IV; B° je vii°."
+  },
+  "ue-t6": {
+    "p": "U C-duru koji je akord dominanta?",
+    "c": [
+      "C-dur",
+      "G-dur",
+      "F-dur",
+      "A-mol"
+    ],
+    "e": "V = G–B–D. Sadrži vodilicu B."
+  },
+  "ue-t7": {
+    "p": "B u C-duru najjače želi ići u:",
+    "c": [
+      "A",
+      "F",
+      "G",
+      "C"
+    ],
+    "e": "Vodilica se diže polustepen do tonike."
+  },
+  "ue-t8": {
+    "p": "Koji popis jest ljestvica C-dura?",
+    "c": [
+      "C D E F♯ G A B C",
+      "C D E F G A B C",
+      "C D E♭ F G A♭ B♭ C",
+      "C D E F G A♭ B C"
+    ],
+    "e": "Sve bez predznaka. F♯ bio bi G-dur; snizilice bi bile mol ili drugi modusi."
+  },
+  "ue-t9": {
+    "p": "Što ljestvica daje, a jedan ton ne?",
+    "c": [
+      "Glasnoću",
+      "Boju zvuka",
+      "Uređen skup srodnih visina u tonalitetu",
+      "Taktovsku oznaku"
+    ],
+    "e": "Ljestvica je skup s redom i tonikom, ne jedan zvuk."
+  },
+  "ue-t10": {
+    "p": "Koja je promjena metar, a ne tempo?",
+    "c": [
+      "Sviranje istog 4/4 brže",
+      "Prijelaz iz 4/4 u 3/4",
+      "Pojačavanje",
+      "Zamjena flaute oboom"
+    ],
+    "e": "Brže je tempo. 4/4 u 3/4 pregrupira doba. Glasnoća i boja zvuka druge su osi."
+  },
+  "ue-t11": {
+    "p": "Koja rečenica imenuje harmoniju?",
+    "c": [
+      "Oboa je trščana",
+      "Linija se diže od C do G",
+      "C-dur, zatim G-dur, zatim C-dur",
+      "Takt je u 3/4"
+    ],
+    "e": "Slijed akorda jest harmonija. Ostalo su boja zvuka, melodija, metar."
+  },
+  "ue-t12": {
+    "p": "Četvrtinska stanka u 4/4 jest:",
+    "c": [
+      "Visina tona po imenu stanka",
+      "Jedno doba tišine",
+      "Promjena tonaliteta",
+      "Vrsta trozvuka"
+    ],
+    "e": "Isto trajanje kao četvrtinka, bez zvuka."
+  },
+  "ue-t13": {
+    "p": "Ako dva tona imaju istu visinu i glasnoću, ali različite izvore, preostala razlika jest:",
+    "c": [
+      "Metar",
+      "Harmonija",
+      "Trajanje",
+      "Boja zvuka"
+    ],
+    "e": "To je definicija boje zvuka (boja tona)."
+  },
+  "ue-t14": {
+    "p": "Tonika skladbe u C-duru jest ton:",
+    "c": [
+      "C",
+      "G",
+      "F",
+      "B"
+    ],
+    "e": "Domaći ton. G je dominanta; F subdominanta; B vodilica."
+  },
+  "ue-t15": {
+    "p": "Što je pitanje trajanja, a ne visine tona?",
+    "c": [
+      "Je li ovo C ili D?",
+      "Je li ovo polovinka ili četvrtinka?",
+      "Je li ovo povisilica ili razrješnica?",
+      "Je li ovo više od G?"
+    ],
+    "e": "Notna vrijednost jest trajanje. Ostalo pita koja je visina."
+  },
+  "ue-t16": {
+    "p": "4/4 zove se i:",
+    "c": [
+      "Alla breve",
+      "Složeni dvočlani",
+      "Obično vrijeme",
+      "Valcerski takt"
+    ],
+    "e": "Obično vrijeme = 4/4. Alla breve je 2/2; valcer je 3/4."
+  },
+  "ue-t17": {
+    "p": "U C-duru G jest:",
+    "c": [
+      "Tonika",
+      "Subdominanta",
+      "Vodilica",
+      "Dominanta"
+    ],
+    "e": "G je 5. stupanj. Akord V sjedi ondje."
+  },
+  "ue-t18": {
+    "p": "Koji je par u oba slučaja polustepen?",
+    "c": [
+      "C–D i D–E",
+      "E–F i B–C",
+      "F–G i G–A",
+      "A–B i C–D"
+    ],
+    "e": "U C-duru dijatonski polustepeni jesu E–F i B–C."
+  },
+  "ue-t19": {
+    "p": "C-dur trozvuk sadrži:",
+    "c": [
+      "C, D, E",
+      "C, E, G",
+      "C, F, G",
+      "C, E, B"
+    ],
+    "e": "Osnovni ton, velika terca, čista kvinta."
+  },
+  "ue-t20": {
+    "p": "Ako glazba postane glasnija bez promjene nota ili metra, što se promijenilo?",
+    "c": [
+      "Visina tona",
+      "Harmonija",
+      "Glasnoća (dinamika)",
+      "Ljestvica"
+    ],
+    "e": "Iste visine, isto grupiranje: pomaknula se samo amplituda."
+  },
+  "ue-t21": {
+    "p": "Koji opis jest ritam, a ne metar?",
+    "c": [
+      "Skladba je u 4/4",
+      "Kratko–kratko–dugo na stalnom pulsu",
+      "U taktu su četiri doba",
+      "Taktovska oznaka je 3/4"
+    ],
+    "e": "Metar je mreža. Ritam je uzorak nacrtan na njoj."
+  },
+  "ue-t22": {
+    "p": "Vodilica znači:",
+    "c": [
+      "Prvi stupanj ljestvice",
+      "Peti stupanj ljestvice",
+      "Sedmi stupanj, polustepen ispod tonike, koji se želi dići",
+      "Bilo koji predznak"
+    ],
+    "e": "Si, ne do i ne sol."
+  },
+  "ue-t23": {
+    "p": "U 3/4 tri četvrtinke pune:",
+    "c": [
+      "Pola takta",
+      "Dva takta",
+      "Jedan takt",
+      "Takt 4/4"
+    ],
+    "e": "3/4 = tri doba četvrtinke. To je jedan potpun takt."
+  },
+  "ue-t24": {
+    "p": "Što nije svojstvo jednog glazbenog tona?",
+    "c": [
+      "Visina tona",
+      "Glasnoća",
+      "Boja zvuka",
+      "Predznaci"
+    ],
+    "e": "Predznaci su pravopis na razini skladbe. Ton i dalje ima visinu, glasnoću, boju i trajanje."
+  },
+  "ue-t25": {
+    "p": "F u C-duru jest stupanj ljestvice:",
+    "c": [
+      "1, tonika",
+      "5, dominanta",
+      "7, vodilica",
+      "4, subdominanta"
+    ],
+    "e": "C=1 D=2 E=3 F=4. Subdominanta gradi IV."
+  },
+  "ue-t26": {
+    "p": "Koja je promjena visina tona, a ne boja zvuka?",
+    "c": [
+      "Zamjena klavira gitarom na istom A",
+      "Pjevanje A pa B",
+      "Sviranje istog A tiše",
+      "Držanje A dva doba umjesto jednog"
+    ],
+    "e": "A u B jest korak visine. Zamjena instrumenta jest boja zvuka; tiše je glasnoća; dulje je trajanje."
+  },
+  "ue-t27": {
+    "p": "Durska ljestvica od C rabi uzorak koraka:",
+    "c": [
+      "W W H W W W H",
+      "W H W W H W W",
+      "H W W H W W W",
+      "W W W H W W H"
+    ],
+    "e": "Cijeli–cijeli–polu, zatim cijeli–cijeli–cijeli–polu. To daje E–F i B–C."
+  },
+  "ue-t28": {
+    "p": "Dominantni trozvuk u C-duru sadrži vodilicu jer:",
+    "c": [
+      "G–B–D uključuje B",
+      "C–E–G uključuje B",
+      "F–A–C uključuje B",
+      "A–C–E uključuje B"
+    ],
+    "e": "Terca od V jest 7. stupanj. Zato V vuče u I."
+  },
+  "ue-t29": {
+    "p": "Koja taktovska oznaka grupira u četiri?",
+    "c": [
+      "3/4",
+      "2/4",
+      "6/8 kao dva doba četvrtinke s točkom",
+      "4/4"
+    ],
+    "e": "4/4 su četiri četvrtinska doba. 6/8 je složeni dvočlani, osjeća se u dva."
+  },
+  "ue-t30": {
+    "p": "Do i sol u C-duru jesu tonovi:",
+    "c": [
+      "C i G (tonika i dominanta)",
+      "C i F",
+      "B i C",
+      "G i D"
+    ],
+    "e": "Do = 1 = C. Sol = 5 = G. Zajedno ocrtavaju put od tonike do dominante."
+  },
+  "uf-d1": {
+    "p": "U duru vodilica želi:",
+    "c": [
+      "Pasti kvintu",
+      "Dići se polustepen do tonike",
+      "Pasti polustepen do šestog stupnja",
+      "Skočiti tercu do medijante"
+    ],
+    "e": "Si ide u do. Taj polustepen napetost je koju trozvuk zatim otpušta."
+  },
+  "uf-d2": {
+    "p": "Paralelna kvinta jest:",
+    "c": [
+      "Dva glasa udaljena za kvintu koji zatim prijeđu u drugu kvintu",
+      "Dva glasa udaljena za tercu koji ostanu na terci",
+      "Mala terca",
+      "Kvinta koja se pojavi jednom, zatim postane seksta"
+    ],
+    "e": "Uzastopne čiste kvinte između istog para glasova. Klasični SATB drži ih pogreškom."
+  },
+  "uf-d3": {
+    "p": "Metar jest:",
+    "c": [
+      "Boja zvuka",
+      "Grupiranje doba (3/4 naspram 4/4, i tako dalje)",
+      "Samo predznaci",
+      "Brzina pulsa"
+    ],
+    "e": "Metar je kako se doba okupljaju. Boja zvuka je boja. Tonalitet je središte visine."
+  },
+  "uf-d4": {
+    "p": "Akord V u C-duru jest:",
+    "c": [
+      "F-dur",
+      "G-dur",
+      "A-mol",
+      "B umanjeno"
+    ],
+    "e": "V je građen na petom stupnju: G–B–D."
+  },
+  "uf-d5": {
+    "p": "Boja zvuka jest:",
+    "c": [
+      "Koliko je skladba brza",
+      "Zašto flauta i violina na istoj visini tona i dalje zvuče različito",
+      "Taktovska oznaka",
+      "Koliko je nota glasna"
+    ],
+    "e": "Ista visina, ista glasnoća, različit izvor — taj ostatak jest boja zvuka."
+  },
+  "uf-d6": {
+    "p": "3+3+2 kao uzorak osminki isto je što i:",
+    "c": [
+      "Ravni 4+4 bez pomaka naglaska",
+      "Uobičajeno tresillo / grupiranje nalik claveu 3-3-2 unutar 8",
+      "Takt 3/4 od tri četvrtinke s točkom",
+      "Takt 5/8 s preostalom stankom"
+    ],
+    "e": "Osam osminki, naglašeno 3-3-2. Nije isti naglasak kao 4-4."
+  },
+  "uf-d7": {
+    "p": "V7 u C-duru jest skup visina:",
+    "c": [
+      "G–B–D–E",
+      "C–E–G–B",
+      "G–B–D–F",
+      "F–A–C–E"
+    ],
+    "e": "G-dur trozvuk plus mala septima F. F je 4. stupanj, septima akorda."
+  },
+  "uf-d8": {
+    "p": "U SATB-u udvostručenje vodilice akorda V rizično je jer:",
+    "c": [
+      "Obje se vodilice žele dići i nastaju paralele ili nedostaje terca",
+      "Vodilica nije akordski ton od V",
+      "Metar pretvara u 3/4",
+      "V tada postaje IV"
+    ],
+    "e": "Dva si, dva razrješenja u do — šuplji unisoni ili ispuštena terca."
+  },
+  "uf-d9": {
+    "p": "Križanje glasova u SATB-u jest:",
+    "c": [
+      "Alt iznad soprana (ili tenor iznad alta) u istom trenutku",
+      "Dva glasa u unisonu",
+      "Skok sekste",
+      "Sopran ide ispod mjesta na kojem je alt upravo bio, nakon što je alt otišao"
+    ],
+    "e": "Križanje je istodobno: niži naziv sjedi iznad višeg naziva. Preklapanje je slijedni rođak."
+  },
+  "uf-d10": {
+    "p": "V/V u C-duru jest:",
+    "c": [
+      "G ili G7",
+      "D ili D7, usmjereno na G",
+      "E ili E7",
+      "F ili F7"
+    ],
+    "e": "Dominanta dominante. D je kvinta od G."
+  },
+  "uf-d11": {
+    "p": "Pivotni akord jest:",
+    "c": [
+      "Akord koji pripada objema tonalitetima i može biti zglob modulacije",
+      "Akord koji postoji samo u novom tonalitetu",
+      "Uvijek V7 nove tonike",
+      "Prva stanka nakon dvostruke crte"
+    ],
+    "e": "Jedna zvukovnost, dva rimska broja — po jedan u svakom tonalitetu."
+  },
+  "uf-d12": {
+    "p": "Paralelne oktave tretiraju se kao paralelne kvinte jer:",
+    "c": [
+      "I oktave su čisti intervali u zaključanom hodu i ruše neovisnost",
+      "Oktave su disonantne",
+      "Oktave mijenjaju metar",
+      "Oktave automatski udvostručuju vodilicu"
+    ],
+    "e": "Dva glasa u uzastopnim čistim oktavama prestaju biti dva glasa."
+  },
+  "uf-d13": {
+    "p": "Ritam naspram metra:",
+    "c": [
+      "Ritam je mreža; metar je uzorak na njoj",
+      "Metar grupira doba; ritam je uzorak dugo–kratko koji ta doba nose",
+      "Dva su naziva za tempo",
+      "Oba znače boju zvuka"
+    ],
+    "e": "4/4 može nositi ritam 3+3+2. Mreža naspram crteža."
+  },
+  "uf-d14": {
+    "p": "Visina tona naspram harmonije:",
+    "c": [
+      "Visina tona je jedna visina; harmonija je kako se visine slažu i kako se ti slogovi miču",
+      "Harmonija je tempo; visina tona je metar",
+      "Isto su što i boja zvuka",
+      "Visina tona je samo glasnoća"
+    ],
+    "e": "Jedan B jest visina tona. G–B–D koji ide u C–E–G jest harmonija."
+  },
+  "uf-d15": {
+    "p": "Septima od V7 u C-duru (ton F) želi:",
+    "c": [
+      "Dići se u G",
+      "Skočiti u B",
+      "Pasti postupno u E",
+      "Ostati kao zajednički ton u I"
+    ],
+    "e": "Septime akorda razrješavaju se nadolje. F u E daje tercu od I."
+  },
+  "uf-d16": {
+    "p": "U akordu V, G-dur, vodilica od C jest:",
+    "c": [
+      "G, osnovni ton",
+      "D, kvinta",
+      "F, septima koja još nije tu",
+      "B, terca od V"
+    ],
+    "e": "7. stupanj tonaliteta terca je od V. To je nositelj si–do."
+  },
+  "uf-d17": {
+    "p": "Naglašavanje osam osminki kao 3+3+2 umjesto 2+2+2+2 mijenja:",
+    "c": [
+      "Ukupan broj osminki",
+      "Tonalitet",
+      "Unutarnje grupiranje, ne duljinu ciklusa",
+      "Tonički trozvuk"
+    ],
+    "e": "I dalje osam. Tijelo takta se pomaknulo, kao 3+2 naspram 2+3 u 5/4."
+  },
+  "uf-d18": {
+    "p": "Ako tenor pjeva iznad alta u istom trenutku, pogreška je:",
+    "c": [
+      "Samo paralelna kvinta",
+      "Križanje glasova",
+      "Pivotni akord",
+      "Udvostručeni osnovni ton"
+    ],
+    "e": "Tenor je niži naziv. Iznad alta trake su zamijenjene."
+  },
+  "uf-d19": {
+    "p": "Na V u osnovnom obliku u SATB-u najsigurnije udvostručenje jest:",
+    "c": [
+      "Vodilica (terca)",
+      "Osnovni ton",
+      "Dvije različite vodilice u altu i tenoru",
+      "Septima, ako u akordu nema septime"
+    ],
+    "e": "Udvostruči G od G-dura. Ostavi B (si) u jednom glasu da se može jedinstveno dići."
+  },
+  "uf-d20": {
+    "p": "Savršena autentična kadenca u C-duru najbliža je:",
+    "c": [
+      "F–C sa sopranom na C",
+      "G–C (ili G7–C) sa sopranom koji završava na C i oba akorda u osnovnom obliku",
+      "Am–C",
+      "D–G"
+    ],
+    "e": "V(7)–I, osnovni tonovi u basu, tonika u sopranu."
+  },
+  "uf-d21": {
+    "p": "Dva glasa na kvinti koji drže kvintu dok jedan ponavlja, a drugi se miče, jesu:",
+    "c": [
+      "Paralelne kvinte",
+      "Koso gibanje, ne paralelno",
+      "Modulacija",
+      "Udvostručena vodilica"
+    ],
+    "e": "Paralele traže da se oba glasa miču. Koso gibanje jedno drži."
+  },
+  "uf-d22": {
+    "p": "Koji par odvaja boju zvuka od visine tona?",
+    "c": [
+      "C4 na flauti naspram C4 na klarinetu",
+      "C4 naspram D4 na istoj flauti",
+      "3/4 naspram 4/4",
+      "p naspram f na jednom tonu"
+    ],
+    "e": "Ista visina, različit izvor. C u D jest visina tona; metar i dinamika druge su osi."
+  },
+  "uf-d23": {
+    "p": "v (molska dominanta) naspram V u molu:",
+    "c": [
+      "Isti su akord",
+      "v rabi sniženi sedmi stupanj; V povisuje vodilicu",
+      "v je uvijek pivot u srodni dur",
+      "V se ne može pojaviti u molu"
+    ],
+    "e": "U A-molu v je E–G–B; V je E–G♯–B. Povisilica je vodilica."
+  },
+  "uf-d24": {
+    "p": "V/ii u C-duru jest:",
+    "c": [
+      "D7, usmjereno na G",
+      "A ili A7, usmjereno na D-mol",
+      "E7, usmjereno na A-mol",
+      "B7, usmjereno na E"
+    ],
+    "e": "ii je D-mol. Dominanta od D jest A."
+  },
+  "uf-d25": {
+    "p": "Am u C-duru može pivotirati u A-mol kao:",
+    "c": [
+      "V od A-mola",
+      "I od A-mola (vi od C postaje i od A)",
+      "IV od A-mola",
+      "vii° od A-mola"
+    ],
+    "e": "Isti trozvuk, dva naziva: vi u C-duru, i u A-molu. Udžbenički dijatonski pivot."
+  },
+  "uf-d26": {
+    "p": "Sopran na G4, alt na B4 u isto vrijeme jest:",
+    "c": [
+      "Ispravan razmak",
+      "Križanje glasova (alt iznad soprana)",
+      "Paralelna oktava",
+      "Sporedna dominanta"
+    ],
+    "e": "Alt je niži naziv, ali sjedi više. Križanje, ne samo tijesan slog."
+  },
+  "uf-d27": {
+    "p": "U V7–I vodilica i septima akorda idu:",
+    "c": [
+      "Obje gore",
+      "Obje dolje",
+      "Suprotno: vodilica gore, septima dolje",
+      "U paralelnim kvintama po nacrtu"
+    ],
+    "e": "B se diže u C; F pada u E. Protivni tonovi težnje."
+  },
+  "uf-d28": {
+    "p": "6/8 osjećeno u dva naspram 3/4 osjećenog u tri razlika je:",
+    "c": [
+      "Tonaliteta",
+      "Boje zvuka",
+      "Inventara visina",
+      "Metra (složeni dvočlani naspram jednostavnog tročlanog)"
+    ],
+    "e": "Šest osminki može biti 3+3 (6/8) ili 2+2+2 (3/4). Grupiranje, ne broj nota."
+  },
+  "uf-d29": {
+    "p": "Harmonijski ritam jest:",
+    "c": [
+      "Koliko se često mijenja akord",
+      "Koliko je doba brzo, uvijek",
+      "Boja zbora",
+      "Samo donji broj taktovske oznake"
+    ],
+    "e": "Jedan akord u taktu naspram četiri akorda u taktu jest harmonijski ritam, ne sam tempo."
+  },
+  "uf-d30": {
+    "p": "Nepotpun V7 u četiri glasa obično izostavlja:",
+    "c": [
+      "Septimu",
+      "Tercu (vodilicu)",
+      "Kvintu",
+      "Osnovni ton"
+    ],
+    "e": "Zadrži osnovni ton, tercu, septimu — nositelje. Kvinta je ona koja se može žrtvovati."
+  },
+  "uf-t1": {
+    "p": "Septima dominantnog septakorda želi:",
+    "c": [
+      "Dići se",
+      "Pasti postupno",
+      "Skočiti sekstu",
+      "Ostati kao zajednički ton"
+    ],
+    "e": "Septime akorda razrješavaju se nadolje. Vodilice se razrješavaju prema gore. To su različiti poslovi."
+  },
+  "uf-t2": {
+    "p": "U SATB-u križanje glasova jest:",
+    "c": [
+      "Alt pjeva više od soprana (ili tenor iznad alta) u tom trenutku",
+      "Dva glasa udvostručuju isti ton u unisonu",
+      "Glas preklapa prethodnu visinu susjeda",
+      "Skok veći od oktave u jednom glasu"
+    ],
+    "e": "Glasovi imaju trake. Križanje je kad niži naziv sjedi iznad višeg naziva."
+  },
+  "uf-t3": {
+    "p": "D7 u tonalitetu C jest:",
+    "c": [
+      "Tonika",
+      "V/V — sporedna dominanta usmjerena na G",
+      "iv",
+      "Napuljski akord"
+    ],
+    "e": "D je kvinta od G. D7 tonicizira G, dominantu od C."
+  },
+  "uf-t4": {
+    "p": "Visina tona najbliža je:",
+    "c": [
+      "Koliko je nota visoka ili niska",
+      "Koliko nota traje",
+      "Koji instrument svira",
+      "Koliko je glasna"
+    ],
+    "e": "Frekvencija. Trajanje, boja zvuka i glasnoća druge su osi."
+  },
+  "uf-t5": {
+    "p": "Skladba u 5/4 grupirana 3+2 naspram 2+3. Što se promijenilo?",
+    "c": [
+      "Tonalitet",
+      "Unutarnji naglasak metra, ne broj doba",
+      "Harmonijski ritam akorda",
+      "Gornji broj taktovske oznake"
+    ],
+    "e": "I dalje pet. Tijelo takta se pomaknulo."
+  },
+  "uf-t6": {
+    "p": "Harmonija jest:",
+    "c": [
+      "Jedna visina u vremenu",
+      "Kako visine tona zvuče zajedno i kako se ti slogovi miču",
+      "Brzina doba",
+      "Boja jednog instrumenta"
+    ],
+    "e": "Okomiti slogovi plus njihovo gibanje. Melodija je rođak u jednoj liniji."
+  },
+  "uf-t7": {
+    "p": "U C-duru vodilica jest:",
+    "c": [
+      "C",
+      "F",
+      "B",
+      "A"
+    ],
+    "e": "Sedmi stupanj: B. Diže se u C."
+  },
+  "uf-t8": {
+    "p": "Koji je par paralelna kvinta?",
+    "c": [
+      "Bas C→D dok tenor G→A (oba idu C–G u D–A)",
+      "Bas C→D dok tenor G→G",
+      "Bas C→E dok tenor G→C (kvinta pa seksta)",
+      "Bas C→G dok tenor G→C (protivno gibanje u oktave)"
+    ],
+    "e": "C–G i D–A uzastopne su čiste kvinte u ista dva glasa."
+  },
+  "uf-t9": {
+    "p": "V7 od C želi koja dva razrješenja?",
+    "c": [
+      "B dolje u A, F gore u G",
+      "B gore u C, F dolje u E",
+      "G gore u A, D dolje u C",
+      "B gore u D, F dolje u D"
+    ],
+    "e": "Vodilica gore, septima dolje. Osnovni ton G smije skočiti u C u basu."
+  },
+  "uf-t10": {
+    "p": "E7 u C-duru jest:",
+    "c": [
+      "V/ii",
+      "V/IV",
+      "V/V",
+      "V/vi, tonicizira A-mol"
+    ],
+    "e": "E je kvinta od A. G♯ je posuđena vodilica od A."
+  },
+  "uf-t11": {
+    "p": "Sopran silazi s G5 na E5; alt je bio na F5 i ostaje. To jest:",
+    "c": [
+      "Križanje u novom trenutku ako je alt sada iznad soprana",
+      "Uvijek samo dopušteno preklapanje",
+      "Paralelna kvinta",
+      "Sporedna dominanta"
+    ],
+    "e": "Ako alt ostane na F5, a sopran je sada na E5, alt je iznad soprana: križanje."
+  },
+  "uf-t12": {
+    "p": "I od C-dura kao pivot u G-dur jest:",
+    "c": [
+      "V od G",
+      "IV od G? Ne — I od C jest IV od G",
+      "ii od G",
+      "vii° od G"
+    ],
+    "e": "C-dur = I u C = IV u G. Dijatonski pivot u dominantni tonalitet."
+  },
+  "uf-t13": {
+    "p": "Što je metar, što ritam? 4/4 s claveom 3+3+2.",
+    "c": [
+      "4/4 je ritam; 3+3+2 je metar",
+      "4/4 je metar (mreža); 3+3+2 je ritam (uzorak naglaska)",
+      "Oba su boja zvuka",
+      "Oba su harmonija"
+    ],
+    "e": "Oznaka naspram grupiranja unutar osam osminki."
+  },
+  "uf-t14": {
+    "p": "Udvostručenje B u G-dur akordu u C-duru jest udvostručenje:",
+    "c": [
+      "Osnovnog tona od V",
+      "Kvinte od V",
+      "Vodilice (terce od V)",
+      "Septime od V7"
+    ],
+    "e": "B je si. Samo jedan primjerak, i treba se dići."
+  },
+  "uf-t15": {
+    "p": "Bas C–G, tenor G–D: C–G je oktava, G–D je kvinta. Ovo jest:",
+    "c": [
+      "Paralelne kvinte",
+      "Paralelne oktave",
+      "Nisu paralelne kvinte (vrsta intervala se promijenila)",
+      "Udvostručena vodilica"
+    ],
+    "e": "Oktava pa kvinta. Paralelne kvinte traže dvije uzastopne čiste kvinte."
+  },
+  "uf-t16": {
+    "p": "Koja os ostaje ako se visina, glasnoća i trajanje podudaraju?",
+    "c": [
+      "Gornji broj metra",
+      "Rimski broj harmonije",
+      "Boja zvuka",
+      "Stupanj ljestvice"
+    ],
+    "e": "Boja izvora. To je ostatak usklađenog tona."
+  },
+  "uf-t17": {
+    "p": "A7 u C-duru usmjerava na:",
+    "c": [
+      "G (V/V)",
+      "D-mol (V/ii) ili D-dur ako se D tonicizira",
+      "F (V/IV)",
+      "E-mol (V/iii)"
+    ],
+    "e": "A je V od D. U C-duru to je obično V/ii."
+  },
+  "uf-t18": {
+    "p": "Preklapanje bez križanja: sopran ide na visinu ispod one na kojoj je alt upravo bio, ali alt se već pomaknuo više. Istodobni presjek je dopušten; imenovana pogreška jest:",
+    "c": [
+      "Paralelne oktave",
+      "Preklapanje glasova",
+      "Pivot",
+      "Grupiranje 3+3+2"
+    ],
+    "e": "Preklapanje je slijedno: gornji glas zaroni ispod prethodne niže visine."
+  },
+  "uf-t19": {
+    "p": "F♯ u D-dur akordu u C-duru tu je jer:",
+    "c": [
+      "F♯ je dijatonski u C-duru",
+      "D-dur jest V od G — sporedna dominanta posuđuje F♯ kao vodilicu od G",
+      "F♯ je septima od G7",
+      "F♯ je tonika od C"
+    ],
+    "e": "V/V povisuje tercu od ii. Ta terca vodilica je od G."
+  },
+  "uf-t20": {
+    "p": "G–C u basu sa sopranom B–C kadenca je čije je ime najbliže:",
+    "c": [
+      "Plagalnoj (IV–I)",
+      "Prijevarnoj (V–vi)",
+      "Savršenoj autentičnoj ako su oba akorda V–I u osnovnom obliku",
+      "Polukadenci"
+    ],
+    "e": "V–I, osnovni tonovi u basu, sopran završava na tonici: savršena autentična kadenca."
+  },
+  "uf-t21": {
+    "p": "Što je visina tona, a ne harmonija?",
+    "c": [
+      "Akord je V7",
+      "Ton je D5",
+      "Progresija je ii–V–I",
+      "Bas arpeggira I"
+    ],
+    "e": "Jedna imenovana visina. Ostalo su slogovi ili slijedovi."
+  },
+  "uf-t22": {
+    "p": "Osminke 3+3+2 zauzimaju isti raspon kao:",
+    "c": [
+      "Takt 3/4 u osminkama (šest osminki)",
+      "Četiri četvrtinke od 4/4 (osam osminki)",
+      "Takt 5/8",
+      "Tri četvrtinke s točkom od 9/8"
+    ],
+    "e": "Osam osminki = 4/4. Naglasci nisu 4+4."
+  },
+  "uf-t23": {
+    "p": "Koji SATB presjek jest križanje?",
+    "c": [
+      "Sopran C5, alt E4, tenor G3, bas C3",
+      "Sopran E4, alt G4, tenor C4, bas C3",
+      "Sopran G4, alt E4, tenor C4, bas G2",
+      "Sopran C5, alt G4, tenor E4, bas C3"
+    ],
+    "e": "Alt G4 sjedi iznad soprana E4. Nazivi i visine se ne slažu."
+  },
+  "uf-t24": {
+    "p": "Septima akorda od G7 i vodilica od C jesu:",
+    "c": [
+      "Isti ton F",
+      "F i B, razrješavaju se u suprotnim smjerovima",
+      "Oba B",
+      "Oba G"
+    ],
+    "e": "F pada; B se diže. Ne mijenjaj te poslove."
+  },
+  "uf-t25": {
+    "p": "Pivot iz C-dura u A-mol pomoću Am tretira Am kao:",
+    "c": [
+      "V u oba tonaliteta",
+      "vi u C-duru i i u A-molu",
+      "IV u C-duru i V u A-molu",
+      "vii° u oba tonaliteta"
+    ],
+    "e": "Zglob srodnog tonaliteta: vi ↔ i."
+  },
+  "uf-t26": {
+    "p": "Zašto klasični SATB izbjegava paralelne kvinte?",
+    "c": [
+      "Kvinte su disonantne",
+      "Uzastopne čiste kvinte stapaju dva glasa i slabe neovisnost",
+      "Uvijek udvostručuju vodilicu",
+      "Mijenjaju 4/4 u 3/4"
+    ],
+    "e": "Neovisnost linije, ne akustična bol. Oktave dobivaju istu zabranu."
+  },
+  "uf-t27": {
+    "p": "V/IV u C-duru jest:",
+    "c": [
+      "C7, usmjereno na F",
+      "G7, usmjereno na C",
+      "D7, usmjereno na G",
+      "E7, usmjereno na A"
+    ],
+    "e": "Dominanta od F jest C, obično kao C7 (posuđeni B♭)."
+  },
+  "uf-t28": {
+    "p": "Tenor i bas na kvinti, oba se dižu za sekundu, daju:",
+    "c": [
+      "Paralelnu kvintu",
+      "Koso gibanje",
+      "Preklapanje glasova po definiciji",
+      "Pivotni akord"
+    ],
+    "e": "Ista dva glasa, uzastopne čiste kvinte: udžbenička pogreška."
+  },
+  "uf-t29": {
+    "p": "Metar, ritam, boja zvuka, visina tona, harmonija — što imenuje boju, a ne vrijeme ili visinu?",
+    "c": [
+      "Metar",
+      "Ritam",
+      "Boja zvuka",
+      "Visina tona"
+    ],
+    "e": "Boja zvuka jest boja izvora. Metar i ritam su vrijeme; visina tona je visina; harmonija je složena visina."
+  },
+  "uf-t30": {
+    "p": "Ako i alt i tenor uzmu B u G akordu u C-duru, vjerojatna cijena vođenja glasova jest:",
+    "c": [
+      "Udvostručeni osnovni ton, što je poželjno",
+      "Paralelni unisoni ili oktave u C, ili nedostajuća terca u I",
+      "Naglasak 3+3+2",
+      "Promjena boje zvuka"
+    ],
+    "e": "Dvije vodilice obje žele C. To je zamka udvostručenja vodilice."
+  },
+  "ua-d1": {
+    "p": "Moduliraj iz G-dura u E-mol pomoću B7. Sopran drži D♯. Taj D♯ mora:",
+    "c": [
+      "Pasti u C",
+      "Dići se u E, novu toniku",
+      "Skočiti u A",
+      "Pasti u D♮ kao zajednički ton"
+    ],
+    "e": "D♯ je vodilica od E. Vodilice se razrješavaju prema gore."
+  },
+  "ua-d2": {
+    "p": "U tom B7 (B–D♯–F♯–A) A je septima i treba:",
+    "c": [
+      "Dići se u B",
+      "Pasti u G, što je mala terca od E",
+      "Ostati na A",
+      "Skočiti u E"
+    ],
+    "e": "Septima nadolje u G daje molsku kakvoću cilja."
+  },
+  "ua-d3": {
+    "p": "Bas će ići B → E. Tenor je na F♯. Da izbjegne paralelne kvinte s basom, tenor ne smije:",
+    "c": [
+      "Ići F♯ → C♯ (to bi dalo B–F♯ u E–C♯, par kvinti)",
+      "Stupiti u E",
+      "Stupiti u G ako je udvostručenje sređeno",
+      "Držati F♯ kao zajednički ton u Em"
+    ],
+    "e": "B–F♯ je kvinta; E–C♯ je kvinta. Ista dva glasa, uzastopne kvinte."
+  },
+  "ua-d4": {
+    "p": "Pivotni akord u modulaciji jest:",
+    "c": [
+      "Akord koji pripada objema tonalitetima i rabi se kao zglob",
+      "Akord koji postoji samo u novom tonalitetu",
+      "Prvi akord nakon dvostruke crte",
+      "Sporedna dominanta koja se ne može prepisati u starom tonalitetu"
+    ],
+    "e": "Zglob ima dva naziva, po jedan u svakom tonalitetu."
+  },
+  "ua-d5": {
+    "p": "V/V u G-duru jest:",
+    "c": [
+      "C",
+      "A7 (ili A-dur), usmjereno na D, dominantu od G",
+      "F-mol",
+      "E♭"
+    ],
+    "e": "Dominanta dominante: A, često kao A7."
+  },
+  "ua-d6": {
+    "p": "Četiri glasa, potpun E-mol trozvuk nakon B7, sopran na E i alt na G. Siguran izbor tenora jest:",
+    "c": [
+      "C♯",
+      "E (udvostručenje tonike) ili B (kvinta)",
+      "D♯",
+      "A"
+    ],
+    "e": "Trozvuk je E–G–B. Tenor uzima E ili B. C♯, D♯ i A ostaci su od B7."
+  },
+  "ua-d7": {
+    "p": "Iz G-dura u E-mol: koji je dijatonski trozvuk najglađi pivot?",
+    "c": [
+      "F♯ umanjeno, samo u G-duru",
+      "Em (vi u G-duru, i u Em) ili Am (ii u G-duru, iv u Em) ili G (I / III)",
+      "A♯ umanjeno",
+      "B7, koji je kromatski u G-duru"
+    ],
+    "e": "Zajednički dijatonski trozvuci su zglob. B7 je potvrdna dominanta, ne sam pivot."
+  },
+  "ua-d8": {
+    "p": "U B7–Em u SATB-u udvostručenje D♯ u B7 loše je jer:",
+    "c": [
+      "D♯ je kvinta od B7",
+      "Udvostručena je vodilica od E; oba primjerka žele E",
+      "D♯ nije u B7",
+      "Stvara metar 3+3+2"
+    ],
+    "e": "Jedna vodilica. Dvije tjeraju paralelne unisone/oktave ili nasukanu tercu."
+  },
+  "ua-d9": {
+    "p": "Bas B3–E3, alt F♯4–C♯4: imenuj pogrešku.",
+    "c": [
+      "Samo preklapanje glasova",
+      "Paralelne oktave sa sopranom",
+      "Paralelne kvinte (B–F♯ u E–C♯)",
+      "Udvostručeni osnovni ton od Em"
+    ],
+    "e": "Isti par, dvije čiste kvinte u sličnom gibanju."
+  },
+  "ua-d10": {
+    "p": "C-dur kao pivot iz G-dura u E-mol jest:",
+    "c": [
+      "I od G i VI od Em — dijatonski zglob",
+      "V obaju tonaliteta",
+      "V/V od Em",
+      "Uopće nije u E-molu"
+    ],
+    "e": "C je IV u G-duru i VI u Em. Oba tonaliteta ga posjeduju."
+  },
+  "ua-d11": {
+    "p": "V7/vi u G-duru jest:",
+    "c": [
+      "E7, usmjereno na Am",
+      "B7, usmjereno na Em",
+      "A7, usmjereno na D",
+      "D7, usmjereno na G"
+    ],
+    "e": "vi je E-mol. Njegova dominanta jest B, obično B7."
+  },
+  "ua-d12": {
+    "p": "Sopran D♯5–E5, alt E5–G4 u trenutku B7–Em. Nakon poteza alt je ispod; tijekom poteza sopran se diže kroz staru visinu alta. Ovo jest:",
+    "c": [
+      "Potpuno istodobno križanje ako u jednom presjeku zauzmu obrnuti redoslijed visina",
+      "Uvijek paralelne kvinte",
+      "Pivotni akord",
+      "Dopušteno jer vodilice smiju slobodno križati"
+    ],
+    "e": "Provjeri presjek: ako je alt još na E5 dok je sopran još na D♯5, alt je iznad soprana — križanje. Preklapanje ako je alt već otišao."
+  },
+  "ua-d13": {
+    "p": "Da se iz G-dura tonicizira D-dur, udžbenički akord jest:",
+    "c": [
+      "G7",
+      "A7 (V7 od D)",
+      "E7 (V7 od A)",
+      "C7 (V7 od F)"
+    ],
+    "e": "A7 je V7/V u G-duru. G7 bi usmjerio kući prema C ili ostao u G-duru kao V7 od C, ne od D."
+  },
+  "ua-d14": {
+    "p": "Aditivno 3+3+2 unutar takta 4/4 naspram prepisa kao 3/8+3/8+2/8:",
+    "c": [
+      "Mijenja skup visina",
+      "Isto je grupiranje s različitom notacijom",
+      "Stvara paralelne kvinte",
+      "Udvostručuje vodilicu"
+    ],
+    "e": "Istih osam osminki, isti naglasci. Oznaka naspram grupa pod gredom."
+  },
+  "ua-d15": {
+    "p": "Bm u G-duru koji pivotira prema E-molu jest:",
+    "c": [
+      "iii od G i v od Em (dijatonski u oba ako je E prirodni mol)",
+      "V obaju",
+      "N6 od Em",
+      "V/V od G"
+    ],
+    "e": "B–D–F♯: iii u G-duru, v u E prirodnom molu. Ako treba V od Em, povisuje se D♯ i napušta pivot."
+  },
+  "ua-d16": {
+    "p": "Skrivene (izravne) kvinte u savršenu autentičnu kadencu: sopran i bas u sličnom gibanju u kvintu, sopran skače. Konzervativna škola:",
+    "c": [
+      "Uvijek ih dopušta",
+      "Drži ih blažim rođakom paralela, često zabranjenima kad sopran skače",
+      "Zove ih pivotom",
+      "Rabi ih da udvostruči vodilicu"
+    ],
+    "e": "Nisu uzastopne kvinte, ali pristup je i dalje grub ako gornji glas skače."
+  },
+  "ua-d17": {
+    "p": "Nakon B7 potpun Em trozvuk u SATB-u treba koje visinske razrede?",
+    "c": [
+      "E, G, B (D♯ mora otići)",
+      "E, G♯, B",
+      "E, A, B",
+      "B, D♯, F♯"
+    ],
+    "e": "E-mol jest E–G–B. D♯ se razrješio; A je pao; F♯ se pomaknuo ili postao B/E."
+  },
+  "ua-d18": {
+    "p": "Tenor F♯3, alt A3, sopran D♯4, bas B2 na B7: opsezi su dopušteni. Ako tenor zatim pjeva G4 dok je alt na G4 i ide prema… čekaj — ako tenor skoči iznad nove visine alta, pazi na:",
+    "c": [
+      "Promjenu metra",
+      "Križanje ili preklapanje na razrješenju",
+      "Novi predznaci automatski",
+      "Pomak boje zvuka"
+    ],
+    "e": "Skokovi unutarnjih glasova mjesto su gdje se SATB trake lome. Prati oba presjeka."
+  },
+  "ua-d19": {
+    "p": "Lanac V7/ii – V7/V – V7 – I u C-duru jest:",
+    "c": [
+      "D7–A7–G7–C",
+      "A7–D7–G7–C",
+      "E7–A7–D7–G",
+      "B7–E7–A7–D"
+    ],
+    "e": "Svaka dominanta usmjerava na sljedeću: A→D, D→G, G→C."
+  },
+  "ua-d20": {
+    "p": "Zašto B7 nije pivot između G-dura i E-mola?",
+    "c": [
+      "Dijatonski je u oba",
+      "Sadrži D♯, koji nije akordski ton nijednog dijatonskog G-dur trozvuka",
+      "To je I od G",
+      "Pivoti moraju biti stanke"
+    ],
+    "e": "Pivoti su članovi obaju tonaliteta u klasičnoj praksi. B7 je kromatski u G-duru (V7/vi) i V7 u Em."
+  },
+  "ua-d21": {
+    "p": "Sopran i bas oba skaču C4→G4 dok unutarnji glasovi drže: vanjski interval ide iz unisona (ili oktave) u oktavu. To jest:",
+    "c": [
+      "Paralelne oktave ako su bili oktavu udaljeni i takvi ostanu dok se oba miču",
+      "Uvijek kvinta",
+      "3+3+2",
+      "Dopušteno jer unutarnji glasovi i dalje stoje"
+    ],
+    "e": "Ako vanjski počnu C3–C4 i oba skoče na G, napisane su paralelne oktave."
+  },
+  "ua-d22": {
+    "p": "U Em, V7–i sa sopranom D♯–E, basom B–E, altom A–G, tenorom F♯–E: provjeri kvinte.",
+    "c": [
+      "B–F♯ u E–E jest kvinta koja postaje unison — nije paralelna kvinta",
+      "Taj put tenora jesu paralelne kvinte s basom",
+      "Alt A–G jest paralelna kvinta sa sopranom",
+      "Vodilica je pala"
+    ],
+    "e": "Bas i tenor počinju kvintom i idu u unison. Vrsta intervala se promijenila; nisu paralelne kvinte. Udvostručenje tonike u tenoru je u redu."
+  },
+  "ua-d23": {
+    "p": "Sporedne dominante posuđuju predznake iz:",
+    "c": [
+      "Tonaliteta akorda koji toniciziraju, na trenutak",
+      "Samo istoimenog dura, uvijek",
+      "Samo napuljskog područja",
+      "Taktovske oznake"
+    ],
+    "e": "V/X treba vodilicu od X, čak i kad X nije dom."
+  },
+  "ua-d24": {
+    "p": "Am kao pivot G-dur → E-mol: nazivi su:",
+    "c": [
+      "I od G, i od Em",
+      "ii od G, iv od Em",
+      "V od G, V od Em",
+      "vii° obaju"
+    ],
+    "e": "A–C–E: ii u G-duru, iv u Em. Vrlo čest zglob srodnih tonaliteta."
+  },
+  "ua-d25": {
+    "p": "Ako alt na B7 uzme A (septimu) i digne se u B prema Em, cijene su:",
+    "c": [
+      "Septima se digla, G može nedostajati, a B može udvostručiti osjetljiv ton",
+      "Dopušteno 3+3+2",
+      "Obvezna pikardijska terca",
+      "Paralelna kvarta, koju ovaj stil uvijek želi"
+    ],
+    "e": "Septime padaju. Dizanje A također se bori s potrebom za G, malom tercom od Em."
+  },
+  "ua-d26": {
+    "p": "Primjer preklapanja u SATB-u: alt sjedi na C4 pa skače na F4; sopran zatim ide na B3. Nikad ne zauzimaju obrnuti red na jednom napadu, ali sopran je ušao ispod posljednje visine alta. To jest:",
+    "c": [
+      "Križanje",
+      "Preklapanje",
+      "Paralelne kvinte",
+      "Pivot"
+    ],
+    "e": "Blaži rođak križanja: gornji glas zaroni ispod prethodne visine donjeg glasa."
+  },
+  "ua-d27": {
+    "p": "3+3+2 naspram hemiole 3+3 u 6/8: 2 na kraju jest:",
+    "c": [
+      "Nedostajuće doba koje mijenja tonalitet",
+      "Pomak naglaska unutar osam osminki, ne nova tonika",
+      "Udvostručenje vodilice",
+      "Križanje u SATB-u"
+    ],
+    "e": "Ista ukupna duljina kao 4+4 ili 3+3+2 naspram 2+2+2+2: grupiranje, ne visina."
+  },
+  "ua-d28": {
+    "p": "Nepotpun Em nakon B7, sopran E, alt G, bas E: tenor na D♯ značio bi:",
+    "c": [
+      "Odgođenu vodilicu koja još visi — još nije tonički trozvuk",
+      "Udvostručeni osnovni ton, što je poželjno",
+      "Automatski pivot natrag u G-dur",
+      "Paralelne kvinte sa sopranom (E u E, D♯ u D♯)"
+    ],
+    "e": "D♯ je ostatak V. Tonički akord nije potpun dok se vodilica ne razrješi."
+  },
+  "ua-d29": {
+    "p": "V/V/V u G-duru (dominanta od A, što je V/V) jest:",
+    "c": [
+      "E7, usmjereno na A, što će usmjeriti na D",
+      "D7, usmjereno na G",
+      "B7, usmjereno na E",
+      "C7, usmjereno na F"
+    ],
+    "e": "Toniciziraj tonicizatora: E7 → A(7) → D(7) → G."
+  },
+  "ua-d30": {
+    "p": "Vanjski glasovi na kvinti, protivno gibanje u drugu kvintu (bas gore za kvartu, sopran dolje za kvintu, i dalje kvinta):",
+    "c": [
+      "Uvijek dopušteno jer protivno gibanje poništava paralele",
+      "I dalje uzastopne čiste kvinte u istom paru — i dalje paralele",
+      "Udvostručena vodilica po definiciji",
+      "Promjena boje zvuka"
+    ],
+    "e": "Smjer ne spašava uzastopne čiste kvinte između ista dva glasa."
+  },
+  "ua-t1": {
+    "p": "B7 → Em. Bas B→E, sopran D♯→E. Ako tenor ide F♯→C♯, imaš:",
+    "c": [
+      "Savršenu kadencu bez pogreške",
+      "Paralelne kvinte s basom",
+      "Samo udvostručenu vodilicu",
+      "Paralelne oktave sa sopranom"
+    ],
+    "e": "B–F♯ u E–C♯. Dvije kvinte. Ne."
+  },
+  "ua-t2": {
+    "p": "Zašto se septima (A) ne smije dići?",
+    "c": [
+      "A je kvinta ciljnog akorda",
+      "Septima je disonanca koja teži nadolje; dizanje bi vjerojatno i udvostručilo vodilicu ili nasukalo malu tercu",
+      "Dizanje A dovršilo bi paralelnu kvartu, koja je uvijek zabranjena",
+      "A mora postati nova vodilica od E"
+    ],
+    "e": "Funkcija: septime padaju. Dizanje A također se bori s potrebom za G u Em."
+  },
+  "ua-t3": {
+    "p": "Sporedne dominante «posuđuju» iz:",
+    "c": [
+      "Tonaliteta akorda koji toniciziraju, nakratko",
+      "Samo srodnog dura",
+      "Samo istoimenog mola",
+      "Isključivo napuljskog područja"
+    ],
+    "e": "V/X je dominanta od X, čak i ako X nije domaća tonika."
+  },
+  "ua-t4": {
+    "p": "Srodni dur od E-mola jest:",
+    "c": [
+      "C-dur",
+      "G-dur",
+      "D-dur",
+      "A-mol"
+    ],
+    "e": "Srodni par: E-mol / G-dur. Isti predznaci, jedna povisilica."
+  },
+  "ua-t5": {
+    "p": "Preklapanje glasova (ne potpuno križanje) jest:",
+    "c": [
+      "Sopran ide ispod mjesta na kojem je alt upravo bio, čak i ako ne zauzimaju isti trenutak",
+      "Alt i tenor pjevaju isti ton u unisonu",
+      "Skok sekste u basu",
+      "Dva glasa skaču protivno za tercu"
+    ],
+    "e": "Preklapanje je blaži rođak križanja: gornji glas zaroni ispod prethodne niže visine."
+  },
+  "ua-t6": {
+    "p": "Da se iz C-dura tonicizira A-mol, udžbenički akord jest:",
+    "c": [
+      "G7",
+      "E7 (V7 od A)",
+      "D7 (V7 od G)",
+      "F7 (V7 od B♭)"
+    ],
+    "e": "E7 je V7 od A. G7 bi i dalje usmjeravao na C."
+  },
+  "ua-t7": {
+    "p": "U SATB-u udvostručenje vodilice u akordu V rizično je jer:",
+    "c": [
+      "Obje se žele dići u toniku i nastaju paralelni unisoni ili nedostaje terca",
+      "Prisiljava udvostručenu kvintu u sljedećem akordu",
+      "Vodilica nije akordski ton od V",
+      "Automatski pretvara V u vii°"
+    ],
+    "e": "Dvije vodilice, dva razrješenja u toniku — šuplje i nedopušteno u ovom stilu."
+  },
+  "ua-t8": {
+    "p": "B7 u ovoj modulaciji najbolje se zove:",
+    "c": [
+      "iv6 od G",
+      "V7 od E-mola (V7/vi ako se još misli u G-duru)",
+      "I od B",
+      "Napuljski od E"
+    ],
+    "e": "Najprije funkcija: to je dominantni septakord nove tonike E."
+  },
+  "ua-t9": {
+    "p": "G–Bm–C–B7–Em. Pivot koji prvi pripada Em kao akord toničkog područja jest:",
+    "c": [
+      "B7, već kromatski",
+      "Bm kao v od Em (i iii od G), ili C kao VI od Em (IV od G)",
+      "Samo početni G, koji ne može biti III od Em",
+      "Stanka između C i B7"
+    ],
+    "e": "Bm i C dijatonski su u oba. B7 je brava, ne zglob."
+  },
+  "ua-t10": {
+    "p": "Bas B2–E3, tenor F♯3–B3: intervali su kvinta pa kvinta (B–F♯, E–B). Pogreška?",
+    "c": [
+      "Ne — E–B je kvinta, ali čekaj: B–F♯ u E–B uzastopne su kvinte: da, paralele",
+      "Samo udvostručena kvinta u Em, nema paralele jer je bas skočio kvartu",
+      "Preklapanje glasova po definiciji",
+      "Grupiranje 3+3+2"
+    ],
+    "e": "Skok ne poništava uzastopne kvinte u istom paru. Tenor je trebao ići u E ili G, ne u B ako to čuva kvintu."
+  },
+  "ua-t11": {
+    "p": "Koji je pravopis vodilice od E nužan u B7?",
+    "c": [
+      "D♮",
+      "D♯, ne E♭, jer mora izgledati kao da se diže u E",
+      "E♭, jer pada u D",
+      "C♯"
+    ],
+    "e": "Vodilice se pišu kao stupanj ispod tonike, povisen: D♯ → E, ne E♭ → E."
+  },
+  "ua-t12": {
+    "p": "Alt A4 na B7 razrješava se u G4; sopran je već na G4. Ako dijele G4 nakon poteza, to je unison. Septima jest pala. Preostali rizik jest:",
+    "c": [
+      "Nedopušteno razrješenje septime",
+      "Gužva / razmak, ne pogreška tona težnje; udvostručenje G (terce od Em) prihvatljivo je ako se ne pretjera",
+      "Paralelne kvinte s basom automatski",
+      "Pogrešan naziv pivota"
+    ],
+    "e": "A→G ispravna je septima. Unison na terci izbor je razmaka, ne zločin paralelnih kvinti."
+  },
+  "ua-t13": {
+    "p": "V7/V u G-duru razrješava se u V7 (A7 u D7) — F♯ u A7 treba:",
+    "c": [
+      "Pasti u F♮",
+      "Dići se ili držati u D kao terca od D(7)",
+      "Skočiti u C",
+      "Postati septima od D7"
+    ],
+    "e": "F♯ je vodilica od G kad se D tonicizira? Čekaj: A7 = A–C♯–E–G. Terca je C♯ (vodilica od D) koja se diže u D. F♯ nije u A7. Terca od A7 jest C♯ → D. (Ako je pitanje F♯ kao kvinta od A7, može ići u F♯ kao tercu od D7 ili u E/D.) Vrati se u središte: C♯ se diže u D; G pada u F♯ (septima od A7 jest G, ciljna terca od D jest F♯)."
+  },
+  "ua-t14": {
+    "p": "A7 → D7: septima od A7 jest G i treba:",
+    "c": [
+      "Dići se u A",
+      "Pasti u F♯, tercu od D",
+      "Ostati na G kao zajednički ton u D7 (G je i septima od D7 — zapravo septima od D7 jest C)",
+      "Skočiti u D"
+    ],
+    "e": "G nije zajednički ton od D7 (D–F♯–A–C). G pada u F♯."
+  },
+  "ua-t15": {
+    "p": "Križanje naspram preklapanja: alt C4 i sopran E4; sljedeći napad alt D4, sopran B3. Na novom napadu sopran je ispod alta. To jest:",
+    "c": [
+      "Samo preklapanje, jer su prije bili dopušteni",
+      "Križanje u novom trenutku (alt iznad soprana)",
+      "Paralelne oktave",
+      "Sporedna dominanta"
+    ],
+    "e": "Istodoban obrnuti red = križanje, čak i ako je prethodni napad bio čist."
+  },
+  "ua-t16": {
+    "p": "Najbolji pivot iz G-dura u E-mol među ovima:",
+    "c": [
+      "F♯°7, kojem treba A♯",
+      "Am (ii / iv)",
+      "D♯° , samo u E-molu harmonijskom",
+      "B7 već zaključava Em"
+    ],
+    "e": "Am je dijatonski u oba. Ostali su kromatski u barem jednom tonalitetu."
+  },
+  "ua-t17": {
+    "p": "Zašto je udvostručenje D♯ u B7 gore od udvostručenja B?",
+    "c": [
+      "B je osnovni ton; D♯ je vodilica cilja",
+      "D♯ je septima",
+      "B se ne može udvostručiti ni u jednom akordu",
+      "D♯ nije u akordu"
+    ],
+    "e": "Udvostručenje osnovnog tona je zadano. Udvostručenje vodilice specifičan je SATB prijestup."
+  },
+  "ua-t18": {
+    "p": "Osminke 3+3+2 u taktu modulacije: dopušta li grupiranje paralelne kvinte?",
+    "c": [
+      "Da, aditivni metar poništava pravila vođenja glasova",
+      "Ne — metar je grupiranje; paralele su pogreška visinskog intervala između glasova",
+      "Samo ako je 2 stanka",
+      "Samo u preklapanju SATB-a"
+    ],
+    "e": "Vremenska mreža naspram neovisnosti glasova. Ortogonalno."
+  },
+  "ua-t19": {
+    "p": "G-dur I–vi–ii–V7/vi–vi. V7/vi jest:",
+    "c": [
+      "E7",
+      "B7, zaključava E-mol kao tonicizirani vi",
+      "A7",
+      "D7"
+    ],
+    "e": "Isti B7 kao brava modulacije G→Em, ovdje još unutar G-dura kao tonicizacija od vi."
+  },
+  "ua-t20": {
+    "p": "Sopran D♯–E, bas F♯–E: vanjski interval ide u umanjenu kvintu? F♯ u basu na B7 neuobičajen je (prvi obrat ako B nije u basu). Imenuj obrat:",
+    "c": [
+      "B7 u osnovnom obliku",
+      "B7 s F♯ u basu jest 4/3 (drugi obrat septakorda)",
+      "B7 s D♯ u basu",
+      "Već Em"
+    ],
+    "e": "Obrati septakorda: 5/3 osnovni, 6/5 prvi, 4/3 drugi, 4/2 treći. Kvinta u basu = 4/3."
+  },
+  "ua-t21": {
+    "p": "Paralelne kvinte protivnim gibanjem: bas G2→C3, sopran D5→G4 (kvinta G–D u kvintu C–G).",
+    "c": [
+      "Dopušteno jer je protivno",
+      "I dalje paralelne kvinte",
+      "Udvostručena vodilica",
+      "Pivot u srodni tonalitet"
+    ],
+    "e": "Isti par, uzastopne čiste kvinte. Protivno gibanje ih u ovom stilu ne izuzima."
+  },
+  "ua-t22": {
+    "p": "Da Em ostane potpun nakon B7 bez paralela: sopran D♯→E, alt A→G, bas B→E, tenor F♯→?",
+    "c": [
+      "C♯",
+      "B (kvinta) ili E (osnovni ton) — ne C♯, ne A, ne D♯",
+      "A",
+      "D♯"
+    ],
+    "e": "E–G–B jesu dopušteni ciljni tonovi. C♯ dao bi kvintu s basom."
+  },
+  "ua-t23": {
+    "p": "D-dur kao pivot G→Em?",
+    "c": [
+      "I od G? D je V od G i VII od Em — moguće, ali manje stabilno kao zglob toničkog područja",
+      "ii obaju",
+      "iv obaju",
+      "N6 obaju"
+    ],
+    "e": "D je V u G-duru, VII u Em. Može biti zglob, ali u G-duru i dalje zvuči dominantno, a ne kao mekani pivot vi/i."
+  },
+  "ua-t24": {
+    "p": "Ako oba unutarnja glasa uzmu D♯ na B7, čak i ako jedan zatim skoči dolje, početno stanje već:",
+    "c": [
+      "Udvostručilo je vodilicu",
+      "Udvostručilo je septimu",
+      "Stvorilo je 3+3+2",
+      "Pivotiralo je u C-dur"
+    ],
+    "e": "Prijestup je udvostručenje, ne samo razrješenje. Najprije ispravi udvostručenje."
+  },
+  "ua-t25": {
+    "p": "Boja zvuka naspram harmonije u ovoj SATB vježbi: zamjena zbora gudačima na istom B7–Em:",
+    "c": [
+      "Mijenja pogreške vođenja glasova",
+      "Mijenja boju, ne pogreške intervala",
+      "Stvara novi pivot",
+      "Uklanja vodilicu"
+    ],
+    "e": "Paralelne kvinte činjenice su visinskog intervala. Boja zvuka ih ne poništava."
+  },
+  "ua-t26": {
+    "p": "E7 kao V/vi od G tonicizirao bi:",
+    "c": [
+      "E-mol",
+      "A-mol, ne E-mol (vi od G jest Em; V/vi jest B7. E7 je V/ii, usmjereno na Am)",
+      "D-dur",
+      "C-dur"
+    ],
+    "e": "Pazi na kosu crtu: V/vi u G-duru jest B7→Em. E7 je V od Am (V/ii)."
+  },
+  "ua-t27": {
+    "p": "Alt G4 pa F♯4; sljedeći napad soprana G4. Ne dijele obrnut trenutak. Sopran je s visine doskočio na prethodnu visinu alta. Konzervativno preklapanje?",
+    "c": [
+      "Da — sopran je ušao na visinu koju je alt upravo napustio, odozgo; neki tekstovi i dalje označuju preklapanje",
+      "Ne — preklapanje je samo ako sopran ide ispod te visine",
+      "To je paralelna kvinta",
+      "To je udvostručena vodilica"
+    ],
+    "e": "Standardno preklapanje: gornji glas ide ispod prethodne visine donjeg glasa, ne samo na nju."
+  },
+  "ua-t28": {
+    "p": "Koji rimski par imenuje C-dur u pivotu G→Em?",
+    "c": [
+      "I / i",
+      "IV / VI",
+      "V / V",
+      "ii / iii"
+    ],
+    "e": "C = IV od G = VI od Em."
+  },
+  "ua-t29": {
+    "p": "B7–Em s tenorom F♯→E, basom B→E: par vanjski–unutarnji ide iz kvinte u unison. Paralele?",
+    "c": [
+      "Da, kvinta u unison jesu paralelne kvinte",
+      "Ne; uvjet uzastopne čiste kvinte pada jer je drugi interval unison",
+      "Da, jer su se oba pomaknula dolje",
+      "Samo ako je na snazi 3+3+2"
+    ],
+    "e": "Paralele traže isti čisti interval dvaput. Kvinta pa unison nije to."
+  },
+  "ua-t30": {
+    "p": "Najčišća SATB priča za G→Em preko B7 jest:",
+    "c": [
+      "Pivot na zajedničkom trozvuku, zatim B7 s jednim D♯ koji se diže, A koji pada, bez paralelnih kvinti/oktava, bez udvostručene vodilice, bez križanja",
+      "Udvostruči D♯ i neka oba skoče",
+      "Preskoči B7 i napiši paralelne kvinte u Em",
+      "Tretiraj B7 kao stanku"
+    ],
+    "e": "Zglob, zatim funkcijski V7, zatim tonovi težnje, zatim neovisne linije. To je cijeli napredni paket u jednoj kadenci."
+  }
+}

@@ -1,0 +1,1802 @@
+{
+  "le-d1": {
+    "p": "Semantika je sloj koji se bavi:",
+    "c": [
+      "Redoslijedom riječi",
+      "Time što riječi i rečenice znače",
+      "Rimom i ritmom",
+      "Time čemu rečenica služi"
+    ],
+    "e": "Semantika je značenje. Sintaksa je redoslijed; fonologija je zvuk; pragmatika je uporaba."
+  },
+  "le-d2": {
+    "p": "Sintaksa je sloj koji se bavi:",
+    "c": [
+      "Time što riječ znači u rječniku",
+      "Time koliko glasno govorite",
+      "Time kako se riječi slažu i grupiraju u fraze",
+      "Time je li zahtjev uljudan"
+    ],
+    "e": "Sintaksa je struktura i redoslijed. Iste riječi u novom redoslijedu čine sintaktičku promjenu."
+  },
+  "le-d3": {
+    "p": "Fonologija je sloj koji se bavi:",
+    "c": [
+      "Rječničkim definicijama",
+      "Granicama klauza",
+      "Time što govornik želi da se učini",
+      "Zvučnim obrascima: naglaskom, rimom, ritmom, glasovima govora"
+    ],
+    "e": "Fonologija je glasovni sustav. Značenje i uporaba drugi su slojevi."
+  },
+  "le-d4": {
+    "p": "Pragmatika je sloj koji se bavi:",
+    "c": [
+      "Time što iskaz čini u ovoj situaciji",
+      "Rječničkom natuknicom riječi",
+      "Redoslijedom subjekta i glagola",
+      "Aliteracijom"
+    ],
+    "e": "Pragmatika je uporaba: zahtjev, upozorenje, šala, odbijanje — u ovoj prostoriji, sada."
+  },
+  "le-d5": {
+    "p": "“The dog bit the man” naspram “The man bit the dog.” Što se promijenilo?",
+    "c": [
+      "Samo pravopis",
+      "Samo glasnoća",
+      "Sintaksa — iste riječi, novi redoslijed i novo značenje",
+      "Samo rima"
+    ],
+    "e": "Isti leksik, druga struktura. To je sintaksa i ona preokreće tko je što učinio."
+  },
+  "le-d6": {
+    "p": "“Bank” kao riječna obala ili novčana kuća rascjep je u:",
+    "c": [
+      "Sintaksi",
+      "Semantici (dva značenja jedne riječi)",
+      "Fonologiji",
+      "Rukopisu"
+    ],
+    "e": "Jedan pravopis, dva značenja. To je leksička semantika dok kontekst ne odabere jedno."
+  },
+  "le-d7": {
+    "p": "Rimovanje “light” s “night” da bi stih ostao u pamćenju ponajprije je:",
+    "c": [
+      "Semantika",
+      "Sintaksa",
+      "Fonologija",
+      "Pragmatika"
+    ],
+    "e": "Rima je zvučna struktura. Može služiti pragmatičkom cilju, ali sloj koji radi jest fonologija."
+  },
+  "le-d8": {
+    "p": "Reći “Can you pass the salt?” kad želite sol, a ne odgovor da ili ne, jest:",
+    "c": [
+      "Fonološko pravilo",
+      "Rječničko traženje",
+      "Vrsta klauze bez uporabe",
+      "Pragmatika — pitanje je zahtjev"
+    ],
+    "e": "Oblik je pitanje. Posao u situaciji jest zahtjev. Taj razmak jest pragmatika."
+  },
+  "le-d9": {
+    "p": "Koja je rečenica napisana za dijete?",
+    "c": [
+      "Disbursement shall cease pursuant to Art. 4.",
+      "The grown-ups will wait before spending more.",
+      "Q3 opex halt contingent on EIA.",
+      "Stoppage per memo 12-b."
+    ],
+    "e": "Dječji registar imenuje ljude kao odrasle i novac kao trošenje, bez pravnog ili financijskog žargona."
+  },
+  "le-d10": {
+    "p": "Koja je rečenica napisana za zakon?",
+    "c": [
+      "We might stop later if it feels right.",
+      "Pause the money, maybe.",
+      "Funding ends on the date the Agency records a negative finding.",
+      "People are sad about the project."
+    ],
+    "e": "Zakon imenuje nositelja, zapis i događaj koji okončava."
+  },
+  "le-d11": {
+    "p": "“She saw the man with the telescope.” Dva čitanja (ona ga ima / on ga ima) jesu:",
+    "c": [
+      "Pravopisna pogreška",
+      "Strukturna dvoznačnost — fraza se može vezati na dva načina",
+      "Rimovna shema",
+      "Glagol koji nedostaje"
+    ],
+    "e": "Prijedložna fraza može modificirati gledanje ili čovjeka. To je sintaksa."
+  },
+  "le-d12": {
+    "p": "Provjeriti znači li “sanction” kazniti ili dopustiti jest:",
+    "c": [
+      "Fonologija",
+      "Metar",
+      "Semantika",
+      "Rukopis"
+    ],
+    "e": "Dva rječnička značenja. Kontekst (pragmatika) zatim odabire jedno."
+  },
+  "le-d13": {
+    "p": "“Only when” u “Stop only when the light is red” imenuje:",
+    "c": [
+      "Boju svjetla kao ukras",
+      "Okidač, a ne ono što radite ostatak vremena ako to nije izrečeno",
+      "Raspoloženje govornika",
+      "Rimu"
+    ],
+    "e": "Okidač nije polazište. I dalje morate znati zadanu radnju."
+  },
+  "le-d14": {
+    "p": "Skraćivanje “The tired committee voted to reject the bid” na “The committee rejected the bid” zadržava:",
+    "c": [
+      "Tvrdnju (ishod glasovanja)",
+      "Samo umor",
+      "Samo doba dana",
+      "Ništa od izvornika"
+    ],
+    "e": "Umor je boja. Tvrdnja je ono što je odbor učinio."
+  },
+  "le-d15": {
+    "p": "Zamjenica poput “they” problem je kad:",
+    "c": [
+      "Kratka je",
+      "Čitatelj ne može reći na koju se raniju imenicu odnosi",
+      "Rimuje se",
+      "Pisana je malim slovom"
+    ],
+    "e": "Anafora treba jasan antecedent. Dvije moguće imenice = dva čitanja."
+  },
+  "le-d16": {
+    "p": "“I hear you” na uzavrelom sastanku ponajprije je:",
+    "c": [
+      "Rječnička definicija slušanja",
+      "Sintaktički subjekt",
+      "Fonetska transkripcija",
+      "Pragmatički potez da se spusti žar bez popuštanja u stvari"
+    ],
+    "e": "Posao je prihvat, a ne dijagnoza bubnjića. To je uporaba."
+  },
+  "le-d17": {
+    "p": "Redoslijed riječi u engleskome obično stavlja:",
+    "c": [
+      "Glagol uvijek prvi",
+      "Subjekt ispred glagola u osnovnoj izjavi",
+      "Objekt uvijek prvi",
+      "Nema preferiranog redoslijeda"
+    ],
+    "e": "Engleski je kanonski SVO. To je sintaktička činjenica."
+  },
+  "le-d18": {
+    "p": "Aliteracija (isti početni glas) pripada:",
+    "c": [
+      "Semantici",
+      "Sintaksi",
+      "Fonologiji",
+      "Rasporedu stranice"
+    ],
+    "e": "Ponovljeni početni glasovi jesu fonologija, čak i kad služe stilu."
+  },
+  "le-d19": {
+    "p": "“Finish soon” loša je uputa jer:",
+    "c": [
+      "Ima dvije riječi",
+      "“Soon” ne imenuje sat ni kriterij",
+      "Rabi glagol",
+      "Uljudna je"
+    ],
+    "e": "Operacija treba vrijeme ili kriterij. “Soon” ne daje ni jedno ni drugo."
+  },
+  "le-d20": {
+    "p": "Koji je par značenje naspram uporabe?",
+    "c": [
+      "“Bank” ima dva značenja naspram uporabe “bank” kao upozorenja u ovoj prostoriji",
+      "Rima naspram aliteracije",
+      "Imenica naspram glagola",
+      "Veliko naspram malo slovo"
+    ],
+    "e": "Dva značenja = semantika. Ono što riječju sada činite = pragmatika."
+  },
+  "le-d21": {
+    "p": "Odnosna rečenica poput “who arrived late” dio je:",
+    "c": [
+      "Fonologije",
+      "Sintakse (veže se na imenicu)",
+      "Oblikovanja stranice",
+      "Glasnoće"
+    ],
+    "e": "To je strukturirani modifikator. Vezivanje je sintaktički posao."
+  },
+  "le-d22": {
+    "p": "“No serious city skips a tram” argumentira tako što:",
+    "c": [
+      "Daje tablicu troškova",
+      "“Serious” tretira kao značku za koju se pretpostavlja da je želite",
+      "Dokazuje da tramvaji nikad ne zakažu",
+      "Definira “city” u metrima"
+    ],
+    "e": "Neizrečena premisa jest da tu značku želimo. To je argument, a ne podatak."
+  },
+  "le-d23": {
+    "p": "Naglašavanje pogrešnog sloga (RE-cord naspram re-CORD) omaška je:",
+    "c": [
+      "Semantike “city”",
+      "Redoslijeda klauza",
+      "Fonologije",
+      "Uljudnosti"
+    ],
+    "e": "Naglasak je zvučna struktura. Engleski ga ovdje rabi da razlikuje imenicu od glagola."
+  },
+  "le-d24": {
+    "p": "Prepisivanje zakona u tekstualnu poruku promjena je:",
+    "c": [
+      "Registra — ista činjenica, druga publika",
+      "Temeljne činjenice",
+      "Abecede",
+      "Države"
+    ],
+    "e": "Registar je način na koji se isti sadržaj odijeva za čitatelja."
+  },
+  "le-d25": {
+    "p": "“They might maybe stop later if things look bad” neprecizno je jer:",
+    "c": [
+      "Dugačko je",
+      "Svaki je dio ograda: might, maybe, later, look bad",
+      "Rabi “stop”",
+      "Ima glagol"
+    ],
+    "e": "Složene ograde ne ostavljaju ni zadano stanje, ni sat, ni kriterij."
+  },
+  "le-d26": {
+    "p": "Tvrdnja odlomka jest:",
+    "c": [
+      "Najdulja rečenica",
+      "Činjenica koju bi odlomak i dalje morao zadržati kad biste odrezali boju",
+      "Prvi pridjev",
+      "Rima na kraju"
+    ],
+    "e": "Sažimanje zadržava tvrdnju i odbacuje boju."
+  },
+  "le-d27": {
+    "p": "“Meet me by the bank” postaje jedno čitanje ako dodate:",
+    "c": [
+      "Ništa",
+      "Kovanicu",
+      "Zarez",
+      "Kontekst koji bira rijeku ili novac (štap za pecanje ili ček)"
+    ],
+    "e": "Pragmatika i dodatne riječi mogu ubiti jedno značenje. Sam rascjep bio je semantički."
+  },
+  "le-d28": {
+    "p": "Brifing treba preferirati:",
+    "c": [
+      "Latinski radi njega samoga",
+      "Jedan posao po rečenici i imenovani sljedeći korak",
+      "Što više ograda",
+      "Rimu"
+    ],
+    "e": "Brifinzi pokreću odluku. Jedan posao, jedan nositelj, jedno vrijeme."
+  },
+  "le-d29": {
+    "p": "“Dogs chase cats” naspram “Cats chase dogs” pokazuje da engleski:",
+    "c": [
+      "Zanemaruje redoslijed",
+      "Rabi redoslijed da označi tko je što učinio",
+      "Nema glagola",
+      "Ne može tvoriti rečenicu"
+    ],
+    "e": "Subjekt i objekt jesu položaji. To je sintaksa koja nosi značenje."
+  },
+  "le-d30": {
+    "p": "Odabrati “I disagree” umjesto “You’re an idiot” izbor je:",
+    "c": [
+      "Inventara fonema",
+      "Samo rječnika",
+      "Pragmatike i registra — isti položaj, različit društveni učinak",
+      "Pravopisne reforme"
+    ],
+    "e": "Oboje može odbiti tvrdnju. Samo jedno ostavlja prostoriju u kojoj se i dalje može raditi. To je uporaba i registar."
+  },
+  "le-t1": {
+    "p": "Koji je sloj na djelu ako zamjena dviju riječi preokrene tko je djelovao?",
+    "c": [
+      "Fonologija",
+      "Sintaksa",
+      "Rukopis",
+      "Glasnoća"
+    ],
+    "e": "Redoslijed i uloga jesu sintaksa. Zvuk i tinta drugi su sustavi."
+  },
+  "le-t2": {
+    "p": "“Crane” kao ptica ili stroj rascjep je u:",
+    "c": [
+      "Sintaksi",
+      "Samo pragmatici",
+      "Semantici",
+      "Metru"
+    ],
+    "e": "Dva leksička značenja. Situacija zatim bira jedno."
+  },
+  "le-t3": {
+    "p": "Slogan koji ostaje jer se rimuje rabi:",
+    "c": [
+      "Fonologiju u službi pamćenja",
+      "Novu gramatiku",
+      "Novi rječnik",
+      "Šutnju"
+    ],
+    "e": "Rima je zvuk. Pamćenje je razlog zašto ste se trudili."
+  },
+  "le-t4": {
+    "p": "“It’s cold in here”, izrečeno dok se gleda u otvoren prozor, često je:",
+    "c": [
+      "Samo predavanje o vremenu",
+      "Zahtjev da se zatvori prozor (pragmatika)",
+      "Odnosna rečenica",
+      "Rima"
+    ],
+    "e": "Oblik je izjava. Posao je zahtjev. To je uporaba."
+  },
+  "le-t5": {
+    "p": "Koji redak pripada zakonu?",
+    "c": [
+      "Let’s see how we feel.",
+      "Work stops at 18:00 unless Safety records a halt.",
+      "Soon, maybe.",
+      "The vibe is off."
+    ],
+    "e": "Sat plus imenovano tijelo koje zaustavlja. Jedan postupak."
+  },
+  "le-t6": {
+    "p": "Koji redak pripada razgovoru s djetetom o zatvorenom mostu?",
+    "c": [
+      "Nocturnal closure of span 2 per 14-b.",
+      "The bridge is closed tonight, so we take the other road.",
+      "Opex pause on crossing asset.",
+      "Pursuant to the ordinance…"
+    ],
+    "e": "Konkretno vrijeme, konkretna radnja, bez pravne odjeće."
+  },
+  "le-t7": {
+    "p": "“The chicken is ready to eat” poznata je jer:",
+    "c": [
+      "Ima dva vezanja: mi je jedemo ili ona se sprema hraniti",
+      "Rimuje se",
+      "Nema glagola",
+      "To je zakon"
+    ],
+    "e": "Klasična strukturna dvoznačnost. Dva dopuštena stabla."
+  },
+  "le-t8": {
+    "p": "Da biste saželi a da ne izgubite tvrdnju, odbacite:",
+    "c": [
+      "Glagol koji iskazuje ishod",
+      "Pridjeve i umetke koji ne mijenjaju što se dogodilo",
+      "Subjekt",
+      "Točku"
+    ],
+    "e": "Boja ide prva. Ishod ostaje."
+  },
+  "le-t9": {
+    "p": "“They left after they ate” nejasno je ako:",
+    "c": [
+      "“They” mogu biti dvije različite skupine",
+      "Rečenica je kratka",
+      "Postoji prošlo vrijeme",
+      "Postoji točka"
+    ],
+    "e": "Dva “they” trebaju dvije jasne imenice, inače se stapaju u jednu skupinu."
+  },
+  "le-t10": {
+    "p": "Semantika naspram pragmatike: odabir rječničkog značenja naspram:",
+    "c": [
+      "Brojanja slova",
+      "Obavljanja posla rečenicom u ovoj prostoriji",
+      "Kerninga",
+      "Rime"
+    ],
+    "e": "Prvo značenje, zatim uporaba."
+  },
+  "le-t11": {
+    "p": "“Stop construction when appropriate.” Rupa je:",
+    "c": [
+      "Riječ “construction”",
+      "Nema provjere za “appropriate”, pa nema ni operacije",
+      "Točka",
+      "Veliko slovo S"
+    ],
+    "e": "Okidač koji se ne može provjeriti nije okidač."
+  },
+  "le-t12": {
+    "p": "Aliteracija u “wild west wind” jest:",
+    "c": [
+      "Sintaksa",
+      "Semantika",
+      "Fonologija",
+      "Fusnota"
+    ],
+    "e": "Ponovljeni početci glasova jesu zvučna struktura."
+  },
+  "le-t13": {
+    "p": "Kolumna koja kaže “adults support this” treba premisu da:",
+    "c": [
+      "Čitatelj želi biti ubrojen kao odrasla osoba u autorovu smislu",
+      "Odrasli ne znaju čitati",
+      "Politika je jeftina",
+      "Autor je gradonačelnik"
+    ],
+    "e": "Argumenti značkom prokrijumčare članstvo za koje se pretpostavlja da ga želite."
+  },
+  "le-t14": {
+    "p": "“Pursuant to Art. 4, disbursement shall cease” koji je registar?",
+    "c": [
+      "Dječji",
+      "Tekstualna poruka",
+      "Pravni / zakonski",
+      "Stih pjesme"
+    ],
+    "e": "Ostatak latinskoga, broj članka, “shall”: zakonska odjeća."
+  },
+  "le-t15": {
+    "p": "Pitanje da/ne koje je zapravo zahtjev pripada:",
+    "c": [
+      "Samo fonologiji",
+      "Pragmatici (neizravan govorni čin)",
+      "Pravopisu",
+      "Tipografiji"
+    ],
+    "e": "Oblik i posao se razilaze. Taj rascjep jest pragmatika."
+  },
+  "le-t16": {
+    "p": "“The man who the dog bit ran.” Nespretnost je ovdje ponajprije:",
+    "c": [
+      "Semantička nepoznanica",
+      "Sintaktičko opterećenje (središnje ugrađivanje)",
+      "Neuspjeh rime",
+      "Slovo koje nedostaje"
+    ],
+    "e": "Engleski može slagati klauze u klauze dok procesor ne stane."
+  },
+  "le-t17": {
+    "p": "Koje skraćivanje zadržava tvrdnju “delay caused overruns”?",
+    "c": [
+      "There were delays and overruns.",
+      "Delay drove the overrun.",
+      "Overruns happened.",
+      "Q3 was busy."
+    ],
+    "e": "“And” je suživot. “Drove” zadržava uzrok."
+  },
+  "le-t18": {
+    "p": "Homofoni (right/write) sudaraju se u:",
+    "c": [
+      "Sintaksi",
+      "Veličini stranice",
+      "Fonologiji (isti zvuk, različite riječi)",
+      "Uljudnosti"
+    ],
+    "e": "Isti zvuk, različit pravopis i značenje."
+  },
+  "le-t19": {
+    "p": "“Only the board can stop the launch” ne kaže:",
+    "c": [
+      "Odbor ima ovlast zaustavljanja",
+      "Ovlast zaustavljanja pripada isključivo odboru",
+      "Lansiranje će zasigurno biti zaustavljeno",
+      "Nitko drugi ne smije to zaustaviti"
+    ],
+    "e": "“Only” ograničava tko, a ne hoće li do zaustavljanja doći."
+  },
+  "le-t20": {
+    "p": "Dobra rečenica brifinga ima:",
+    "c": [
+      "Tri šale",
+      "Jedan posao, imenovanog nositelja, vrijeme",
+      "Bez glagola",
+      "Rimu"
+    ],
+    "e": "To je operativni minimum."
+  },
+  "le-t21": {
+    "p": "“Light” u smislu ‘nije teško’ naspram ‘nije tamno’ jest:",
+    "c": [
+      "Sintaksa",
+      "Leksička semantika",
+      "Taktna oznaka",
+      "Odnosna rečenica"
+    ],
+    "e": "Jedna riječ, dva značenja. Kontekst razrješava dvoznačnost."
+  },
+  "le-t22": {
+    "p": "Pomicanje “only” u “I only said that to her” naspram “I said that only to her” mijenja:",
+    "c": [
+      "Ništa",
+      "Tko ili što je ograničeno — semantičko-sintaktički učinak dosega",
+      "Pravopis riječi “said”",
+      "Glasnoću"
+    ],
+    "e": "Doseg “only” klasičan je učinak značenja iz položaja."
+  },
+  "le-t23": {
+    "p": "Što nije sloj jezične inteligencije kako je ovaj atlas rabi?",
+    "c": [
+      "Semantika",
+      "Sintaksa",
+      "Brzina rukopisa",
+      "Pragmatika"
+    ],
+    "e": "Motorička vještina tinte nije ovdje jedan od četiriju radnih dijelova jezika."
+  },
+  "le-t24": {
+    "p": "“We note your concerns” kao diplomatski odgovor jest:",
+    "c": [
+      "Potpuno popuštanje",
+      "Potvrda primitka govornog čina bez obveze",
+      "Rima",
+      "Definicija riječi “concern”"
+    ],
+    "e": "“Note” je prihvat, a ne slaganje."
+  },
+  "le-t25": {
+    "p": "Da biste ubili dodatno čitanje “old men and women”, možete napisati:",
+    "c": [
+      "old men and women (ostavite tako)",
+      "old men and old women, ili old men and young women — odaberite jedno i recite ga",
+      "men and women who exist",
+      "people"
+    ],
+    "e": "“Old” može, ali i ne mora, pokrivati obje imenice. Ispišite doseg."
+  },
+  "le-t26": {
+    "p": "Broj slogova u stihu jest:",
+    "c": [
+      "Semantika",
+      "Sintaksa",
+      "Fonologija / metar",
+      "Pragmatika"
+    ],
+    "e": "Brojanje zvučnih udaraca jest sloj zvuka."
+  },
+  "le-t27": {
+    "p": "“Funding continues during review and ends if the review finds harm” precizno je jer imenuje:",
+    "c": [
+      "Raspoloženje",
+      "Zadano stanje i okidač",
+      "Rimu",
+      "Osjećaje odbora"
+    ],
+    "e": "Polazište plus if. To je gramatika zakona."
+  },
+  "le-t28": {
+    "p": "Ako dvije imenice mogu biti “it,” pisac treba:",
+    "c": [
+      "Nadati se najboljemu",
+      "Ponoviti imenicu ili preoblikovati rečenicu",
+      "Dodati rimu",
+      "Prijeći na latinski"
+    ],
+    "e": "Dvoznačna anafora jeftino je, izbježno drugo čitanje."
+  },
+  "le-t29": {
+    "p": "Koja je promjena pragmatička, a ne sintaktička?",
+    "c": [
+      "Pretvaranje izjave u odnosnu rečenicu",
+      "Odabir blaže odbijenice da druga osoba sačuva obraz",
+      "Pomicanje objekta ispred glagola",
+      "Dodavanje komplementizatora “that”"
+    ],
+    "e": "Rad na obrazu jest uporaba. Ostalo ponovno gradi stablo."
+  },
+  "le-t30": {
+    "p": "Jezična inteligencija, u ovom atlasu, nije:",
+    "c": [
+      "Osjetljivost na značenje, redoslijed, zvuk i uporabu",
+      "Biti govorljiv",
+      "Oporavak neizrečene premise",
+      "Prepisivanje tako da preživi samo jedno čitanje"
+    ],
+    "e": "Govorljivost nije vještina. Analiza i prijenos jesu."
+  },
+  "lf-d1": {
+    "p": "Koji je sloj jezika na djelu kad dva redoslijeda riječi promijene značenje istih riječi?",
+    "c": [
+      "Semantika",
+      "Sintaksa",
+      "Fonologija",
+      "Pragmatika"
+    ],
+    "e": "Sintaksa je redoslijed i struktura fraza. Isti leksik u novom redoslijedu sintaktička je promjena."
+  },
+  "lf-d2": {
+    "p": "“Meet me by the bank.” Dva čitanja (rijeka / novac) do dolaska konteksta jesu pad kojega sloja?",
+    "c": [
+      "Fonologije",
+      "Sintakse",
+      "Semantike",
+      "Metra"
+    ],
+    "e": "Riječ ima dva značenja. To je leksička semantika. Pragmatika bi zatim iz situacije odabrala čitanje."
+  },
+  "lf-d3": {
+    "p": "“Funding stops only when the review is negative.” Što je još neodređeno?",
+    "c": [
+      "Teče li financiranje sada ili je već zamrznuto",
+      "Postoji li pregled",
+      "Tko je ministar",
+      "Značenje riječi funding"
+    ],
+    "e": "“Only when” imenuje okidač, a ne zadano polazište. Ne možete znati teče li novac sada."
+  },
+  "lf-d4": {
+    "p": "Koja je prerada najpreciznija za zakon?",
+    "c": [
+      "They might maybe stop the project later if things look bad.",
+      "Funding continues during review and ends if the review finds unequivocal harm.",
+      "The vibe of the project will be reassessed.",
+      "Stop it when you feel it is time."
+    ],
+    "e": "Zakon treba zadano stanje i okidač. Druga rečenica daje oboje."
+  },
+  "lf-d5": {
+    "p": "Kolumna kaže: “No serious city skips a tram.” Koju neizrečenu premisu argument treba?",
+    "c": [
+      "Tramvaji su uvijek jeftiniji od autobusa",
+      "Ovaj grad želi biti ubrojen kao ozbiljan, u autorovu smislu",
+      "Tramvaji se nikad ne kvare",
+      "Autor je inženjer"
+    ],
+    "e": "Skok od “serious cities do X” do “we must do X” traži da prihvatimo autorovu značku ozbiljnosti."
+  },
+  "lf-d6": {
+    "p": "Ista činjenica, tri registra. Koja je rečenica napisana za dijete?",
+    "c": [
+      "Pursuant to Art. 4, disbursement shall cease.",
+      "We are pausing the money until the study is done.",
+      "The grown-ups will wait for a report before spending more.",
+      "Q3 opex halt contingent on EIA."
+    ],
+    "e": "Dječji registar imenuje aktere kao odrasle i novac kao trošenje, bez pravnog ili financijskog žargona."
+  },
+  "lf-d7": {
+    "p": "“Visiting relatives can be boring.” Dva stabla jesu:",
+    "c": [
+      "Rodbina koja dolazi u posjet, naspram čina njihova posjećivanja",
+      "Pravopisna račva",
+      "Rimovna shema",
+      "Imenica koja nedostaje"
+    ],
+    "e": "Gerund naspram modifikatora. Klasična strukturna dvoznačnost."
+  },
+  "lf-d8": {
+    "p": "Koja rečenica ima jedno operativno čitanje?",
+    "c": [
+      "Stop construction when appropriate.",
+      "Pause work at 18:00 Friday; resume 08:00 Monday unless Safety issues a halt.",
+      "Keep going unless someone says otherwise.",
+      "Finish soon."
+    ],
+    "e": "Vremena na satu plus imenovano tijelo zaustavljanja ostavljaju jedan postupak."
+  },
+  "lf-d9": {
+    "p": "Rimovanje završnoga retka da bi ostao u pamćenju ponajprije je koji sloj?",
+    "c": [
+      "Semantika",
+      "Sintaksa",
+      "Fonologija",
+      "Pragmatika"
+    ],
+    "e": "Rima i ritam jesu zvučna struktura — fonologija — čak i kad služe pragmatičkom cilju."
+  },
+  "lf-d10": {
+    "p": "“All musicians are disciplined. Lena is disciplined. Therefore Lena is a musician.” Pogreška je:",
+    "c": [
+      "Potvrđivanje posljedice — svojstvo ne povlači kategoriju",
+      "Pravopisna pogreška",
+      "Fonološka omaška",
+      "Valjan silogizam"
+    ],
+    "e": "Disciplina nije određujući znak glazbenika. Premisa je logički nedopuštena."
+  },
+  "lf-d11": {
+    "p": "Skratite na pola a da ne izgubite tvrdnju: “The committee, after a long debate that ran past midnight, voted to reject the bid.”",
+    "c": [
+      "The committee was tired.",
+      "The committee voted to reject the bid.",
+      "Debate ran past midnight.",
+      "The bid was long."
+    ],
+    "e": "Tvrdnja je glasovanje. Umor i sat jesu boja."
+  },
+  "lf-d12": {
+    "p": "Brifing naspram zakona. Što pripada zakonu?",
+    "c": [
+      "We think this is the right call.",
+      "Disbursement terminates on the date the Agency records a negative finding.",
+      "Let’s park this until next week.",
+      "People are unhappy."
+    ],
+    "e": "Zakoni imenuju nositelja, zapis i događaj koji okončava."
+  },
+  "lf-d13": {
+    "p": "Koji je potez pragmatički, a ne semantički?",
+    "c": [
+      "Provjera znači li “sanction” kazniti ili dopustiti",
+      "Odabir “I hear you” da se na sastanku spusti žar",
+      "Označavanje klauze kao odnosne",
+      "Brojanje slogova"
+    ],
+    "e": "Pragmatika je uporaba u situaciji. Ostalo su značenje, sintaksa i zvuk."
+  },
+  "lf-d14": {
+    "p": "“Only the board can stop the launch.” Koje čitanje nije dopušteno?",
+    "c": [
+      "Nitko drugi nema ovlast zaustavljanja",
+      "Odbor ima ovlast zaustavljanja",
+      "Lansiranje će zasigurno biti zaustavljeno",
+      "Ovlast zaustavljanja pripada isključivo odboru"
+    ],
+    "e": "“Only” ograničava tko smije zaustaviti. Ne kaže da će do zaustavljanja doći."
+  },
+  "lf-d15": {
+    "p": "“I almost failed every student” naspram “I failed almost every student.” Razlika je:",
+    "c": [
+      "Pravopis",
+      "Doseg “almost” — gotovo potpuni neuspjeh naspram potpunoga gotovo-neuspjeha",
+      "Rima",
+      "Glagolsko vrijeme"
+    ],
+    "e": "Iste riječi, različito vezanje ograde. Sintaksa hrani semantiku."
+  },
+  "lf-d16": {
+    "p": "Naslov “Ministers agree on nothing plan” zabavan je jer:",
+    "c": [
+      "Kratak je",
+      "Dva raščlanjivanja: slažu se oko plana koji je ništa, ili se ne slažu ni o čemu, plan…",
+      "Rimuje se",
+      "Rabi veliko slovo"
+    ],
+    "e": "Nedostajuća interpunkcija dopušta dva stabla. To je šala."
+  },
+  "lf-d17": {
+    "p": "Koji je popravak zamjenice najčišći?",
+    "c": [
+      "After the nurse spoke to the doctor, she left. (tko je she?)",
+      "After the nurse spoke to the doctor, the nurse left.",
+      "After speaking, left.",
+      "She left after she spoke to her."
+    ],
+    "e": "Ponovite imenicu. Ne nadajte se da čitatelj dijeli vašu sliku."
+  },
+  "lf-d18": {
+    "p": "“Employees may work from home on Fridays unless otherwise directed.” Preostala ovlast leži kod:",
+    "c": [
+      "Svakog zaposlenika, uvijek",
+      "Onoga tko smije usmjeriti — može poništiti zadano",
+      "Samo zgrade",
+      "Nitko"
+    ],
+    "e": "“Unless otherwise directed” ostavlja diskreciju tijelu koje usmjeruje."
+  },
+  "lf-d19": {
+    "p": "Kontrola registra: ista činjenica (most zatvoren večeras). Što je brifing?",
+    "c": [
+      "The span is dark, lol.",
+      "Span 2 closed 20:00–06:00; divert via quay road; comms already out.",
+      "Pursuant to municipal ordinance 4…",
+      "A tiny song about the river."
+    ],
+    "e": "Nositelj, sat, preusmjerenje, status komunikacija. To je brifing."
+  },
+  "lf-d20": {
+    "p": "Leksička naspram strukturne dvoznačnosti: “bank” naspram “old men and women” jest:",
+    "c": [
+      "Dva značenja riječi naspram dva načina vezanja modifikatora",
+      "Ista pojava",
+      "Samo fonologija",
+      "Samo pragmatika"
+    ],
+    "e": "Jedno je rječnik. Drugo je stablo."
+  },
+  "lf-d21": {
+    "p": "“Stop if and only if the test fails.” Ako test prolazi, pravilo kaže:",
+    "c": [
+      "Svejedno stani",
+      "Ne staj",
+      "Možda stani",
+      "Pitaj ministra"
+    ],
+    "e": "Iff veže zaustavljanje točno uz neuspjeh. Prolazak ⇒ nema zaustavljanja."
+  },
+  "lf-d22": {
+    "p": "Oporavak premise: “The memo is short, so leadership has decided.” Nedostajuća premisa:",
+    "c": [
+      "Kratki dopisi uvijek su istiniti",
+      "Ovdje se sažetost tretira kao signal odluke",
+      "Vodstvo ne zna pisati",
+      "Dopisi su nezakoniti"
+    ],
+    "e": "Duljina se rabi kao posrednik. Imenujte posrednika."
+  },
+  "lf-d23": {
+    "p": "Koja rečenica još ima dva pravno održiva čitanja?",
+    "c": [
+      "Pay is withheld iff the Friday test fails.",
+      "Pay stops when things go badly.",
+      "If Friday’s test fails, withhold; if it passes, release the same day.",
+      "Pay continues until Friday’s test fails; otherwise it is released the same day."
+    ],
+    "e": "“Badly” nije provjera. Ostale imenuju provjeru i sat."
+  },
+  "lf-d24": {
+    "p": "Popis bez “and/or” (“inspect, repair, replace”) opasan je jer:",
+    "c": [
+      "To su tri riječi",
+      "Čitatelj ne može reći jesu li sve tri obvezne ili je dovoljna bilo koja",
+      "Rabi zareze",
+      "Glagol je"
+    ],
+    "e": "Koordinacija treba sponu. Inače je logika neizrečena."
+  },
+  "lf-d25": {
+    "p": "“Can you pass the salt?” s odgovorom “Yes” i bez pokreta jest:",
+    "c": [
+      "Semantički trijumf",
+      "Pragmatički neuspjeh: pitanje je bilo zahtjev",
+      "Sintaktička vrtna staza",
+      "Rima"
+    ],
+    "e": "Istina bez dodavanja soli jest neuspjeh uporabe."
+  },
+  "lf-d26": {
+    "p": "Koja prerada ubija drugo čitanje “she saw the man with the telescope”?",
+    "c": [
+      "She saw him.",
+      "Using her telescope, she saw the man. / She saw the man who had the telescope. (odaberite jedno)",
+      "The man was seen.",
+      "Telescope."
+    ],
+    "e": "Morate odabrati vezanje i napisati ga tako da drugo stablo ne može izrasti."
+  },
+  "lf-d27": {
+    "p": "Pasiv “mistakes were made” pragmatičko je sredstvo jer:",
+    "c": [
+      "Skriva vršitelja",
+      "Mijenja fonologiju riječi “mistake”",
+      "Uvijek je kraći",
+      "Rimuje se"
+    ],
+    "e": "Mjesto za onoga tko je to učinio namjerno je prazno."
+  },
+  "lf-d28": {
+    "p": "Rečenica vrtne staze (“The old man the boats”) radi jer:",
+    "c": [
+      "Prvo raščlanjivanje “man” kao imenice zatim pada i raščlanjivanje kao glagola mora se ponovno izgraditi",
+      "Nema značenja",
+      "Rima je",
+      "Latinski je"
+    ],
+    "e": "Obvežete se na stablo, a sljedeća ga riječ ruši. To je sintaktička ponovna analiza."
+  },
+  "lf-d29": {
+    "p": "Koji je par registar, a ne promjena činjenice?",
+    "c": [
+      "“Kid, the shop is shut” naspram “Premises closed pursuant to order 2”",
+      "Dvije različite trgovine",
+      "Novo vrijeme zatvaranja",
+      "Novi vlasnik"
+    ],
+    "e": "Ista trgovina, isto zatvoreno. Drugačija odjeća za publiku."
+  },
+  "lf-d30": {
+    "p": "“Not until legal signs will the board approve.” Ako pravna služba nikad ne potpiše:",
+    "c": [
+      "Ponuda je odobrena",
+      "Ponuda ostaje neodobrena",
+      "Pravna služba jest potpisala",
+      "Odbor se sastao"
+    ],
+    "e": "“Not until P” drži odobrenje isključenim dok je P lažno."
+  },
+  "lf-t1": {
+    "p": "“She told him that she would leave only if he stayed.” Što je dvoznačno?",
+    "c": [
+      "Tko je “she”",
+      "Je li odlazak zadano stanje ili je ostajanje uvjet za promjenu",
+      "Vrijeme glagola told",
+      "Je li him jednina"
+    ],
+    "e": "“Only if” vezuje uvjet a da ne kaže polazište ako uvjet ne uspije."
+  },
+  "lf-t2": {
+    "p": "Rimovanje završnoga retka da bi ostao u pamćenju ponajprije je koji sloj?",
+    "c": [
+      "Semantika",
+      "Sintaksa",
+      "Fonologija",
+      "Pragmatika"
+    ],
+    "e": "Rima i ritam jesu zvučna struktura — fonologija — čak i kad služe pragmatičkom cilju."
+  },
+  "lf-t3": {
+    "p": "Koja rečenica ima točno jedno operativno čitanje?",
+    "c": [
+      "Stop construction when appropriate.",
+      "Pause work at 18:00 on Friday; resume 08:00 Monday unless Safety issues a halt.",
+      "Keep going unless someone says otherwise.",
+      "Finish soon."
+    ],
+    "e": "Vremena na satu plus imenovano tijelo zaustavljanja ostavljaju jedan postupak."
+  },
+  "lf-t4": {
+    "p": "“All musicians are disciplined. Lena is disciplined. Therefore Lena is a musician.” Skrivena pogreška je:",
+    "c": [
+      "Potvrđivanje posljedice — disciplina ne povlači kategoriju",
+      "Pravopisna pogreška",
+      "Fonološka omaška",
+      "Istinit silogizam"
+    ],
+    "e": "Argument tretira svojstvo kao da je određujući znak."
+  },
+  "lf-t5": {
+    "p": "Skratite ovu tvrdnju na pola duljine a da je ne izgubite: “The committee, after a long and frankly exhausting debate that ran past midnight, voted to reject the bid.” Koje skraćivanje zadržava tvrdnju?",
+    "c": [
+      "The committee was tired.",
+      "The committee voted to reject the bid.",
+      "Debate ran past midnight.",
+      "The bid was long."
+    ],
+    "e": "Tvrdnja je ishod glasovanja. Umor i sat jesu boja."
+  },
+  "lf-t6": {
+    "p": "Brifing naspram zakona. Što pripada zakonu?",
+    "c": [
+      "We think this is the right call.",
+      "Disbursement terminates on the date the Agency records a negative finding.",
+      "Let’s park this until next week.",
+      "People are unhappy."
+    ],
+    "e": "Zakoni imenuju nositelja, zapis i događaj koji okončava."
+  },
+  "lf-t7": {
+    "p": "Koji je potez pragmatički, a ne semantički?",
+    "c": [
+      "Provjera znači li “sanction” kazniti ili dopustiti",
+      "Odabir “I hear you” da se na sastanku spusti žar",
+      "Označavanje klauze kao odnosne",
+      "Brojanje slogova u retku"
+    ],
+    "e": "Pragmatika je uporaba u situaciji. Ostale tri jesu značenje, sintaksa i zvuk."
+  },
+  "lf-t8": {
+    "p": "“Only the board can stop the launch.” Koje čitanje nije dopušteno?",
+    "c": [
+      "Nitko drugi nema ovlast zaustavljanja",
+      "Odbor ima ovlast zaustavljanja",
+      "Lansiranje će zasigurno biti zaustavljeno",
+      "Ovlast zaustavljanja pripada isključivo odboru"
+    ],
+    "e": "“Only” ograničava tko smije zaustaviti. Ne kaže da će do zaustavljanja doći."
+  },
+  "lf-t9": {
+    "p": "“I saw her duck” (ptica naspram čučnja) jest:",
+    "c": [
+      "Leksička dvoznačnost riječi “duck”",
+      "Subjekt koji nedostaje",
+      "Rima",
+      "Zakon"
+    ],
+    "e": "Dva značenja, jedan pravopis. Sintaksa zatim mora živjeti s bilo kojim."
+  },
+  "lf-t10": {
+    "p": "Koji veznik tvori uzrok, a ne puki suživot?",
+    "c": [
+      "and",
+      "because / so / therefore",
+      "also",
+      "plus"
+    ],
+    "e": "Uzrok treba uzročnu sponu. “And” se na to ne obvezuje."
+  },
+  "lf-t11": {
+    "p": "Modifikator koji se može vezati na dvije imenice (“the design of the building on the hill”) treba:",
+    "c": [
+      "Ostaviti sreći",
+      "Prepisati tako da frazu posjeduje samo jedna imenica",
+      "Izrimovati",
+      "Staviti na latinski"
+    ],
+    "e": "Ako su oba stabla dopuštena, odaberite jedno na stranici."
+  },
+  "lf-t12": {
+    "p": "“May” naspram “shall” u pravilu:",
+    "c": [
+      "Sinonimi su",
+      "“Shall” je obično dužnost; “may” je dopuštenje",
+      "Oboje znači nikad",
+      "Oboje znači uvijek"
+    ],
+    "e": "Izbor modala jest cijeli zakon u malome."
+  },
+  "lf-t13": {
+    "p": "Što je govorni čin odbijanja koji čuva obraz?",
+    "c": [
+      "No, and you are a fool.",
+      "I can’t take that on this week; here is who can.",
+      "Silence forever.",
+      "A rhyme about no."
+    ],
+    "e": "Odbijanje plus put. To je uporaba, a ne samo polarnost."
+  },
+  "lf-t14": {
+    "p": "“The board will not approve until legal signs.” Posljedica ako pravna služba šuti:",
+    "c": [
+      "Odobrenje se dogodilo",
+      "Odobrenje se nije dogodilo",
+      "Pravna služba potpisala je u tajnosti",
+      "Odbor je raspušten"
+    ],
+    "e": "“Not until” drži vrata zatvorenima."
+  },
+  "lf-t15": {
+    "p": "Nominalizacija (“the implementation of the cessation of funding”) jest rizik jer:",
+    "c": [
+      "Lijepa je",
+      "Vršitelji i vremena ispadaju iz rečenice",
+      "Rimuje se",
+      "Kratka je"
+    ],
+    "e": "Pretvaranje glagola u imenice skriva tko je što učinio i kada."
+  },
+  "lf-t16": {
+    "p": "Koji naslov još ima dva stabla?",
+    "c": [
+      "Red tape holds up new bridge (ljepilo naspram odgode)",
+      "New bridge delayed by permits",
+      "Permits delay the new bridge",
+      "The bridge opening moves to May"
+    ],
+    "e": "Idiom “hold up” jest i odgoda i fizičko pridržavanje. Klasika."
+  },
+  "lf-t17": {
+    "p": "Premisa: “We must act; serious people act.” Da biste se oduprli, nijekajte:",
+    "c": [
+      "Da radnja postoji",
+      "Da je “serious”, kako ga oni rabe, značka koja vam treba",
+      "Da ljudi govore",
+      "Da rečenica ima glagol"
+    ],
+    "e": "Ubijte premisu o članstvu i skok umire."
+  },
+  "lf-t18": {
+    "p": "Zarez koji mijenja tko je što učinio: “Let’s eat, grandma” naspram “Let’s eat grandma.” Zarez je:",
+    "c": [
+      "Ukras",
+      "Sintaktička granica koja blokira čitanje objekta",
+      "Oznaka rime",
+      "Oznaka glasnoće"
+    ],
+    "e": "Interpunkcija može biti izbor stabla."
+  },
+  "lf-t19": {
+    "p": "Koji je redak dječji registar a da se ne izgubi “the clinic is closed Monday”?",
+    "c": [
+      "Premises non-operational 24h commencing 00:01 Monday.",
+      "The clinic is shut on Monday, so we go Tuesday.",
+      "See circular 9.",
+      "EBITDA pause."
+    ],
+    "e": "Vrijeme plus praktični sljedeći korak, malim riječima."
+  },
+  "lf-t20": {
+    "p": "Anafora: “The client told the lawyer she was lying.” Tko je “she”?",
+    "c": [
+      "Uvijek klijent",
+      "Uvijek odvjetnik",
+      "Nije fiksirano — dva gramatička antecedenta",
+      "Samo treća osoba"
+    ],
+    "e": "Dvije imenice ženskoga roda. Zamjenica ne bira."
+  },
+  "lf-t21": {
+    "p": "“If P then Q. Not Q. Therefore not P.” Taj obrazac u jezičnim zadacima jest:",
+    "c": [
+      "Potvrđivanje posljedice",
+      "Modus tollens — nijekanje posljedice, valjano",
+      "Rima",
+      "Vrtna staza"
+    ],
+    "e": "Korisno kad pravilo kaže “if approved, it ships”; nije otpremljeno, dakle nije bilo odobreno."
+  },
+  "lf-t22": {
+    "p": "Složene ograde (“might perhaps consider possibly”) ne uspijevaju jer:",
+    "c": [
+      "Duge su",
+      "Ne preostaje prag na kojem se čin mora dogoditi",
+      "Loše se rimuju",
+      "Rabe priloge"
+    ],
+    "e": "Svaka ograda jede obvezu. Složene je pojedu svu."
+  },
+  "lf-t23": {
+    "p": "Koja prerada “on or about 1 June” pripada ugovoru?",
+    "c": [
+      "Around June-ish.",
+      "No later than 1 June, 17:00 local.",
+      "Sometime in summer.",
+      "When convenient."
+    ],
+    "e": "Najkasniji sat. “About” je lažni prozor."
+  },
+  "lf-t24": {
+    "p": "Metonimija (“the White House said”) jest:",
+    "c": [
+      "Sintaktička inverzija",
+      "Uporaba mjesta ili ureda za ljude koji ondje govore",
+      "Fonološko pravilo",
+      "Pravopisna pogreška"
+    ],
+    "e": "Prijenos značenja. U redu u vijestima; pogubno ako treba imenovani potpisnik."
+  },
+  "lf-t25": {
+    "p": "Odlomak čiji je posljednji redak jedina tvrdnja obično treba:",
+    "c": [
+      "Sakriti tvrdnju u šalu",
+      "Početi tvrdnjom, zatim bojom",
+      "Ponoviti boju triput",
+      "Ukloniti tvrdnju"
+    ],
+    "e": "Sažimanje često znači pomicanje tvrdnje na početak."
+  },
+  "lf-t26": {
+    "p": "“Neither the board nor the minister has signed.” Slaganje u broju jest:",
+    "c": [
+      "Fonološko",
+      "Sintaktičko (kongruencija) pitanje sa semantičkom posljedicom: nula potpisa",
+      "Pitanje rime",
+      "Pitanje fonta"
+    ],
+    "e": "Neither/nor u ovom stilu uzima jedninu, a značenje je: oboje nisu potpisali."
+  },
+  "lf-t27": {
+    "p": "Koji par ispituje kontrolu registra, a ne nove činjenice?",
+    "c": [
+      "Zakon naspram brifinga naspram djeteta, isto zaustavljanje financiranja",
+      "Tri različita datuma zaustavljanja",
+      "Tri različita projekta",
+      "Tri različite države"
+    ],
+    "e": "Ista operacija, tri publike."
+  },
+  "lf-t28": {
+    "p": "“The review proved detrimental” za operacije je još nepotpuno ako ne znate i:",
+    "c": [
+      "Font",
+      "Što se sada događa: financiranje uključeno ili isključeno i od kojega sata",
+      "Ručak recenzenta",
+      "Broj stranica"
+    ],
+    "e": "Nalaz nije postupak dok ne napišete sljedeće stanje."
+  },
+  "lf-t29": {
+    "p": "Dvoznačnost “or” (inkluzivno naspram ekskluzivno) popravlja se pisanjem:",
+    "c": [
+      "or",
+      "and/or, ili “exactly one of”, ovisno o pravilu koje mislite",
+      "also",
+      "plus maybe"
+    ],
+    "e": "Engleski “or” ne kaže je li oboje dopušteno. Pravilo mora."
+  },
+  "lf-t30": {
+    "p": "Vještina koju ova staza vježba jest:",
+    "c": [
+      "Više govoriti",
+      "Učiniti da preživi jedno čitanje i znati koji ste sloj upravo uporabili",
+      "Pamtiti duge riječi",
+      "Govoriti glasnije"
+    ],
+    "e": "Dvoznačnost, sažimanje, argument, registar — operacije, a ne čavrljanje."
+  },
+  "la-d1": {
+    "p": "“The minister declared that the government would cease funding the project only when the review proved detrimental.” Operativna rupa jest:",
+    "c": [
+      "Zadano stanje financiranja (uključeno naspram već isključeno) i početak prestanka",
+      "Ime ministra",
+      "Postoji li projekt",
+      "Font priopćenja za javnost"
+    ],
+    "e": "“Only when” daje okidač bez polazišta i bez sata kada prekid počinje."
+  },
+  "la-d2": {
+    "p": "Koja revizija ubija svako drugo čitanje te rečenice o financiranju?",
+    "c": [
+      "Funding may stop depending on the review.",
+      "Funding continues through evaluation and ends permanently if the review finds unequivocal harm.",
+      "The government is watching the review closely.",
+      "Cessation is a possibility."
+    ],
+    "e": "Morate izreći sadašnje stanje financiranja i uvjet okončanja kao čist if."
+  },
+  "la-d3": {
+    "p": "Ugovor kaže: “Delivery is due on or about 1 June.” Izraz “on or about” opasan je jer:",
+    "c": [
+      "Prekratak je",
+      "Izgleda precizno, a prozor ostavlja neodređenim",
+      "Lipanj ima 30 dana",
+      "Isporuka je imenica"
+    ],
+    "e": "Fraze-ograde glume preciznost. Zakon bi imenovao najkasniji datum."
+  },
+  "la-d4": {
+    "p": "Koji sažeti redak još nosi uzročnu tvrdnju “delay caused overruns”?",
+    "c": [
+      "The project was delayed and overran.",
+      "Delay drove the overrun.",
+      "There were delays. There were overruns.",
+      "Overruns happened in Q3."
+    ],
+    "e": "“And” je suživot. “Drove” zadržava uzrok."
+  },
+  "la-d5": {
+    "p": "“Employees may work from home on Fridays unless otherwise directed.” Tko drži preostalu ovlast?",
+    "c": [
+      "Svaki zaposlenik, uvijek",
+      "Tijelo koje usmjeruje, koje može poništiti zadano",
+      "Samo upravitelj zgrade",
+      "Nitko; rečenica je prazna"
+    ],
+    "e": "“Unless otherwise directed” ostavlja diskreciju onome tko smije usmjeriti."
+  },
+  "la-d6": {
+    "p": "Diplomat odgovara “We note your concerns.” U pragmatičkim terminima to je:",
+    "c": [
+      "Popuštanje u činjenicama",
+      "Potvrda primitka govornog čina bez obveze",
+      "Fonološki odjek",
+      "Sintaktički popravak"
+    ],
+    "e": "“Note” potvrđuje prihvat, a ne slaganje. To je pragmatička ograda."
+  },
+  "la-d7": {
+    "p": "“No vehicles in the park.” Skateboard se osporava. Spor je o:",
+    "c": [
+      "Fonologiji riječi “park”",
+      "Intenziji “vehicle” u ovom pravilu",
+      "Postojanju parkova",
+      "Vremenu glagola “are”"
+    ],
+    "e": "Sporovi o klasifikaciji semantički su: što pojam pokriva u ovom propisu."
+  },
+  "la-d8": {
+    "p": "Implikatura: “Some of the bids passed.” Po Griceovu zadanom očekivanju slušatelji to često uzimaju kao:",
+    "c": [
+      "Sve su prošle",
+      "Nisu sve prošle (inače bi govornik rekao sve)",
+      "Nijedna nije prošla",
+      "Govornik ne zna brojiti"
+    ],
+    "e": "Implikatura količine: reći “some” kad ste mogli reći “all” sugerira da nisu sve."
+  },
+  "la-d9": {
+    "p": "Poništite tu implikaturu bez proturječja dodavanjem:",
+    "c": [
+      "In fact all of them did.",
+      "None did.",
+      "There were no bids.",
+      "Bids are illegal."
+    ],
+    "e": "Implikature su poništive. Logičke posljedice nisu. “Some, in fact all” jest suvislo."
+  },
+  "la-d10": {
+    "p": "Vrtna staza: “The horse raced past the barn fell.” Popravak je čuti “raced” kao:",
+    "c": [
+      "Glavni glagol",
+      "Skraćenu odnosnu (the horse that was raced… fell)",
+      "Pridjev boje",
+      "Rimu"
+    ],
+    "e": "Prvo raščlanjivanje umire. Skraćena odnosna jest preživjelo stablo."
+  },
+  "la-d11": {
+    "p": "“The board will not approve the bid until legal signs.” Ako pravna služba nikad ne potpiše, rečenica povlači:",
+    "c": [
+      "Ponuda je odobrena",
+      "Ponuda ostaje neodobrena",
+      "Pravna služba jest potpisala",
+      "Odbor se sastao"
+    ],
+    "e": "“Not until P” drži odobrenje isključenim dok je P lažno."
+  },
+  "la-d12": {
+    "p": "Koja izmjena uklanja dvoznačnost dosega u složenim modalima (“must not or may delay only after”)?",
+    "c": [
+      "Ostavite tako",
+      "Razdvojite: prvo pregled; zatim imenovana osoba smije odgoditi; nitko ne mora odgađati",
+      "Dodajte uskličnik",
+      "Prevedite na latinski"
+    ],
+    "e": "Svaki operator treba vlastitu rečenicu i vlastitog vršitelja."
+  },
+  "la-d13": {
+    "p": "“We ceased considering new sites.” Neprijateljsko čitanje jest da je sav rad na lokacijama stao. Precizno značenje:",
+    "c": [
+      "Nove se lokacije ne dodaju skupu; postojeće lokacije nisu obuhvaćene",
+      "Svaka je lokacija zatvorena",
+      "Gradnja je završila u cijelom svijetu",
+      "Tvrtka se raspustila"
+    ],
+    "e": "Particip obuhvaća dodavanja, a ne postojeći rad."
+  },
+  "la-d14": {
+    "p": "Presupozicija rečenice “The third audit also failed.” Što već mora biti istinito?",
+    "c": [
+      "Bile su barem dvije prijašnje revizije, a ova je treća po redu",
+      "Nijedna revizija nije se dogodila",
+      "Tvrtka je nova",
+      "Neuspjeh je nemoguć"
+    ],
+    "e": "“Third” i “also” oboje nose presupoziciju pozadine prijašnjih događaja."
+  },
+  "la-d15": {
+    "p": "Performativ (“I hereby adjourn”) čini čin ako:",
+    "c": [
+      "Govornik ima ulogu i situacija to dopušta",
+      "Bilo tko izgovori riječi",
+      "Rimuje se",
+      "Na latinskome je"
+    ],
+    "e": "Austin: riječi kao djela, ali samo u pravom uredu i obliku."
+  },
+  "la-d16": {
+    "p": "Anafora kroz diskurs: “The city cut buses. They were furious.” “They” je nemarno jer:",
+    "c": [
+      "Gradovi ne mogu biti množina",
+      "Ljuti su vjerojatno putnici, a ne grad, ali gramatika pokazuje na “city” ili je prazna",
+      "“Cut” je imenica",
+      "Nema glagola"
+    ],
+    "e": "Zamišljeni subjekt nikad nije uveden. To je pad koherencije, a ne tajna o autobusima."
+  },
+  "la-d17": {
+    "p": "Koje uparivanje još ostavlja dva pravno održiva čitanja?",
+    "c": [
+      "Pay withheld iff Friday’s recorded test fails.",
+      "Pay stops when things go badly.",
+      "If Friday’s test fails, withhold; if it passes, release the same day.",
+      "Pay continues until Friday’s test fails; otherwise release the same day."
+    ],
+    "e": "Neprovjerljiv okidač. Ostali imenuju provjeru i sat."
+  },
+  "la-d18": {
+    "p": "Registar: redak za tisak naspram ugovorne klauzule za isto zaustavljanje. Ugovor mora dodati:",
+    "c": [
+      "Šalu",
+      "Definirane pojmove, sat, vršitelja i što se događa ako klauzula šuti",
+      "Više pridjeva",
+      "Rimu"
+    ],
+    "e": "Tisak može nagovijestiti. Papir mora raditi u 3 ujutro bez autora."
+  },
+  "la-d19": {
+    "p": "“Only if” naspram “if and only if”: “We stop only if the test fails” ne kaže:",
+    "c": [
+      "Je li neuspjeh dovoljan razlog da se stane? — zapravo možda ni to ne kaže",
+      "Neuspjeh je nužan za zaustavljanje, ali zaustavljanje može i dalje trebati drugi uvjet; dovoljnost nije dana",
+      "Test postoji",
+      "Zaustavljanje je glagol"
+    ],
+    "e": "“Only if” jest nužnost, a ne dovoljnost. Ljudi to pišu kad misle iff."
+  },
+  "la-d20": {
+    "p": "Viseći modifikator: “Walking in, the budget was discussed.” Stablo pogrešno čini:",
+    "c": [
+      "Da proračun ulazi",
+      "Da ljudi ulaze",
+      "Rimu",
+      "Zakon"
+    ],
+    "e": "Subjekt participa nedostaje, pa ga najbliža imenica prisvaja."
+  },
+  "la-d21": {
+    "p": "De dicto naspram de re: “The mayor wants to catch a thief” može značiti:",
+    "c": [
+      "Određenog lopova ili bilo koga tko ukrade — dva dosega želje",
+      "Samo fonologiju",
+      "Samo zarez koji nedostaje",
+      "Rimu"
+    ],
+    "e": "Neprozirnost “want”: određena meta naspram uloge."
+  },
+  "la-d22": {
+    "p": "Koja prerada neprijateljskog retka kupca čuva odgovornost bez dodatnog žara?",
+    "c": [
+      "You’re lying.",
+      "The numbers in your last email don’t match the invoice; can we walk through line 4?",
+      "Whatever.",
+      "A threat."
+    ],
+    "e": "Imenujte nesklad i sljedeću zajedničku radnju. To je sljedeća rečenica, a ne ljepši osjećaj."
+  },
+  "la-d23": {
+    "p": "Katafora (“Before she spoke, the minister sat.”) dopuštena je jer:",
+    "c": [
+      "“She” u nekim stilovima može gledati unaprijed na “the minister”, ali dva ženska referenta to bi slomila",
+      "Zamjenice nikad ne trebaju imenice",
+      "Rimuje se",
+      "To je zakon"
+    ],
+    "e": "Unaprijedna referencija krhka je. Druga imenica i ruši se."
+  },
+  "la-d24": {
+    "p": "Pravilo “repair or replace as appropriate” pada u operacijama jer:",
+    "c": [
+      "Dva glagola",
+      "Nema provjere koja razlikuje popravak od zamjene, a “appropriate” ne imenuje službenika",
+      "Kratko je",
+      "Rabi “or”"
+    ],
+    "e": "Trebate kriterij i tko. Inače radionica nagađa."
+  },
+  "la-d25": {
+    "p": "Skalarna implikatura: “warm” kad ste mogli reći “hot” često sugerira:",
+    "c": [
+      "Nije “hot”",
+      "Vri",
+      "Smrzava se",
+      "Šutnju"
+    ],
+    "e": "Odabir slabije stavke na ljestvici implicira da jača ne vrijedi."
+  },
+  "la-d26": {
+    "p": "Koja je klauzula definirani pojam koji stvarno radi?",
+    "c": [
+      "“Vehicle” means any device capable of transporting a person, including a skateboard, excluding a pram.",
+      "“Vehicle” means vehicle.",
+      "Vehicles are good.",
+      "See above, sort of."
+    ],
+    "e": "Intenzija plus uključi i isključi. Tako unaprijed dobivate spor o parku."
+  },
+  "la-d27": {
+    "p": "Slobodni neupravni stil u izvješću (“This, of course, was impossible”) rizik je jer:",
+    "c": [
+      "Dugo je",
+      "Čitatelj ne može reći je li stav autorov ili subjektov",
+      "Rimuje se",
+      "Rabi zarez"
+    ],
+    "e": "Pripisivanje glasa pragmatički je i tekstni posao. U brifingu označite govornika."
+  },
+  "la-d28": {
+    "p": "“The committee, which met on Friday, rejected the bid” naspram “The committee which met on Friday rejected the bid.” U brižljivom engleskom zarez označuje:",
+    "c": [
+      "Nerestriktivni umetak naspram restriktivnog identifikatora o tome koji je odbor",
+      "Glasnoću",
+      "Rimu",
+      "Glagolsko vrijeme"
+    ],
+    "e": "“Which” sa zarezom dodatna je informacija. “Which” bez zareza bira među odborima."
+  },
+  "la-d29": {
+    "p": "Dvostruka negacija u pravilu (“shall not never withhold”) pogreška je jer:",
+    "c": [
+      "Stilska je",
+      "Dvije negacije mogu dopustiti suprotno od namjeravane dužnosti",
+      "Kratka je",
+      "Rimuje se"
+    ],
+    "e": "Dužnost i polarnost moraju biti jedinstvene. Brojite “not”."
+  },
+  "la-d30": {
+    "p": "Napredna jezična operacija jest:",
+    "c": [
+      "Uporaba duljih riječi",
+      "Odabir stabla, značenja i uporabe tako da neprijateljski čitatelj nema preostalo drugo čitanje",
+      "Brže govorenje",
+      "Pamćenje stilskih pravila radi njih samih"
+    ],
+    "e": "Neprijateljsko čitanje jest test. Ako ga mogu zaobići, nije gotovo."
+  },
+  "la-t1": {
+    "p": "“No vehicles in the park.” Skateboard se osporava. Spor je o:",
+    "c": [
+      "Fonologiji riječi “park”",
+      "Intenziji “vehicle” u ovom pravilu",
+      "Postojanju parkova",
+      "Vremenu glagola “are”"
+    ],
+    "e": "Sporovi o klasifikaciji semantički su: što pojam pokriva u ovom propisu."
+  },
+  "la-t2": {
+    "p": "Koje uparivanje klauza još ostavlja dva pravno održiva čitanja?",
+    "c": [
+      "Pay is withheld if, and only if, the milestone fails the test recorded on Friday.",
+      "Pay stops when things go badly.",
+      "Pay continues until Friday’s test fails; otherwise it is released the same day.",
+      "If the Friday test fails, withhold; if it passes, release the same day."
+    ],
+    "e": "“When things go badly” neprovjerljiv je okidač."
+  },
+  "la-t3": {
+    "p": "Oporavite nedostajuću premisu: “The memo is short, so leadership has decided.”",
+    "c": [
+      "Kratki dopisi uvijek su istiniti",
+      "Odluka se ovdje signalizira sažetošću, a ne izričitom klauzulom odluke",
+      "Vodstvo ne može pisati duge dopise",
+      "Dopisi su nezakoniti"
+    ],
+    "e": "Argument duljinu tretira kao posrednika odluke."
+  },
+  "la-t4": {
+    "p": "Koja je prerada registrom ispravna za dijete, uz istu činjenicu (most je zatvoren večeras)?",
+    "c": [
+      "Nocturnal closure of span 2 per order 14-b.",
+      "The bridge will not be open tonight, so we take the other road.",
+      "Pursuant to the municipal ordinance…",
+      "Opex pause on crossing asset."
+    ],
+    "e": "Dječji registar: konkretno vrijeme, konkretna radnja, bez pravnog stila."
+  },
+  "la-t5": {
+    "p": "Rečenica može biti istinita i ipak pragmatički neuspjeh. Koji je to slučaj?",
+    "c": [
+      "Odgovoriti na “Can you pass the salt?” s “Yes” i ne dodati sol",
+      "Krivo izgovoriti salt",
+      "Uporabiti glagol u množini",
+      "Napisati salt kao “slt”"
+    ],
+    "e": "Pitanje je zahtjev, a ne ispit da ili ne."
+  },
+  "la-t6": {
+    "p": "“The board will not approve the bid until legal signs.” Ako pravna služba nikad ne potpiše, rečenica povlači:",
+    "c": [
+      "Ponuda je odobrena",
+      "Ponuda ostaje neodobrena",
+      "Pravna služba jest potpisala",
+      "Odbor se sastao"
+    ],
+    "e": "“Not until P” drži odobrenje odbora isključenim dok je P lažno."
+  },
+  "la-t7": {
+    "p": "Koja izmjena uklanja dvoznačnost dosega u “They must not or may delay payment only after inspection”?",
+    "c": [
+      "Ostavite; čitatelji će znati",
+      "Razdvojite u dvije rečenice: prvo pregled; zatim imenovana osoba smije odgoditi plaćanje; nitko ga ne mora odgađati",
+      "Dodajte uskličnik",
+      "Prevedite na latinski"
+    ],
+    "e": "Složene modale treba razdvojiti tako da svaki operator ima jedan posao."
+  },
+  "la-t8": {
+    "p": "Redak za tisak: “We ceased considering new sites.” Neprijateljsko čitanje jest da je sav rad na lokacijama stao. Precizno značenje jest:",
+    "c": [
+      "Nove se lokacije ne dodaju skupu razmatranja; rad na postojećim lokacijama nije obuhvaćen",
+      "Svaka je lokacija zatvorena",
+      "Gradnja je završila u cijelom svijetu",
+      "Tvrtka se raspustila"
+    ],
+    "e": "Particip “considering new sites” obuhvaća dodavanja, a ne postojeći rad."
+  },
+  "la-t9": {
+    "p": "Što je od sljedećega poništivo (implikatura), a ne logička posljedica?",
+    "c": [
+      "“Some passed” sugerira da nisu sve",
+      "“All passed” implicira da je svaki prošao",
+      "“None passed” implicira ne-some",
+      "“Two passed” implicira barem dva"
+    ],
+    "e": "“Some, in fact all” moguće je. “All, in fact none” nije."
+  },
+  "la-t10": {
+    "p": "Vrtna staza sa skraćenom odnosnom popravlja se čitanjem glagola na -ed kao:",
+    "c": [
+      "Glavne klauze",
+      "Modifikatora imenice (the horse that was raced)",
+      "Veznika",
+      "Uljudne čestice"
+    ],
+    "e": "To je drugo stablo. Prvo stablo bilo je zamka."
+  },
+  "la-t11": {
+    "p": "Spor o definiranom pojmu dobiva se unaprijed:",
+    "c": [
+      "Nadom",
+      "Pisanjem intenzije plus primjera uključi/isključi",
+      "Duljom riječju",
+      "Rimom"
+    ],
+    "e": "Hartov “vehicle in the park” jednako je neuspjeh sastavljanja kao i filozofska zagonetka."
+  },
+  "la-t12": {
+    "p": "“The city cut night buses. They slept in the station.” “They” pada jer:",
+    "c": [
+      "Autobusi spavaju",
+      "Putnici nikad nisu uvedeni, pa zamjenica nema stvarni antecedent",
+      "“Cut” je samo dvoznačan",
+      "Nema točke"
+    ],
+    "e": "Ne pokazujte na duha. Imenujte putnike."
+  },
+  "la-t13": {
+    "p": "Deontički “may” u “inspectors may enter” jest:",
+    "c": [
+      "Predviđanje o budućnosti",
+      "Dopuštenje",
+      "Prošlo vrijeme",
+      "Rima"
+    ],
+    "e": "Nije epistemičko “might be true.” To je dozvola."
+  },
+  "la-t14": {
+    "p": "Koja rečenica još dopušta neprijateljskom odvjetniku dva roka?",
+    "c": [
+      "Work ends at 18:00 on the day Safety posts a halt.",
+      "Work ends when Safety is unhappy.",
+      "Work ends at 18:00 on halt-day as posted on the board at Gate 2.",
+      "If Safety posts a halt before 12:00, work ends that 18:00; if after, the next day’s 18:00."
+    ],
+    "e": "Raspoloženje nije rok. Ostale imenuju jedan."
+  },
+  "la-t15": {
+    "p": "Presupozicija “Stop wasting the third grant.” Napadi mogu ciljati:",
+    "c": [
+      "Samo glagol “stop”",
+      "Pozadinu da postoji treća potpora i da se rasipa",
+      "Samo font",
+      "Samo množinu"
+    ],
+    "e": "“Stop” i “third” prokrijumčare svijet. Možete nijekati svijet umjesto imperativa."
+  },
+  "la-t16": {
+    "p": "Slobodni neupravni stil u zapisniku (“Obviously the bid was dead”) treba zamijeniti:",
+    "c": [
+      "The chair said the bid was dead, ili “the bid failed the published test”",
+      "Više priloga",
+      "Rimu",
+      "Latinski"
+    ],
+    "e": "Pripišite stav ili ga zamijenite provjerom."
+  },
+  "la-t17": {
+    "p": "“Only if” u uvjetu koji ste mislili kao iff. Popravak je:",
+    "c": [
+      "Ostavite tako",
+      "Napišite “if and only if” ili razdvojite u dva if (stop if fail; do not stop if pass)",
+      "Dodajte “only” dvaput",
+      "Uporabite “maybe”"
+    ],
+    "e": "Nužnost i dovoljnost različite su tipke."
+  },
+  "la-t18": {
+    "p": "Viseći particip je sintaktička pogreška s pragmatičkim troškom jer:",
+    "c": [
+      "Lijep je",
+      "Odgovornost se veže na pogrešnu imenicu",
+      "Rimuje se",
+      "Kratak je"
+    ],
+    "e": "Proračun nije ušao. Osoba jest. Odgovornost slijedi stablo."
+  },
+  "la-t19": {
+    "p": "Koji je performativ koji može pasti (neprikladnost) iako je gramatika u redu?",
+    "c": [
+      "“I sentence you” koje izgovori činovnik bez ovlasti",
+      "“The cat sat.”",
+      "Popis za kupnju",
+      "Rima"
+    ],
+    "e": "Pogrešan službenik. Riječi ne proizvode čin."
+  },
+  "la-t20": {
+    "p": "Skalarni izbor: napisati “possible” u dopisu o riziku kad mislite “likely” jest:",
+    "c": [
+      "Bezopasno",
+      "Formulacija koja potcjenjuje masu dokaza na ljestvici",
+      "Fonološka omaška",
+      "Pogreška zareza"
+    ],
+    "e": "Slušatelji čuju cijelu ljestvicu. Odaberite stavku koju možete braniti."
+  },
+  "la-t21": {
+    "p": "Restriktivno naspram nerestriktivnog “which”: dodatni zarezi oko klauze znače:",
+    "c": [
+      "Klauza je dodatna informacija o već identificiranoj imenici",
+      "Klauza je identifikator",
+      "Samo stanka za dah",
+      "Oznaka glasnoće"
+    ],
+    "e": "U brižljivom sastavljanju zarez je semantički prekidač."
+  },
+  "la-t22": {
+    "p": "“And/or” ružno je, ali ponekad iskreno jer:",
+    "c": [
+      "Engleski “or” ne označuje inkluzivno naspram ekskluzivno",
+      "Tradicija je",
+      "Odvjetnici vole kose crte",
+      "Rimuje se"
+    ],
+    "e": "Ako je oboje dopušteno, recite oboje. Ako nije, recite točno jedno."
+  },
+  "la-t23": {
+    "p": "Neprijateljsko sažimanje “delay caused overruns” u “delays, overruns” neprijateljsko je jer:",
+    "c": [
+      "Kraće je",
+      "Ispušta uzročni glagol, a on je bio tvrdnja",
+      "Rabi zarez",
+      "Množina je"
+    ],
+    "e": "Suživot je jeftiniji od uzroka. Nemojte to darovati."
+  },
+  "la-t24": {
+    "p": "Koja sljedeća rečenica smiruje žar i čuva standard?",
+    "c": [
+      "Calm down.",
+      "The spec still requires X; let’s mark where the draft misses it and fix those lines.",
+      "Whatever you want.",
+      "A threat."
+    ],
+    "e": "Dostojanstvo plus provjera. Ne primirje sa specifikacijom."
+  },
+  "la-t25": {
+    "p": "Neprozirnost: “The editor wants a French novel.” Može ne značiti određenu knjigu jer:",
+    "c": [
+      "“Want” stvara čitanje de dicto: bilo koji roman koji je francuski",
+      "French je fonem",
+      "Novel je ovdje glagol",
+      "Nema imenice"
+    ],
+    "e": "Izvještaji o želji neprozirni su. Doseg neodređene imenice jest zagonetka."
+  },
+  "la-t26": {
+    "p": "“Hereby” u “I hereby resign” signalizira:",
+    "c": [
+      "Rimu",
+      "Da je iskaz čin, ako je uloga prava",
+      "Prošlo vrijeme",
+      "Pitanje"
+    ],
+    "e": "Prilog označuje performativ. Uloga se i dalje mora podudarati."
+  },
+  "la-t27": {
+    "p": "Dvije složene odnosne (“the bid that the lawyer that the firm hired reviewed”) zastaju jer:",
+    "c": [
+      "Središnje ugrađivanje ruši radno pamćenje",
+      "Rimuju se",
+      "Kratke su",
+      "Rabe “that”"
+    ],
+    "e": "Engleski ne voli duboko ugniježđivanje iste vrste klauze. Spljoštite."
+  },
+  "la-t28": {
+    "p": "Ograda za tisak (“we are looking at all options”) pragmatičko je sredstvo koje:",
+    "c": [
+      "Imenuje postupak",
+      "Kupuje vrijeme bez obveze i ne smije se prepisati u ugovor",
+      "Definira pojam",
+      "Postavlja sat"
+    ],
+    "e": "U redu na scrumu. Pogubno ako prijeđe u papir."
+  },
+  "la-t29": {
+    "p": "Razlika između laganja i obmanjivanja (Grice) otprilike je:",
+    "c": [
+      "Glasnoća",
+      "Izricanje neistine naspram izricanja istine koja implicira neistinu",
+      "Pravopis",
+      "Glagolsko vrijeme"
+    ],
+    "e": "Implikatura je mjesto gdje živi mnogo političkog jezika. Oboje može biti krivo; nisu isti potez."
+  },
+  "la-t30": {
+    "p": "Znate da je napredna prerada gotova kad:",
+    "c": [
+      "Dulja je",
+      "Čitatelj plaćen da je razbije ne može proizvesti drugo održivo stablo, drugi smisao ili drugu uporabu",
+      "Rabi latinski",
+      "Rimuje se"
+    ],
+    "e": "Neprijateljsko čitanje jest ispit. Sve ostalo je ukus."
+  }
+}

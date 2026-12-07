@@ -1,0 +1,1802 @@
+{
+  "ce-d1": {
+    "p": "Kreativna (iskustvena) inteligencija, na ovoj stazi, prvo se ocjenjuje prema:",
+    "c": [
+      "Bi li zamisao radila pod navedenim ograničenjima",
+      "Koliko su pridjevi iznenađujući",
+      "Duljini",
+      "Rimi"
+    ],
+    "e": "Izvedivost, ne dojam. Sternbergova kreativna sastavnica nije ploča raspoloženja."
+  },
+  "ce-d2": {
+    "p": "Izum pod ograničenjem znači:",
+    "c": [
+      "Zanemarivanje zadatka",
+      "Preoblikovanje tako da posao ne treba zabranjeni materijal ili korak",
+      "Prokrijumčarenje materijala pod novim imenom",
+      "Žaljenje dok se ograničenje ne ukine"
+    ],
+    "e": "Ograničenja jesu zadatak. Nisu uvreda."
+  },
+  "ce-d3": {
+    "p": "Rekombinacija, ovdje, znači:",
+    "c": [
+      "Nasumične riječi",
+      "Samo video-kolaž",
+      "Dva udaljena područja dovedena da dijele jedan protokol koji bi se doista mogao provesti",
+      "Plagijat"
+    ],
+    "e": "Udaljeno + provedivo. Nedostaje li bilo koji dio, zadatak pada."
+  },
+  "ce-d4": {
+    "p": "Iskustvena automatizacija znači da je nekoć težak korak postao:",
+    "c": [
+      "Kupnja bilo kojeg softvera",
+      "Otpuštanje osoblja kao cilj",
+      "Promjena logotipa",
+      "Nekoć težak korak koji postaje tečan, pa je pažnja slobodna za preostalu novost"
+    ],
+    "e": "Tečnost je poanta. Oslobađa sljedeću novost."
+  },
+  "ce-d5": {
+    "p": "Izvedivost, ne dojam, znači da odbijaš:",
+    "c": [
+      "Lijepu zamisao bez mehanizma koji bi radio u utorak",
+      "Dosadnu zamisao koja zatvara svoj proračun",
+      "Imenovano odbačeno ograničenje",
+      "Ispit koji bi se doista mogao provesti"
+    ],
+    "e": "Ova staza prvo boduje izvedivost."
+  },
+  "ce-d6": {
+    "p": "Ako uobičajeni memorijski čipovi umru za sat, provediv potez jest:",
+    "c": [
+      "Zamoliti čipove da se više potrude",
+      "Prestati rabiti memoriju zasnovanu na naboju — kodirati u mediju koji zračenje ne briše",
+      "Dodati još istih čipova",
+      "Nada"
+    ],
+    "e": "Ako je materijal zabranjen, promijeni materijal."
+  },
+  "ce-d7": {
+    "p": "Ako jedno od četiriju ograničenja mora otpasti, vještina je:",
+    "c": [
+      "Pretvaranje da nisi",
+      "Odbacivanje svih četiriju",
+      "Imenovanje ograničenja kojeg se odričeš i zašto preostala tri još obavljaju posao",
+      "Dodavanje petog u tišini"
+    ],
+    "e": "Izum uključuje priznanje onoga čega si se odrekao."
+  },
+  "ce-d8": {
+    "p": "Metafora koja nije pretvorena u mehanizam jest:",
+    "c": [
+      "Zatvoren proračun",
+      "Imenovano odbačeno ograničenje",
+      "Ispit koji bi se mogao provesti u utorak",
+      "Pad koji na sastanku izgleda kreativno"
+    ],
+    "e": "Metafore su jeftine. Mehanizmi koštaju."
+  },
+  "ce-d9": {
+    "p": "Nekoć težak manevar pristajanja sad je tečan. Potroši oslobođenu pažnju na:",
+    "c": [
+      "Novi način kvara koji tečni korak više ne pokriva",
+      "Ponovno promišljanje pristajanja od nule kao točku ponosa",
+      "Prestanak svake vježbe",
+      "Promjenu logotipa"
+    ],
+    "e": "Tečnost je proračun. Potroši ga."
+  },
+  "ce-d10": {
+    "p": "Izvorna zamisao koja pod ograničenjima ne bi radila boduje se kao:",
+    "c": [
+      "Prolaz, jer je izvorna",
+      "Pad na ovoj stazi",
+      "Uvijek bolja od provedive-i-dosadne",
+      "Obvezna"
+    ],
+    "e": "Ova staza prvo boduje izvedivost."
+  },
+  "ce-d11": {
+    "p": "Bolničke trijažne oznake primijenjene na teret kritičan po vremenu rekombinacija su jer:",
+    "c": [
+      "Obje su zgrade obojene plavo",
+      "To je zajednička himna",
+      "Isti informacijski nacrt, dva svijeta, i moglo bi se provesti",
+      "Oba su voditelja otpuštena"
+    ],
+    "e": "Udaljeno + provedivo."
+  },
+  "ce-d12": {
+    "p": "Kad je uobičajeni materijal zabranjen, izum je:",
+    "c": [
+      "Prokrijumčariti materijal pod novim imenom",
+      "Žaliti se",
+      "Čekati",
+      "Preoblikovati tako da posao ne treba taj materijal"
+    ],
+    "e": "Ograničenja jesu zadatak."
+  },
+  "ce-d13": {
+    "p": "Ako potrebnog materijala nema na polici, iskreni redak jest:",
+    "c": [
+      "Imenovati nedostajuće svojstvo kao otvoreni zahtjev, ne kao riješeni redak",
+      "Neka se boduje kao gotovo",
+      "Sakriti prazninu",
+      "Upotrijebiti riječ „kvantno“ kao zakrpu"
+    ],
+    "e": "Iskrenost o rupi dio je izvedivosti."
+  },
+  "ce-d14": {
+    "p": "Iskustvena inteligencija uključuje novost i:",
+    "c": [
+      "Modu",
+      "Automatizaciju onoga što je nekoć bilo novo",
+      "Zaboravnost",
+      "Šum"
+    ],
+    "e": "Sternberg: novost i automatizacija. Dvije polovice."
+  },
+  "ce-d15": {
+    "p": "Elektronika dopuštena 8 sekundi na sat treba nacrt usmjeriti prema:",
+    "c": [
+      "Stalno uključenom zapisivanju u RAM",
+      "Većem RAM-u",
+      "Osjetu/slanju u radnom ciklusu, s arhivom izvan tranzistora ostatak sata",
+      "Zanemarivanju 8 sekundi"
+    ],
+    "e": "Ograničenje je raspored. Nacrtaj prema rasporedu."
+  },
+  "ce-d16": {
+    "p": "Koja „nova“ zamisao pohrane još nema fiziku?",
+    "c": [
+      "Ugraviraj podatke u safir i čitaj ih svjetlom",
+      "Pošalji podatke sad kao fotone, zadrži samo sićušan međuspremnik",
+      "Upotrijebi magnetske jezgre s teškim oklopom kao kratki međuspremnik",
+      "Pohrani bitove u područje prostorvremena u koje zračenje ne može ući jer smo uljudno zamolili"
+    ],
+    "e": "Uljudnost nije potencijalna jama. Ostali imaju mehanizam."
+  },
+  "ce-d17": {
+    "p": "Moto koji pripada ovoj sastavnici jest:",
+    "c": [
+      "Nova kombinacija koja bi u utorak još radila",
+      "Iznenađaj sobu",
+      "Nikad ne ponavljaj tečni korak",
+      "Umjetnost bez posla"
+    ],
+    "e": "Utorak je ispit."
+  },
+  "ce-d18": {
+    "p": "Glas + geologija u jednom provedivom protokolu:",
+    "c": [
+      "Pjevaj stijenama za sreću",
+      "Upotrijebi profile akustične rezonancije stijene kao identifikaciju, izgovorenu natrag kao strukturirani pozivni znak",
+      "Samo metafora u pjesmi",
+      "Novi font po imenu Granit"
+    ],
+    "e": "Stijene već imaju rezonancije. Glas može nositi kod. To se može provesti."
+  },
+  "ce-d19": {
+    "p": "Lijepe zamisli obično umiru kad ne mogu zatvoriti:",
+    "c": [
+      "Font",
+      "Nazočnost metafore",
+      "Energetski, maseni ili informacijski proračun koji se ne zatvara",
+      "Je li izumitelj nasmiješen"
+    ],
+    "e": "Proračuni se zatvaraju ili ne. Metafore ih ne zatvaraju."
+  },
+  "ce-d20": {
+    "p": "Naslijeđeni dijelovi silicijskog doba na sondi visokog zračenja jesu:",
+    "c": [
+      "Obvezni radi autentičnosti",
+      "Dar bez mase",
+      "U maglici uvijek jeftiniji",
+      "Ograničenje koje je potajno problem — odbaci ih"
+    ],
+    "e": "Nasljeđe je ponekad način kvara sa značkom rezervnih dijelova."
+  },
+  "ce-d21": {
+    "p": "Pčele + skladište, provediva posudba:",
+    "c": [
+      "Feromonima slične isparavajuće oznake koje blijede, pa prioritet umire ako se ne osvježi",
+      "Zaposli stvarne pčele kao voditelje",
+      "Marka po imenu Košnica",
+      "Samo žuta boja"
+    ],
+    "e": "Isparavajuće oznake protokol su (čak i kao TTL oznake). Pčele kao osoblje karikatura su."
+  },
+  "ce-d22": {
+    "p": "Posudba imunologije u pravilo foruma; provedivi dio jest:",
+    "c": [
+      "Zabrani sve korisnike",
+      "Pamćenje antigena: potpis prošlog napada pokreće brz, razmjeran odgovor, ne trajno zaključavanje",
+      "Zovi korisnike „virusima“ samo u marketingu",
+      "Zeleni logotip"
+    ],
+    "e": "Adaptivno pamćenje, razmjeran odgovor. To može biti pravilo."
+  },
+  "ce-d23": {
+    "p": "„Sjećaj se poput granita i govori poput munje“ još je samo:",
+    "c": [
+      "Prolaz — lijepo je",
+      "Prolaz zbog usporedbe",
+      "Nedovršeno — stabilna arhiva i kratko odašiljanje natuknice su, još ne proračunati mehanizam",
+      "Pad jer je ljepota zabranjena"
+    ],
+    "e": "Natuknice mogu pokrenuti nacrt. Još nisu nacrt."
+  },
+  "ce-d24": {
+    "p": "Sićušan oklopljeni međuspremnik rabljen samo tijekom naleta odašiljanja, nasuprot velikom SSD-u „za poslije“:",
+    "c": [
+      "Oboje su arhive",
+      "Oboje varaju jednako",
+      "SSD je izum",
+      "Međuspremnik može biti unutar dopuštenog; SSD kao arhiva vara zabranjeno dugotrajno tranzistorsko stanje"
+    ],
+    "e": "Olovna kutija odgađa smrt; ne mijenja medij."
+  },
+  "ce-d25": {
+    "p": "Hlađenje + javni prijevoz, provediva rekombinacija:",
+    "c": [
+      "Upotrijebi vozila hladnog lanca izvan vršnog opterećenja kao toplinski balast noćnih autobusa / zajednička spremišta na rezerviranim terminima",
+      "Oboji autobuse plavo",
+      "Haiku",
+      "Zabrani oboje"
+    ],
+    "e": "Zajednička spremišta i termini mogu se provesti. Boja ne može."
+  },
+  "ce-d26": {
+    "p": "Kad težak korak postane tečan, učini s njim ovo:",
+    "c": [
+      "Svaki put iznova promišljen od nule, kao točka ponosa",
+      "Ostavljen automatskim da novi dio može rabiti pažnju",
+      "Izbrisan čak i ako još obavlja posao",
+      "Skriven od tima"
+    ],
+    "e": "Automatizacija je uspjeh iskustvene sastavnice."
+  },
+  "ce-d27": {
+    "p": "Flash umire za nekoliko sati; protokol u duhu pohranjuje knjižnicu kao:",
+    "c": [
+      "Još flasha, paralelno",
+      "Dulje jamstvo",
+      "Fizičku rešetku zapisanu jednom, čitanu optički, elektroniku samo u času odašiljanja",
+      "Pjesmu pohranjenu u RAM-u"
+    ],
+    "e": "Medij mora preživjeti. Silicij kao knjižnica ne preživljava."
+  },
+  "ce-d28": {
+    "p": "Pod „nema elektronike u maglici“ varanje je opcija koja ima:",
+    "c": [
+      "Mehaničku/optičku pohranu",
+      "Sićušan oklopljeni međuspremnik rabljen samo tijekom naleta odašiljanja",
+      "Unaprijed izračunato na Zemlji i tempirani odašiljač",
+      "„Kvantne dojmove“ bez mehanizma"
+    ],
+    "e": "Nema mehanizma, nema boda. Ostali imaju način."
+  },
+  "ce-d29": {
+    "p": "Udaljeno + provedivo pada ako imaš:",
+    "c": [
+      "Udaljenost bez protokola koji bi se doista mogao provesti",
+      "Zajednički protokol između dvaju dalekih polja",
+      "Zatvoren maseni proračun",
+      "Imenovano odbačeno ograničenje"
+    ],
+    "e": "Kolaž bez načina dojam je."
+  },
+  "ce-d30": {
+    "p": "Uobičajeni čipovi umiru. Kodiraj u mediju koji ionizirajuće zračenje ne briše. Taj potez jest:",
+    "c": [
+      "Molba čipovima da se više potrude",
+      "Izum pod ograničenjem — materijal je bio kvar",
+      "Dodavanje još istih čipova",
+      "Nada"
+    ],
+    "e": "Ako je materijal zabranjen, promijeni materijal."
+  },
+  "ce-t1": {
+    "p": "Koji se odgovor ovdje boduje kao kreativan?",
+    "c": [
+      "Nova kombinacija koja bi pod ograničenjima u utorak još radila",
+      "Najiznenađujući pridjevi",
+      "Najdulji odlomak",
+      "Najbolja rima"
+    ],
+    "e": "Prvo izvedivost. Iznenađenje nije bod."
+  },
+  "ce-t2": {
+    "p": "Zabranjen uobičajeni materijal. Izum je:",
+    "c": [
+      "Žalba",
+      "Preoblikovanje koje taj materijal ne treba",
+      "Novo ime za isti materijal",
+      "Čekanje"
+    ],
+    "e": "Ograničenja jesu zadatak."
+  },
+  "ce-t3": {
+    "p": "Rekombinacija zahtijeva:",
+    "c": [
+      "Nasumične imenice",
+      "Video-kolaž",
+      "Udaljenost plus protokol koji bi se mogao provesti",
+      "Preslikavanje slogana jednog područja"
+    ],
+    "e": "Nedostaje li bilo koji dio, zadatak pada."
+  },
+  "ce-t4": {
+    "p": "Nekoć težak korak sad je tečan. Iskustveni uspjeh jest:",
+    "c": [
+      "Ponovno vježbanje od nule radi ponosa",
+      "Brisanje čak i ako još obavlja posao",
+      "Skrivanje",
+      "Oslobođena pažnja potrošena na preostalu novost"
+    ],
+    "e": "Automatizacija je polovica sastavnice."
+  },
+  "ce-t5": {
+    "p": "Bodovanje koje prvo traži izvedivost izvorno-ali-neprovedivo tretira kao:",
+    "c": [
+      "Pad",
+      "Prolaz jer je izvorno",
+      "Uvijek bolje od dosadnog-i-provedivog",
+      "Obvezno"
+    ],
+    "e": "Ova staza prvo boduje izvedivost."
+  },
+  "ce-t6": {
+    "p": "Safirne jamice + lasersko čitanje, za sondu u zračenju, unutar su dopuštenog jer:",
+    "c": [
+      "Safir je u modi",
+      "Rešetka nije nabojna jama; ionizirajući udari ne brišu jamice onako kako brišu silicijske bitove",
+      "Laseri ne mogu zatajiti",
+      "Agencije zahtijevaju drago kamenje"
+    ],
+    "e": "Drugačija fizika memorije. To je izum."
+  },
+  "ce-t7": {
+    "p": "Koji redak ima mehanizam?",
+    "c": [
+      "„Kvantni dojmovi“",
+      "„Zamoli maglicu da pričeka.“",
+      "Zapiši arhivu kao stabilnu strukturu; računaj i odašilji samo u kratkim oklopljenim naletima",
+      "„Pohrani na Zemlji unatrag.“"
+    ],
+    "e": "Struktura nasuprot naboju. Naleti nasuprot boravku. To je nacrt."
+  },
+  "ce-t8": {
+    "p": "Elektroniku smiješ držati 8 sekundi na sat. Usmjeri nacrt prema:",
+    "c": [
+      "Stalno uključenom zapisivanju u RAM",
+      "Većem RAM-u",
+      "Zanemarivanju gornje granice",
+      "Osjetu/slanju u radnom ciklusu; arhiva izvan tranzistora preostalih 3592 sekundi"
+    ],
+    "e": "Ograničenje je raspored."
+  },
+  "ce-t9": {
+    "p": "Bolnica + lučka logistika, provediv zajednički protokol:",
+    "c": [
+      "Trijažne oznake primijenjene na teret kritičan po vremenu, s istim prioritetom po boji i rokom isteka",
+      "Oboji obje zgrade plavo",
+      "Zajednička himna",
+      "Otpusti oba voditelja"
+    ],
+    "e": "Isti informacijski nacrt, dva svijeta. Provedivo."
+  },
+  "ce-t10": {
+    "p": "Na sondi za maglicu moraš odbaciti jedno od: trošak, masa, vrijeme, naslijeđeni dijelovi. Odbaci:",
+    "c": [
+      "Fiziku",
+      "Naslijeđene dijelove — oni su iz silicijskog doba i oni su kvar",
+      "Masu, bez zamjenske zamisli",
+      "Vrijeme, što znači da nikad ne lansiraš i to nazoveš nacrtom"
+    ],
+    "e": "Nasljeđe je ograničenje koje je potajno problem."
+  },
+  "ce-t11": {
+    "p": "Lijepa zamisao najčešće umire na:",
+    "c": [
+      "Fontu",
+      "Je li izumitelj nasmiješen",
+      "Energetskom, masenom ili informacijskom proračunu koji se ne zatvara",
+      "Nazočnosti metafore"
+    ],
+    "e": "Proračuni se zatvaraju ili ne."
+  },
+  "ce-t12": {
+    "p": "„Kvantni dojmovi“ bez mehanizma, pod ograničenjem bez elektronike:",
+    "c": [
+      "Mehanička pohrana",
+      "Sićušan međuspremnik za nalet",
+      "Tempirani zemaljski odašiljač",
+      "Varanje — nema načina"
+    ],
+    "e": "Nema mehanizma, nema boda."
+  },
+  "ce-t13": {
+    "p": "Hlađenje rekombinirano s prijevozom, provedivo:",
+    "c": [
+      "Hladni lanac izvan vršnog opterećenja kao toplinski balast noćnih autobusa / zajednička rezervirana spremišta",
+      "Plava boja",
+      "Haiku",
+      "Zabrana"
+    ],
+    "e": "Zajednička spremišta i termini mogu se provesti."
+  },
+  "ce-t14": {
+    "p": "Imunologija posuđena u pravilo foruma, provedivo:",
+    "c": [
+      "Zabrani sve korisnike",
+      "Pamćenje antigena: potpis prošlog napada pokreće brz razmjeran odgovor, ne trajno zaključavanje",
+      "Marketing koji kaže „virus“",
+      "Zeleni logotip"
+    ],
+    "e": "Adaptivno pamćenje, razmjeran odgovor. To može biti pravilo."
+  },
+  "ce-t15": {
+    "p": "Knjižnica sonde u jednoj rečenici treba reći:",
+    "c": [
+      "„Upotrijebi bolji flash.“",
+      "„Zamoli maglicu da pričeka.“",
+      "„Zapiši arhivu kao stabilnu strukturu u krutini otpornoj na zračenje; računaj i odašilji samo u kratkim oklopljenim naletima.“",
+      "„Pohrani na Zemlji unatrag.“"
+    ],
+    "e": "Struktura nasuprot naboju. Naleti nasuprot boravku."
+  },
+  "ce-t16": {
+    "p": "Velik SSD u olovnoj kutiji „za poslije“ kao arhiva:",
+    "c": [
+      "Jest optička pohrana",
+      "Jest međuspremnik od milisekunde",
+      "Jest zemaljska pohrana onoga što si već poslao",
+      "Vara — arhiva u siliciju zabranjeni je posao"
+    ],
+    "e": "Olovna kutija odgađa smrt; ne mijenja medij."
+  },
+  "ce-t17": {
+    "p": "Tečnost nekoć teškog koraka treba:",
+    "c": [
+      "Osloboditi pažnju za novi način kvara",
+      "Svako jutro biti poništena",
+      "Biti skrivena",
+      "Okrajčiti svaku vježbu"
+    ],
+    "e": "Tečnost je proračun. Potroši ga."
+  },
+  "ce-t18": {
+    "p": "Udaljeni par koji može raditi bez magije:",
+    "c": [
+      "Pčele kao voditelji skladišta",
+      "Isparavajuće oznake na podu (TTL) pa prioritet umire ako se ne osvježi",
+      "Marka po imenu Košnica",
+      "Samo žuta boja"
+    ],
+    "e": "Isparavajuće oznake poznat su protokol. Pčele kao osoblje karikatura su."
+  },
+  "ce-t19": {
+    "p": "Nedostaje materijal: boduj redak kao:",
+    "c": [
+      "Gotov",
+      "Skriven",
+      "Otvoreni zahtjev, ne riješeni redak",
+      "Spašen riječju „kvantno“"
+    ],
+    "e": "Iskrenost o rupi dio je izvedivosti."
+  },
+  "ce-t20": {
+    "p": "Moto sastavnice ovdje:",
+    "c": [
+      "Iznenađaj sobu",
+      "Nikad ne ponavljaj tečni korak",
+      "Umjetnost bez posla",
+      "Nova kombinacija koja bi u utorak još radila"
+    ],
+    "e": "Utorak je ispit."
+  },
+  "ce-t21": {
+    "p": "Memorija zasnovana na naboju umire za sat. Provediva klasa odgovora:",
+    "c": [
+      "Promijeni fiziku medija, ne marku flasha",
+      "Još flasha paralelno",
+      "Dulje jamstvo",
+      "Nada"
+    ],
+    "e": "Materijal je kvar. Izumi oko njega."
+  },
+  "ce-t22": {
+    "p": "Imenovanje ograničenja kojeg se odričeš dio je izuma jer:",
+    "c": [
+      "To je papirologija",
+      "Preostala tri još moraju obaviti posao, i odricanje se mora priznati",
+      "Trebaš odbaciti sva četiri",
+      "Trebaš dodati peto u tišini"
+    ],
+    "e": "Izum uključuje priznanje onoga čega si se odrekao."
+  },
+  "ce-t23": {
+    "p": "Glas + geologija, provedivo:",
+    "c": [
+      "Pjevaj stijenama za sreću",
+      "Samo metafora u pjesmi",
+      "Akustična rezonancija stijene kao identifikacija, izgovorena natrag kao pozivni znak",
+      "Font po imenu Granit"
+    ],
+    "e": "Stijene već imaju rezonancije. Glas može nositi kod."
+  },
+  "ce-t24": {
+    "p": "Pad prijateljski prema sastanku jest:",
+    "c": [
+      "Zatvoren proračun",
+      "Imenovano odbačeno ograničenje",
+      "Ispit u utorak",
+      "Metafora koja nije pretvorena u mehanizam"
+    ],
+    "e": "Metafore su jeftine. Mehanizmi koštaju."
+  },
+  "ce-t25": {
+    "p": "Automatizacija jest:",
+    "c": [
+      "Nekoć težak korak koji postane tečan i oslobodi pažnju",
+      "Kupnja bilo kojeg softvera",
+      "Otpuštanje osoblja kao cilj",
+      "Promjena logotipa"
+    ],
+    "e": "Tečnost je poanta."
+  },
+  "ce-t26": {
+    "p": "Dva udaljena područja, bez zajedničkog protokola koji bi se mogao provesti:",
+    "c": [
+      "Rekombinacija",
+      "Dojmovski kolaž, ne bod",
+      "Zatvoren proračun",
+      "Ispit u utorak"
+    ],
+    "e": "Udaljenost bez načina nije zadatak."
+  },
+  "ce-t27": {
+    "p": "Optičko čitanje u međuspremnik od milisekunde prije radija:",
+    "c": [
+      "Parkira arhivu u siliciju",
+      "Jest velik SSD za poslije",
+      "Može biti unutar dopuštenog — međuspremnik nije knjižnica",
+      "Jest zemaljska pohrana unatrag"
+    ],
+    "e": "Kratak boravak nije dugotrajno tranzistorsko stanje."
+  },
+  "ce-t28": {
+    "p": "„Upotrijebi bolji flash“ kao knjižnica sonde:",
+    "c": [
+      "Mijenja fiziku",
+      "Zatvara maseni proračun",
+      "Imenuje odbačeno ograničenje",
+      "Pada — isti medij, ista smrt"
+    ],
+    "e": "Uobičajeni čipovi umiru. Bolji flash još je flash."
+  },
+  "ce-t29": {
+    "p": "Prvo izvedivost znači:",
+    "c": [
+      "Mehanizam i proračun koji se zatvara pobjeđuju iznenađujući pridjev",
+      "Pridjevi pobjeđuju proračune",
+      "Rima pobjeđuje masu",
+      "Duljina pobjeđuje ispit"
+    ],
+    "e": "Utorak, ne ploča raspoloženja."
+  },
+  "ce-t30": {
+    "p": "Izum pod ograničenjem na zabranjenoj elektronici izgleda kao:",
+    "c": [
+      "Još istih čipova",
+      "Mehanička/optička arhiva; elektronika samo u kratkim naletima",
+      "Uljudna molba maglici",
+      "Pjesma u RAM-u"
+    ],
+    "e": "Promijeni posao tako da zabranjeni korak nije potreban."
+  },
+  "cf-d1": {
+    "p": "Kreativan odgovor ovdje prvo se ocjenjuje prema:",
+    "c": [
+      "Koliko su pridjevi iznenađujući",
+      "Bi li radio pod navedenim ograničenjima",
+      "Duljini",
+      "Rimi"
+    ],
+    "e": "Izvedivost, ne dojam. Sternbergova kreativna sastavnica nije ploča raspoloženja."
+  },
+  "cf-d2": {
+    "p": "Uobičajeni memorijski čipovi umiru za sat. Provediv potez jest:",
+    "c": [
+      "Zamoliti čipove da se više potrude",
+      "Prestati rabiti memoriju zasnovanu na naboju — kodirati u mediju koji ionizirajuće zračenje ne briše",
+      "Dodati još istih čipova",
+      "Nada"
+    ],
+    "e": "Ako je materijal zabranjen, promijeni materijal. To je izum pod ograničenjem."
+  },
+  "cf-d3": {
+    "p": "Rekombinacija znači:",
+    "c": [
+      "Nasumične riječi",
+      "Dva udaljena područja dovedena da dijele jedan protokol koji bi se doista mogao provesti",
+      "Samo video-kolaž",
+      "Plagijat"
+    ],
+    "e": "Udaljeno + provedivo. Nedostaje li bilo koji dio, zadatak pada."
+  },
+  "cf-d4": {
+    "p": "Automatizacija u Sternbergovu iskustvenom smislu jest:",
+    "c": [
+      "Kupnja bilo kojeg softvera",
+      "Nekoć težak korak koji postaje tečan, pa je pažnja slobodna za preostalu novost",
+      "Otpuštanje osoblja kao cilj",
+      "Promjena logotipa"
+    ],
+    "e": "Tečnost je poanta. Oslobađa sljedeću novost."
+  },
+  "cf-d5": {
+    "p": "Koja zamisao pada na fizici čak i ako zvuči novo?",
+    "c": [
+      "Ugraviraj podatke u safir i pročitaj ih svjetlom prije nego elektronika izgori",
+      "Pohrani bitove u područje prostorvremena u koje zračenje ne može ući jer smo uljudno zamolili",
+      "Pošalji podatke sad kao fotone, zadrži samo sićušan međuspremnik",
+      "Upotrijebi magnetske jezgre s teškim oklopom kao kratki međuspremnik, ne kao knjižnicu"
+    ],
+    "e": "Uljudnost nije potencijalna jama. Ostali imaju mehanizam."
+  },
+  "cf-d6": {
+    "p": "Moraš žrtvovati jedno od četiriju ograničenja. Kreativna vještina jest:",
+    "c": [
+      "Pretvaranje da nisi",
+      "Imenovanje ograničenja kojeg se odričeš i zašto preostala tri još obavljaju posao",
+      "Odbacivanje svih četiriju",
+      "Dodavanje petog u tišini"
+    ],
+    "e": "Izum uključuje priznanje onoga čega si se odrekao."
+  },
+  "cf-d7": {
+    "p": "Protokol kojemu treba materijal za koji ne možeš imenovati svojstvo treba bodovati:",
+    "c": [
+      "Kao gotov",
+      "Kao skriven",
+      "Kao otvoreni zahtjev, ne kao riješeni redak",
+      "Kao spašen riječju „kvantno“"
+    ],
+    "e": "Iskrenost o rupi dio je izvedivosti."
+  },
+  "cf-d8": {
+    "p": "Isparavajuće skladišne oznake poput TTL-a, posuđene od pčela, unutar su dopuštenog jer:",
+    "c": [
+      "Pčele su zaposlene kao osoblje",
+      "Marka je Košnica",
+      "Boja je žuta",
+      "Prioritet koji umire ako se ne osvježi provediv je protokol"
+    ],
+    "e": "Posudba je informacijsko pravilo, ne kukac."
+  },
+  "cf-d9": {
+    "p": "Elektronika u radnom ciklusu (8 s/h) prisiljava:",
+    "c": [
+      "Arhivu izvan tranzistora; osjet/slanje samo u dopuštenom prozoru",
+      "Stalno uključen RAM kao knjižnicu",
+      "Zanemarivanje gornje granice",
+      "Veći RAM"
+    ],
+    "e": "Ograničenje je raspored. Nacrtaj prema njemu."
+  },
+  "cf-d10": {
+    "p": "Odbacivanje naslijeđenog silicija na sondi izum je jer:",
+    "c": [
+      "Nasljeđe je u modi",
+      "Naslijeđeni dijelovi način su kvara sa značkom rezervnih dijelova",
+      "Masa tada nestaje bez zamjene",
+      "Nikad ne lansirati računa se kao nacrt"
+    ],
+    "e": "Ograničenje kojeg se odričeš treba biti ono koje je potajno bilo problem."
+  },
+  "cf-d11": {
+    "p": "Granit-i-munja kao redak jest:",
+    "c": [
+      "Prolaz jer je lijep",
+      "Prolaz zbog usporedbe",
+      "Natuknica (stabilna arhiva, kratko odašiljanje) — još ne proračunati mehanizam",
+      "Pad jer je ljepota zabranjena"
+    ],
+    "e": "Natuknice pokreću nacrt. Nisu nacrt."
+  },
+  "cf-d12": {
+    "p": "Pravilo foruma koje posuđuje pamćenje antigena treba:",
+    "c": [
+      "Zauvijek zabraniti sve korisnike",
+      "Rabiti marketing koji kaže „virus“",
+      "Promijeniti logotip",
+      "Pokrenuti brz razmjeran odgovor na poznati potpis, ne trajno zaključavanje"
+    ],
+    "e": "Adaptivno pamćenje, razmjeran odgovor."
+  },
+  "cf-d13": {
+    "p": "Vozila hladnog lanca kao toplinski balast noćnih autobusa rade samo ako:",
+    "c": [
+      "Zajednička spremišta i rezervirani termini doista postoje da bi se proveli",
+      "Uz to obojiš autobuse",
+      "Napišeš haiku",
+      "Zabraniš oba sustava"
+    ],
+    "e": "Provediv protokol, ne imenički par u kolažu."
+  },
+  "cf-d14": {
+    "p": "Optičko-radijski međuspremnik od milisekunde unutar je dopuštenog kad:",
+    "c": [
+      "Arhiva još satima živi u siliciju",
+      "Međuspremnik nije knjižnica — boravak jest nalet",
+      "Međuspremnik je velik SSD za poslije",
+      "Zemlja unatrag pohranjuje budućnost"
+    ],
+    "e": "Kratak boravak nije dugotrajno tranzistorsko stanje."
+  },
+  "cf-d15": {
+    "p": "„Zamoli čipove da se više potrude“ pada jer:",
+    "c": [
+      "Čipovi imaju moral",
+      "Više flasha uvijek radi",
+      "Kvar je fizika medija, ne napor",
+      "Jamstva mijenjaju rešetke"
+    ],
+    "e": "Ako je materijal zabranjen, promijeni materijal."
+  },
+  "cf-d16": {
+    "p": "Dva udaljena područja bez zajedničkog načina:",
+    "c": [
+      "Bod za rekombinaciju",
+      "Zatvoren proračun",
+      "Ispit u utorak",
+      "Dojmovski kolaž, ne bod"
+    ],
+    "e": "Udaljenost bez protokola koji bi se mogao provesti obara zadatak."
+  },
+  "cf-d17": {
+    "p": "Oslobođena pažnja nakon tečnog koraka pristajanja treba ići na:",
+    "c": [
+      "Novi način kvara (krhotine, zračenje, vremensko kašnjenje)",
+      "Ponovno vježbanje pristajanja od nule",
+      "Prestanak vježbe",
+      "Promjenu logotipa"
+    ],
+    "e": "Tečnost je proračun. Potroši ga."
+  },
+  "cf-d18": {
+    "p": "Prva ubojita provjera izvedivosti obično je:",
+    "c": [
+      "Font",
+      "Zatvaraju li se energetski, maseni i informacijski proračuni",
+      "Je li izumitelj nasmiješen",
+      "Nazočnost metafore"
+    ],
+    "e": "Proračuni se zatvaraju ili ne."
+  },
+  "cf-d19": {
+    "p": "Optička rešetka kao knjižnica, elektronika samo pri odašiljanju:",
+    "c": [
+      "Jest „bolji flash“",
+      "Jest jamstvo",
+      "Odgovara zadatku sonde: medij preživljava; silicij ne boravi",
+      "Jest pjesma u RAM-u"
+    ],
+    "e": "Medij mora preživjeti."
+  },
+  "cf-d20": {
+    "p": "Imenovanje odbačenog ograničenja obvezno je jer:",
+    "c": [
+      "Papirologija",
+      "Trebaš odbaciti sva četiri",
+      "Trebaš dodati peto u tišini",
+      "Preostala tri još moraju obaviti posao, i odricanje se mora priznati"
+    ],
+    "e": "Izum uključuje priznanje onoga čega si se odrekao."
+  },
+  "cf-d21": {
+    "p": "Pozivni znak izgrađen iz rezonantnog profila stijene rekombinacija je jer:",
+    "c": [
+      "To je protokol koji bi se mogao provesti i u glasu i u geologiji",
+      "To je sreća",
+      "To je font",
+      "To je samo pjesma"
+    ],
+    "e": "Stijene već imaju rezonancije. Glas može nositi kod."
+  },
+  "cf-d22": {
+    "p": "„Kvantni dojmovi“ pod ograničenjem bez elektronike:",
+    "c": [
+      "Jest mehanička pohrana",
+      "Vara — nema mehanizma",
+      "Jest međuspremnik za nalet",
+      "Jest tempirani odašiljač"
+    ],
+    "e": "Nema načina, nema boda."
+  },
+  "cf-d23": {
+    "p": "Automatizacija je polovica iskustvene inteligencije jer:",
+    "c": [
+      "Kupnje softvera same po sebi vrijede",
+      "Otpuštanje osoblja jest cilj",
+      "Novost bez tečnosti nikad ne oslobađa pažnju za sljedeću novost",
+      "Logotipi se moraju mijenjati"
+    ],
+    "e": "Dvije polovice: stvori novo, zatim ga učini tečnim."
+  },
+  "cf-d24": {
+    "p": "Bolničke oznake prioriteta po boji na lučkom teretu:",
+    "c": [
+      "Jesu zajednička himna",
+      "Jesu plava boja",
+      "Jesu otpuštanje",
+      "Jesu isti informacijski nacrt u dva svijeta — provediva rekombinacija"
+    ],
+    "e": "Isti protokol, dva područja."
+  },
+  "cf-d25": {
+    "p": "SSD u olovnoj kutiji kao arhiva u maglici:",
+    "c": [
+      "Vara — isti medij, odgođena smrt",
+      "Jest optički",
+      "Jest međuspremnik od milisekunde",
+      "Jest zemaljska pohrana onoga što si već poslao"
+    ],
+    "e": "Olovna kutija odgađa smrt; ne mijenja medij."
+  },
+  "cf-d26": {
+    "p": "Utorak kao ispit znači:",
+    "c": [
+      "Sastanku su se svidjeli pridjevi",
+      "Kombinacija bi pod ograničenjima još radila na stvarnom danu",
+      "Rima je bila mjerljiva",
+      "Odlomak je bio dug"
+    ],
+    "e": "Izvedivost, ne dojam."
+  },
+  "cf-d27": {
+    "p": "Unaprijed izračunaj na Zemlji, pošalji tempirani odašiljač, zadrži gotovo nikakvu lokalnu knjižnicu:",
+    "c": [
+      "Pada jer Zemlja ne može postojati",
+      "Jest „bolji flash“",
+      "Može biti unutar dopuštenog ako posao ne treba veliku brodsku arhivu",
+      "Jest uljudnost prema prostorvremenu"
+    ],
+    "e": "Ako posao može živjeti u odašiljanju, ne parkiraj knjižnicu u maglici."
+  },
+  "cf-d28": {
+    "p": "Mehanizam nasuprot metafori:",
+    "c": [
+      "Boduju se jednako",
+      "Usporedbe zatvaraju masene proračune",
+      "Metafore su obvezne",
+      "Način koji zatvara proračun dobiva bod; usporedba ne"
+    ],
+    "e": "Metafore su jeftine. Mehanizmi koštaju."
+  },
+  "cf-d29": {
+    "p": "Zabranjeno dugotrajno tranzistorsko stanje. Klasa arhive unutar dopuštenog:",
+    "c": [
+      "Stabilna struktura u krutini otpornoj na zračenje, čitana samo u času naleta",
+      "Još flasha paralelno",
+      "Veći RAM",
+      "Pjesma pohranjena u RAM-u"
+    ],
+    "e": "Struktura nasuprot naboju."
+  },
+  "cf-d30": {
+    "p": "Kreativno bodovanje odbija:",
+    "c": [
+      "Zatvoren proračun",
+      "Iznenađenje bez načina",
+      "Imenovano odricanje",
+      "Ispit u utorak"
+    ],
+    "e": "Iznenađenje nije bod."
+  },
+  "cf-t1": {
+    "p": "Flash umire za nekoliko sati. Koji je protokol u duhu zadatka sonde?",
+    "c": [
+      "Još flasha, paralelno",
+      "Fizička rešetka (keramika, kristal) zapisana jednom, čitana optički, elektronika samo u času odašiljanja",
+      "Dulje jamstvo",
+      "Pjesma pohranjena u RAM-u"
+    ],
+    "e": "Medij mora preživjeti. Silicij kao knjižnica ne preživljava."
+  },
+  "cf-t2": {
+    "p": "Bolnica + lučka logistika, rekombinirano: provediv zajednički protokol mogao bi biti:",
+    "c": [
+      "Oboji obje zgrade plavo",
+      "Trijažne oznake (bolnica) primijenjene na teret kritičan po vremenu (luka), s istim prioritetom po boji i rokom isteka",
+      "Zajednička himna",
+      "Otpuštanje obaju voditelja"
+    ],
+    "e": "Isti informacijski nacrt, dva svijeta. Provedivo."
+  },
+  "cf-t3": {
+    "p": "Izvorno, ali ne izvedivo, jest:",
+    "c": [
+      "Pad",
+      "Prolaz, jer je izvorno",
+      "Uvijek bolje od provedivog-i-dosadnog",
+      "Obvezno"
+    ],
+    "e": "Ova staza prvo boduje izvedivost."
+  },
+  "cf-t4": {
+    "p": "Korak koji je postao tečan treba:",
+    "c": [
+      "Svaki put iznova promišljati od nule, kao točku ponosa",
+      "Ostaviti automatskim da novi dio može rabiti pažnju",
+      "Izbrisati čak i ako još obavlja posao",
+      "Sakriti od tima"
+    ],
+    "e": "Automatizacija je uspjeh iskustvene sastavnice."
+  },
+  "cf-t5": {
+    "p": "Ograničenje: nema elektronike u maglici. Što vara?",
+    "c": [
+      "Mehanička/optička pohrana",
+      "Sićušan oklopljeni međuspremnik rabljen samo tijekom naleta odašiljanja",
+      "„Kvantni dojmovi“ bez mehanizma",
+      "Unaprijed izračunaj na Zemlji i pošalji tempirani odašiljač"
+    ],
+    "e": "Nema mehanizma, nema boda. Ostali imaju način."
+  },
+  "cf-t6": {
+    "p": "Glas + geologija u jednom protokolu (provedivo):",
+    "c": [
+      "Pjevaj stijenama za sreću",
+      "Upotrijebi profile akustične rezonancije stijene kao identifikaciju, izgovorenu natrag kao strukturirani pozivni znak",
+      "Samo metafora u pjesmi",
+      "Novi font po imenu Granit"
+    ],
+    "e": "Stijene već imaju rezonancije. Glas može nositi kod. To se može provesti."
+  },
+  "cf-t7": {
+    "p": "Potez sa zabranjenim materijalom jest:",
+    "c": [
+      "Prokrijumčariti materijal pod novim imenom",
+      "Preoblikovati tako da posao ne treba taj materijal",
+      "Žaliti se",
+      "Čekati"
+    ],
+    "e": "Ograničenja jesu zadatak. Nisu uvreda."
+  },
+  "cf-t8": {
+    "p": "Odaberi moto kreativne sastavnice ovdje:",
+    "c": [
+      "Iznenađaj sobu",
+      "Nova kombinacija koja bi u utorak još radila",
+      "Nikad ne ponavljaj tečni korak",
+      "Umjetnost bez posla"
+    ],
+    "e": "Utorak je ispit."
+  },
+  "cf-t9": {
+    "p": "Zašto safirne jamice mogu nadživjeti flash u maglici:",
+    "c": [
+      "Rešetka nije nabojna jama; ionizirajući udari ne brišu jamice onako kako brišu silicijske bitove",
+      "Safir je u modi",
+      "Laseri ne mogu zatajiti",
+      "Agencije zahtijevaju drago kamenje"
+    ],
+    "e": "Drugačija fizika memorije."
+  },
+  "cf-t10": {
+    "p": "Nekoć težak korak sad je tečan. Ostatak jest:",
+    "c": [
+      "Nastavi ga vježbati kao da je nov",
+      "Potroši oslobođenu pažnju na novi način kvara",
+      "Prestani sa svom vježbom",
+      "Promijeni logotip"
+    ],
+    "e": "Tečnost je proračun. Potroši ga."
+  },
+  "cf-t11": {
+    "p": "Rekombiniraj hlađenje i prijevoz u protokol:",
+    "c": [
+      "Oboji autobuse plavo",
+      "Haiku",
+      "Hladni lanac izvan vršnog opterećenja kao toplinski balast noćnih autobusa / zajednička rezervirana spremišta",
+      "Zabrani oboje"
+    ],
+    "e": "Zajednička spremišta i termini mogu se provesti."
+  },
+  "cf-t12": {
+    "p": "Dugotrajno tranzistorsko stanje zabranjeno je. Varanje među ovima jest:",
+    "c": [
+      "Optika u međuspremnik od milisekunde prije radija",
+      "Zemaljska pohrana onoga što si već poslao",
+      "Mehanički sat kao mjerač vremena, ne kao knjižnica",
+      "Velik SSD u olovnoj kutiji „za poslije“ kao arhiva"
+    ],
+    "e": "Arhiva u siliciju zabranjeni je posao."
+  },
+  "cf-t13": {
+    "p": "„Stabilna struktura, samo naleti“ pobjeđuje „bolji flash“ kao knjižnicu jer:",
+    "c": [
+      "„Zapiši arhivu kao stabilnu strukturu u krutini otpornoj na zračenje; računaj i odašilji samo u kratkim oklopljenim naletima.“",
+      "„Upotrijebi bolji flash.“",
+      "„Zamoli maglicu da pričeka.“",
+      "„Pohrani na Zemlji unatrag.“"
+    ],
+    "e": "Struktura nasuprot naboju. Naleti nasuprot boravku."
+  },
+  "cf-t14": {
+    "p": "Pčele + skladište, provedivo bez magije:",
+    "c": [
+      "Zaposli stvarne pčele kao voditelje",
+      "Feromonima slične isparavajuće oznake na podu koje blijede, pa prioritet umire ako se ne osvježi",
+      "Marka po imenu Košnica",
+      "Samo žuta boja"
+    ],
+    "e": "Isparavajuće oznake protokol su. Pčele kao osoblje karikatura su."
+  },
+  "cf-t15": {
+    "p": "Nedostajuće svojstvo treba zapisati kao:",
+    "c": [
+      "Neka se boduje kao gotovo",
+      "Sakrij prazninu",
+      "Imenuj nedostajuće svojstvo kao otvoreni zahtjev, ne kao riješeni redak",
+      "Upotrijebi riječ „kvantno“"
+    ],
+    "e": "Iskrenost o rupi dio je izvedivosti."
+  },
+  "cf-t16": {
+    "p": "Druga polovica novosti u iskustvenoj sastavnici jest:",
+    "c": [
+      "Moda",
+      "Zaboravnost",
+      "Šum",
+      "Automatizacija onoga što je nekoć bilo novo"
+    ],
+    "e": "Novost i automatizacija. Dvije polovice."
+  },
+  "cf-t17": {
+    "p": "Elektronika 8 sekundi na sat treba nacrt usmjeriti prema:",
+    "c": [
+      "Osjetu/slanju u radnom ciklusu, arhiva izvan tranzistora preostalih 3592 sekundi",
+      "Stalno uključenom zapisivanju u RAM",
+      "Većem RAM-u",
+      "Zanemarivanju 8 sekundi"
+    ],
+    "e": "Ograničenje je raspored."
+  },
+  "cf-t18": {
+    "p": "Potpis prošlog napada koji pokreće brz razmjeran odgovor (ne zaključavanje) posudba je iz:",
+    "c": [
+      "Zabrani sve korisnike",
+      "Pamćenje antigena: potpis prošlog napada pokreće brz, razmjeran odgovor, ne trajno zaključavanje",
+      "Zovi korisnike „virusima“ samo u marketingu",
+      "Zeleni logotip"
+    ],
+    "e": "Adaptivno pamćenje, razmjeran odgovor."
+  },
+  "cf-t19": {
+    "p": "Usporedba bez mehanizma, na ovoj stazi, jest:",
+    "c": [
+      "Zatvoren proračun",
+      "Imenovano odbačeno ograničenje",
+      "Metafora koja nije pretvorena u mehanizam",
+      "Ispit koji bi se mogao provesti u utorak"
+    ],
+    "e": "Metafore su jeftine. Mehanizmi koštaju."
+  },
+  "cf-t20": {
+    "p": "Granit (arhiva) i munja (nalet) bez džula i sekundi ostaju:",
+    "c": [
+      "Prolaz — lijepo je",
+      "Pad jer je ljepota zabranjena",
+      "Prolaz zbog usporedbe",
+      "Nedovršeno — natuknice, još ne proračunati mehanizam"
+    ],
+    "e": "Natuknice mogu pokrenuti nacrt. Još nisu nacrt."
+  },
+  "cf-t21": {
+    "p": "Kreativni odgovori ovdje prvo se ocjenjuju prema:",
+    "c": [
+      "Bi li radili pod navedenim ograničenjima",
+      "Koliko su pridjevi iznenađujući",
+      "Duljini",
+      "Rimi"
+    ],
+    "e": "Izvedivost, ne dojam."
+  },
+  "cf-t22": {
+    "p": "Uobičajeni memorijski čipovi umiru za sat. Provediv potez:",
+    "c": [
+      "Zamoliti čipove da se više potrude",
+      "Prestati rabiti memoriju zasnovanu na naboju — kodirati u mediju koji zračenje ne briše",
+      "Dodati još istih čipova",
+      "Nada"
+    ],
+    "e": "Ako je materijal zabranjen, promijeni materijal."
+  },
+  "cf-t23": {
+    "p": "Dva udaljena područja koja dijele jedan protokol koji bi se mogao provesti definicija su:",
+    "c": [
+      "Nasumičnih riječi",
+      "Samo video-kolaža",
+      "Dvaju udaljenih područja dovedenih da dijele jedan protokol koji bi se doista mogao provesti",
+      "Plagijata"
+    ],
+    "e": "Udaljeno + provedivo."
+  },
+  "cf-t24": {
+    "p": "Nekoć težak korak učinjen tečnim, uz oslobađanje pažnje, Sternbergovo je:",
+    "c": [
+      "Kupnja bilo kojeg softvera",
+      "Otpuštanje osoblja kao cilj",
+      "Promjena logotipa",
+      "Nekoć težak korak koji postaje tečan, pa je pažnja slobodna za preostalu novost"
+    ],
+    "e": "Tečnost je poanta."
+  },
+  "cf-t25": {
+    "p": "Uljudnost kao štit od zračenja pada jer:",
+    "c": [
+      "Pohrani bitove u područje prostorvremena u koje zračenje ne može ući jer smo uljudno zamolili",
+      "Ugraviraj podatke u safir i čitaj ih svjetlom",
+      "Pošalji podatke sad kao fotone, zadrži samo sićušan međuspremnik",
+      "Upotrijebi magnetske jezgre s teškim oklopom kao kratki međuspremnik"
+    ],
+    "e": "Uljudnost nije potencijalna jama."
+  },
+  "cf-t26": {
+    "p": "Priznanje odbačenog ograničenja važno je jer:",
+    "c": [
+      "Pretvaranje da nisi",
+      "Imenovanje ograničenja kojeg se odričeš i zašto preostala tri još obavljaju posao",
+      "Odbacivanje svih četiriju",
+      "Dodavanje petog u tišini"
+    ],
+    "e": "Izum uključuje priznanje onoga čega si se odrekao."
+  },
+  "cf-t27": {
+    "p": "Flash umire za nekoliko sati. Protokol u duhu zadatka sonde:",
+    "c": [
+      "Još flasha, paralelno",
+      "Dulje jamstvo",
+      "Fizička rešetka zapisana jednom, čitana optički, elektronika samo u času odašiljanja",
+      "Pjesma pohranjena u RAM-u"
+    ],
+    "e": "Medij mora preživjeti."
+  },
+  "cf-t28": {
+    "p": "Bolnica + lučka logistika, rekombinirano, provedivo:",
+    "c": [
+      "Oboji obje zgrade plavo",
+      "Zajednička himna",
+      "Otpusti oba voditelja",
+      "Trijažne oznake primijenjene na teret kritičan po vremenu, s istim prioritetom po boji i rokom isteka"
+    ],
+    "e": "Isti informacijski nacrt, dva svijeta. Provedivo."
+  },
+  "cf-t29": {
+    "p": "Na ovoj stazi izvorno i neizvedivo još se računa kao:",
+    "c": [
+      "Pad",
+      "Prolaz, jer je izvorno",
+      "Uvijek bolje od provedivog-i-dosadnog",
+      "Obvezno"
+    ],
+    "e": "Ova staza prvo boduje izvedivost."
+  },
+  "cf-t30": {
+    "p": "Ostavi tečni korak automatskim tako da:",
+    "c": [
+      "Svaki put iznova promišljen od nule, kao točka ponosa",
+      "Ostavljen automatskim da novi dio može rabiti pažnju",
+      "Izbrisan čak i ako još obavlja posao",
+      "Skriven od tima"
+    ],
+    "e": "Automatizacija je uspjeh iskustvene sastavnice."
+  },
+  "ca-d1": {
+    "p": "Sonda, jako zračenje, flash mrtav za nekoliko sati. Zašto su safirne jamice + lasersko čitanje unutar dopuštenog:",
+    "c": [
+      "Safir je u modi",
+      "Rešetka nije nabojna jama; ionizirajući udari ne brišu jamice onako kako brišu bitove u siliciju",
+      "Laseri ne mogu zatajiti",
+      "NASA zahtijeva drago kamenje"
+    ],
+    "e": "Drugačija fizika memorije. To je izum."
+  },
+  "ca-d2": {
+    "p": "Ne smiješ držati dugotrajno stanje u tranzistorima. Varanje bi bilo:",
+    "c": [
+      "Optičko čitanje u međuspremnik koji živi samo milisekunde prije radija",
+      "Velik SSD u olovnoj kutiji „za poslije“ kao arhiva",
+      "Zemaljska pohrana onoga što si već poslao",
+      "Mehanički sat kao mjerač vremena, ne kao knjižnica"
+    ],
+    "e": "Olovna kutija odgađa smrt; ne mijenja medij. Arhiva u siliciju zabranjeni je posao."
+  },
+  "ca-d3": {
+    "p": "Rekombiniraj hlađenje i javni prijevoz u protokol:",
+    "c": [
+      "Oboji autobuse plavo",
+      "Upotrijebi vozila hladnog lanca izvan vršnog opterećenja kao toplinski balast noćnih autobusa / zajednička spremišta na sustavu rezerviranih termina",
+      "Haiku",
+      "Zabrani oboje"
+    ],
+    "e": "Zajednička spremišta i termini mogu se provesti. Boja ne može."
+  },
+  "ca-d4": {
+    "p": "Nekoć težak manevar pristajanja sad je tečan. Kreativni ostatak jest:",
+    "c": [
+      "Nastavi vježbati pristajanje kao da je novo",
+      "Potroši oslobođenu pažnju na novi način kvara (krhotine, zračenje, vremensko kašnjenje)",
+      "Prestani sa svom vježbom",
+      "Promijeni logotip"
+    ],
+    "e": "Tečnost je proračun. Potroši ga."
+  },
+  "ca-d5": {
+    "p": "Četiri ograničenja, mora otpasti jedno: trošak, masa, vrijeme, naslijeđeni dijelovi. Za sondu u maglici odbacuješ:",
+    "c": [
+      "Fiziku",
+      "Naslijeđene dijelove — oni su iz silicijskog doba i oni su kvar",
+      "Masu, bez zamjenske zamisli",
+      "Vrijeme, što znači da nikad ne lansiraš i to nazoveš nacrtom"
+    ],
+    "e": "Nasljeđe je ograničenje koje je potajno problem."
+  },
+  "ca-d6": {
+    "p": "Stavka popisa izvedivosti koja najčešće ubija lijepe zamisli:",
+    "c": [
+      "Font",
+      "Energetski, maseni ili informacijski proračun koji se ne zatvara",
+      "Nazočnost metafore",
+      "Je li izumitelj nasmiješen"
+    ],
+    "e": "Proračuni se zatvaraju ili ne. Metafore ih ne zatvaraju."
+  },
+  "ca-d7": {
+    "p": "Masa, energija i brzina bitova moraju se zatvoriti odjednom. Nacrt koji zatvara masu odbacivanjem odašiljača:",
+    "c": [
+      "Prolaz je jer se masa zatvorila",
+      "Prolaz je jer je metafora bila jaka",
+      "Pada na informacijskom proračunu čak i ako je pločica lagana",
+      "Prolaz je jer je nasljeđe sačuvano"
+    ],
+    "e": "Jedan zatvoreni stupac ne zatvara ostale."
+  },
+  "ca-d8": {
+    "p": "Rekombinacija koja prepisuje slogan („um košnice“) bez pravila:",
+    "c": [
+      "Udaljena je i provediva",
+      "Zatvara maseni proračun",
+      "Imenuje odbačeno ograničenje",
+      "Pada — nema protokola koji bi u utorak mogao raditi"
+    ],
+    "e": "Posudba mora biti pravilo, ne imenica."
+  },
+  "ca-d9": {
+    "p": "Radni ciklus 8 s/h plus arhiva kojoj treba 60 s za čitanje:",
+    "c": [
+      "Ne zatvara se — samo čitanje krši raspored",
+      "U redu je ako je pločica lijepa",
+      "U redu je ako je flash bolji",
+      "U redu je ako kažeš „kvantno“"
+    ],
+    "e": "Raspored je ograničenje. Nacrtaj čitanje prema njemu ili namjerno odbaci ograničenje."
+  },
+  "ca-d10": {
+    "p": "Odbacivanje „vremena“ tako da se nikad ne lansira:",
+    "c": [
+      "Jest domišljato odricanje",
+      "Nije nacrt — preostali posao nije obavljen",
+      "Iskreno štedi masu",
+      "Zatvara informacijski proračun"
+    ],
+    "e": "Odricanje koje briše misiju nije izum."
+  },
+  "ca-d11": {
+    "p": "Optičke jamice plus dugoživuća DRAM predmemorija „za svaki slučaj“:",
+    "c": [
+      "Obvezna je da bi jamice radile",
+      "Isto je što i međuspremnik naleta od milisekunde",
+      "Ponovno uvodi zabranjeni boravak — predmemorija je varanje",
+      "Jest zemaljska pohrana"
+    ],
+    "e": "Predmemorija je SSD s boljom markom."
+  },
+  "ca-d12": {
+    "p": "Udaljena područja, jedan protokol: rok isteka trijaže na teretu i na bolesnicima radi ako:",
+    "c": [
+      "Rok isteka stvaran je, provjerljiv rok u oba svijeta",
+      "Voditelji su otpušteni",
+      "Postoji himna",
+      "Obje su zgrade plave"
+    ],
+    "e": "Zajedničko pravilo doista mora biti pravilo."
+  },
+  "ca-d13": {
+    "p": "Automatizacija koja ne oslobađa pažnju (tim još gleda tečni korak kao da je nov):",
+    "c": [
+      "Nije potrošila proračun tečnosti — preostala novost još gladuje",
+      "Jest potpun iskustveni uspjeh",
+      "Jest promjena logotipa",
+      "Jest obvezni ponos"
+    ],
+    "e": "Tečnost koja se ne potroši napola je gotova."
+  },
+  "ca-d14": {
+    "p": "Nedostajući materijal imenovan kao „krutina koja čuva jamice pri dozi D godinama“:",
+    "c": [
+      "Skriva prazninu",
+      "Iskren je otvoreni zahtjev — izvediv kao istraživački zadatak, ne kao zatvoreni nacrt",
+      "Jest riješeni redak",
+      "Spašen je riječju „kvantno“"
+    ],
+    "e": "Imenuj svojstvo. Ne pretvaraj se da je na polici."
+  },
+  "ca-d15": {
+    "p": "Isparavajuće oznake provedene kao TTL oznake na paletama:",
+    "c": [
+      "Padaju jer oznake nisu feromoni",
+      "Padaju jer skladišta ne mogu imati satove",
+      "Čuvaju pčelinji protokol bez zapošljavanja pčela — još je rekombinacija",
+      "Padaju jer je marka kriva"
+    ],
+    "e": "Informacijsko pravilo jest posudba. Provedba smije biti digitalna."
+  },
+  "ca-d16": {
+    "p": "„Govori poput munje“ bez energetskog proračuna naleta:",
+    "c": [
+      "Jest zatvoreni nacrt",
+      "Prolaz je zbog usporedbe",
+      "Pad je samo jer je ljepota zabranjena",
+      "Natuknica je koja još duguje džule i sekunde"
+    ],
+    "e": "Munja je raspored. Rasporedi je."
+  },
+  "ca-d17": {
+    "p": "Naslijeđeni dijelovi zadržani „radi zajedničkosti s prošlogodišnjom sondom“ u maglici:",
+    "c": [
+      "Uvoze način kvara koji je zadatak zabranio",
+      "Spašavaju misiju",
+      "Zatvaraju proračun zračenja",
+      "Mijenjaju fiziku flasha"
+    ],
+    "e": "Zajedničkost nije medij."
+  },
+  "ca-d18": {
+    "p": "Pamćenje antigena na forumu koje nikad ne opada:",
+    "c": [
+      "Razmjerno je",
+      "Postaje trajno zaključavanje — posudba je bila opadanje plus razmjer, ne doživotna kazna",
+      "Adaptivno je",
+      "Brz je odgovor"
+    ],
+    "e": "Imunosni sustavi zaboravljaju. Tako treba i pravilo, uz imenovano vrijeme poluraspada."
+  },
+  "ca-d19": {
+    "p": "Dva testa rekombinacije: udaljenost i:",
+    "c": [
+      "Iznenađujući pridjev",
+      "Rima",
+      "Protokol koji bi u utorak mogao raditi bez magije",
+      "Logotip"
+    ],
+    "e": "Udaljeno + provedivo."
+  },
+  "ca-d20": {
+    "p": "Mehanički sat kao mjerač vremena, ne kao knjižnica, pod pravilom bez tranzistorske arhive:",
+    "c": [
+      "Vara posao arhive",
+      "Jest velik SSD",
+      "Jest zemaljska pohrana unatrag",
+      "Može biti unutar dopuštenog — ne pohranjuje podatkovni proizvod"
+    ],
+    "e": "Mjerači vremena nisu knjižnice. Ne miješaj poslove."
+  },
+  "ca-d21": {
+    "p": "Zatvaranje mase stanjivanjem oklopa dok elektronika ne izgori za nekoliko sekundi:",
+    "c": [
+      "Pada na energiji/boravku osim ako arhivu također ne preoblikuješ izvan te elektronike",
+      "Prolaz je ako se masa zatvorila",
+      "Prolaz je ako je metafora bila jaka",
+      "Obvezno je nasljeđe"
+    ],
+    "e": "Odbacio si oklop bez promjene posla. To nije priznato odricanje ograničenja sa zamjenom."
+  },
+  "ca-d22": {
+    "p": "Neprijateljsko čitanje izvedivosti pita:",
+    "c": [
+      "Je li font nov",
+      "Što se u utorak događa ako lijepi korak nema džula, grama ni bitova",
+      "Je li izumitelj nasmiješen",
+      "Je li metafora nazočna"
+    ],
+    "e": "Neprijateljsko čitanje jest ispit."
+  },
+  "ca-d23": {
+    "p": "Kad je pristajanje tečno, trošenje pažnje na načine kvara vremenskog kašnjenja jest:",
+    "c": [
+      "Ponosno ponovno vježbanje pristajanja",
+      "Promjena logotipa",
+      "Iskustveni ostatak — novost ondje gdje tečnost sad plaća",
+      "Prestanak vježbe"
+    ],
+    "e": "Sastavnica ima dvije polovice. Upotrijebi obje."
+  },
+  "ca-d24": {
+    "p": "Protokol kojemu trebaju pčele da vode skladište:",
+    "c": [
+      "Jest TTL oznake",
+      "Jest isparavajuće oznake",
+      "Jest poznato informacijsko pravilo",
+      "Karikatura je, ne provediva posudba"
+    ],
+    "e": "Zaposliti kukca nije feromonsko pravilo."
+  },
+  "ca-d25": {
+    "p": "Optičko čitanje kojemu samom trebaju sati napajane elektronike:",
+    "c": [
+      "Ponovno uvodi boravak — čitanje također mora stati u radni ciklus",
+      "Mijenja fiziku rešetke",
+      "Jest nalet od milisekunde",
+      "Jest zemaljska pohrana"
+    ],
+    "e": "Način mora stati u raspored, ne samo u medij."
+  },
+  "ca-d26": {
+    "p": "Izum pod ograničenjem nije:",
+    "c": [
+      "Preoblikovanje posla izvan zabranjenog koraka",
+      "Prokrijumčarenje zabranjenog koraka pod novim imenom",
+      "Imenovanje odbačenog ograničenja i zamjene",
+      "Promjena fizike medija"
+    ],
+    "e": "Novo ime nije novi način."
+  },
+  "ca-d27": {
+    "p": "Zajednička rezervirana spremišta za hladni lanac i noćne autobuse padaju na izvedivosti ako:",
+    "c": [
+      "Zamisao je udaljena",
+      "Boja nije plava",
+      "Sustav termina ne može se doista raspodijeliti bez sudara dvaju poslova",
+      "Nema haikua"
+    ],
+    "e": "Provedivo uključuje pravilo raspodjele."
+  },
+  "ca-d28": {
+    "p": "Istraživački zadatak nasuprot zatvorenom nacrtu:",
+    "c": [
+      "Boduju se jednako",
+      "Zadatak treba sakriti rupu",
+      "Nacrt treba reći „kvantno“",
+      "Zadatak imenuje nedostajuće svojstvo; nacrt se pretvara da je na polici samo ako jest"
+    ],
+    "e": "Iskrenost o rupi jest izvedivost."
+  },
+  "ca-d29": {
+    "p": "Tečnost plus novost, jedan redak:",
+    "c": [
+      "Stvori novo, zatim ga učini automatskim da sljedeća nova stvar može rabiti um",
+      "Nikad ne automatiziraj",
+      "Nikad ne izmišljaj",
+      "Radije dojam nego utorak"
+    ],
+    "e": "Dvije polovice iskustvene sastavnice."
+  },
+  "ca-d30": {
+    "p": "Jednoredak knjižnice sonde koji još radi:",
+    "c": [
+      "Bolji flash",
+      "Stabilna struktura u krutini otpornoj na zračenje; računanje i radijsko odašiljanje samo u kratkim oklopljenim naletima",
+      "Zamoli maglicu da pričeka",
+      "Pohrani na Zemlji unatrag kao brodsku knjižnicu"
+    ],
+    "e": "Struktura nasuprot naboju. Naleti nasuprot boravku."
+  },
+  "ca-t1": {
+    "p": "Najbolji nacrt knjižnice sonde u jednoj rečenici:",
+    "c": [
+      "„Upotrijebi bolji flash.“",
+      "„Zapiši arhivu kao stabilnu strukturu u krutini otpornoj na zračenje; računaj i odašilji samo u kratkim oklopljenim naletima.“",
+      "„Zamoli maglicu da pričeka.“",
+      "„Pohrani na Zemlji unatrag.“"
+    ],
+    "e": "Struktura nasuprot naboju. Naleti nasuprot boravku. To je nacrt."
+  },
+  "ca-t2": {
+    "p": "Koja je rekombinacija provediva bez magije?",
+    "c": [
+      "Pčele + skladište za razvrstavanje: feromonima slične isparavajuće oznake na podu koje blijede, pa prioritet umire ako se ne osvježi",
+      "Pčele + skladište: zaposli stvarne pčele kao voditelje",
+      "Marka po imenu Košnica",
+      "Samo žuta boja"
+    ],
+    "e": "Isparavajuće oznake poznat su protokol (čak i ako su provedene kao TTL oznake). Pčele kao osoblje karikatura su."
+  },
+  "ca-t3": {
+    "p": "Nacrt kojemu treba materijal koji još ne postoji treba:",
+    "c": [
+      "Bodovati se kao gotov",
+      "Imenovati nedostajuće svojstvo kao otvoreni zahtjev, ne kao riješeni redak",
+      "Sakriti prazninu",
+      "Upotrijebiti riječ „kvantno“"
+    ],
+    "e": "Iskrenost o rupi dio je izvedivosti."
+  },
+  "ca-t4": {
+    "p": "Iskustvena inteligencija uključuje i novost i:",
+    "c": [
+      "Modu",
+      "Automatizaciju onoga što je nekoć bilo novo",
+      "Zaboravnost",
+      "Šum"
+    ],
+    "e": "Sternberg: novost i automatizacija. Dvije polovice."
+  },
+  "ca-t5": {
+    "p": "Elektroniku smiješ držati 8 sekundi na sat. To treba nacrt usmjeriti prema:",
+    "c": [
+      "Stalno uključenom zapisivanju u RAM",
+      "Osjetu/slanju u radnom ciklusu, s arhivom izvan tranzistora preostalih 3592 sekundi",
+      "Većem RAM-u",
+      "Zanemarivanju 8 sekundi"
+    ],
+    "e": "Ograničenje je raspored. Nacrtaj prema rasporedu."
+  },
+  "ca-t6": {
+    "p": "Udaljeni par: imunologija + moderiranje foruma. Provediva posudba jest:",
+    "c": [
+      "Zabrani sve korisnike",
+      "Pamćenje antigena: potpis prošlog napada pokreće brz, razmjeran odgovor, ne trajno zaključavanje",
+      "Zovi korisnike „virusima“ samo u marketingu",
+      "Zeleni logotip"
+    ],
+    "e": "Adaptivno pamćenje, razmjeran odgovor. To može biti pravilo."
+  },
+  "ca-t7": {
+    "p": "Pad koji na sastanku izgleda kreativno jest:",
+    "c": [
+      "Zatvoren proračun",
+      "Metafora koja nije pretvorena u mehanizam",
+      "Imenovano odbačeno ograničenje",
+      "Ispit koji bi se mogao provesti u utorak"
+    ],
+    "e": "Metafore su jeftine. Mehanizmi koštaju."
+  },
+  "ca-t8": {
+    "p": "Boduj ovaj redak: „Sjećat ćemo se poput granita i govoriti poput munje.“",
+    "c": [
+      "Prolaz — lijepo je",
+      "Nedovršeno — granit (stabilna arhiva) i munja (kratko odašiljanje) natuknice su, još ne proračunati mehanizam",
+      "Pad jer je ljepota zabranjena",
+      "Prolaz zbog usporedbe"
+    ],
+    "e": "Natuknice mogu pokrenuti nacrt. Još nisu nacrt."
+  },
+  "ca-t9": {
+    "p": "Zašto optičko čitanje od 60 sekundi pada na gornjoj granici elektronike od 8 sekundi na sat:",
+    "c": [
+      "Samo čitanje krši radni ciklus osim ako se ne preoblikuje",
+      "Pločice ne mogu postojati",
+      "Flash bi bio brži",
+      "Metafore zatvaraju rasporede"
+    ],
+    "e": "Uklopi način u raspored."
+  },
+  "ca-t10": {
+    "p": "Rekombinacija slogana („um košnice“) bez pravila:",
+    "c": [
+      "Udaljena je i provediva",
+      "Pada na testu provedivosti",
+      "Zatvara masu",
+      "Imenuje odricanje"
+    ],
+    "e": "Posudba mora biti protokol."
+  },
+  "ca-t11": {
+    "p": "Dugoživuća DRAM predmemorija uz optičke jamice:",
+    "c": [
+      "Jest nalet od milisekunde",
+      "Obvezna je za jamice",
+      "Ponovno uvodi zabranjeni boravak",
+      "Jest zemaljska pohrana"
+    ],
+    "e": "Predmemorija je varanje."
+  },
+  "ca-t12": {
+    "p": "Pamćenje antigena bez opadanja na forumu:",
+    "c": [
+      "Razmjerno je",
+      "Adaptivno je samo po sebi",
+      "Brz je odgovor sam po sebi",
+      "Postaje trajno zaključavanje — posudba je uključivala zaboravljanje"
+    ],
+    "e": "Imenuj vrijeme poluraspada ili si prepisao krivu polovicu imunologije."
+  },
+  "ca-t13": {
+    "p": "Tri proračuna moraju se zatvoriti:",
+    "c": [
+      "Masa, energija i informacija — jedan stupac nije nacrt",
+      "Font, dojam i rima",
+      "Nasljeđe, ponos i iznenađenje",
+      "Duljina, pridjevi i logotip"
+    ],
+    "e": "Lijepe zamisli umiru na nezatvorenim stupcima."
+  },
+  "ca-t14": {
+    "p": "TTL oznake kao isparavajuće oznake:",
+    "c": [
+      "Padaju jer nisu feromoni",
+      "Čuvaju pčelinji protokol bez zapošljavanja pčela",
+      "Padaju jer skladišta ne mogu imati satove",
+      "Padaju jer je marka kriva"
+    ],
+    "e": "Informacijsko pravilo jest posudba."
+  },
+  "ca-t15": {
+    "p": "Nikad ne lansirati kao način da se odbaci „vrijeme“:",
+    "c": [
+      "Iskreno štedi masu",
+      "Zatvara informacijski proračun",
+      "Nije nacrt — preostali posao nije obavljen",
+      "Obvezno je nasljeđe"
+    ],
+    "e": "Odricanje koje briše misiju nije izum."
+  },
+  "ca-t16": {
+    "p": "Neprijateljsko čitanje izvedivosti pita:",
+    "c": [
+      "Je li font nov",
+      "Je li izumitelj nasmiješen",
+      "Je li metafora nazočna",
+      "Što se u utorak događa ako lijepi korak nema džula, grama ni bitova"
+    ],
+    "e": "Neprijateljsko čitanje jest ispit."
+  },
+  "ca-t17": {
+    "p": "Mehanički sat kao mjerač vremena, ne kao knjižnica:",
+    "c": [
+      "Može biti unutar dopuštenog — ne pohranjuje podatkovni proizvod",
+      "Vara posao arhive",
+      "Jest velik SSD",
+      "Jest zemaljska pohrana unatrag"
+    ],
+    "e": "Ne miješaj poslove."
+  },
+  "ca-t18": {
+    "p": "Stanjivanje oklopa dok elektronika ne izgori, bez preoblikovanja arhive:",
+    "c": [
+      "Prolaz je ako se masa zatvorila",
+      "Pada na boravku/energiji osim ako arhiva napusti tu elektroniku",
+      "Obvezno je nasljeđe",
+      "Prolaz je ako je metafora bila jaka"
+    ],
+    "e": "Odbacio si oklop bez zamjenskog načina."
+  },
+  "ca-t19": {
+    "p": "Rok isteka trijaže na teretu i bolesnicima radi ako:",
+    "c": [
+      "Zgrade su plave",
+      "Voditelji su otpušteni",
+      "Rok isteka stvaran je, provjerljiv rok u oba svijeta",
+      "Postoji himna"
+    ],
+    "e": "Zajedničko pravilo doista mora biti pravilo."
+  },
+  "ca-t20": {
+    "p": "Tečnost koja se ne potroši (tim još zuri u tečni korak):",
+    "c": [
+      "Jest potpun uspjeh",
+      "Jest promjena logotipa",
+      "Jest obvezni ponos",
+      "Nije oslobodila preostalu novost"
+    ],
+    "e": "Potroši proračun."
+  },
+  "ca-t21": {
+    "p": "Otvoreni zahtjev nasuprot lažno zatvorenom nacrtu:",
+    "c": [
+      "Imenuj nedostajuće svojstvo kao istraživački zadatak; ne pretvaraj se da je na polici",
+      "Sakrij prazninu",
+      "Reci „kvantno“",
+      "Boduj kao gotovo"
+    ],
+    "e": "Iskrenost o rupi."
+  },
+  "ca-t22": {
+    "p": "Optičko čitanje kojemu trebaju sati napajane elektronike:",
+    "c": [
+      "Mijenja fiziku rešetke",
+      "Ponovno uvodi boravak — čitanje također mora stati u radni ciklus",
+      "Jest nalet od milisekunde sam po sebi",
+      "Jest zemaljska pohrana"
+    ],
+    "e": "Način mora stati u raspored."
+  },
+  "ca-t23": {
+    "p": "Prokrijumčarenje zabranjenog koraka pod novim imenom pad je:",
+    "c": [
+      "Preoblikovanja izvan zabranjenog koraka",
+      "Imenovanja odricanja i zamjene",
+      "Prokrijumčarenja zabranjenog koraka pod novim imenom",
+      "Promjene fizike medija"
+    ],
+    "e": "Novo ime nije novi način."
+  },
+  "ca-t24": {
+    "p": "Zajednička spremišta padaju na izvedivosti kad:",
+    "c": [
+      "Zamisao je udaljena",
+      "Boja nije plava",
+      "Nema haikua",
+      "Sustav termina ne može raspodijeliti bez sudara dvaju poslova"
+    ],
+    "e": "Provedivo uključuje pravilo raspodjele."
+  },
+  "ca-t25": {
+    "p": "Stvori novo, zatim ga učini automatskim da sljedeća nova stvar može rabiti um. Taj par jest:",
+    "c": [
+      "Stvori novo, zatim ga učini automatskim da sljedeća nova stvar može rabiti um",
+      "Nikad ne automatiziraj",
+      "Nikad ne izmišljaj",
+      "Radije dojam nego utorak"
+    ],
+    "e": "Dvije polovice."
+  },
+  "ca-t26": {
+    "p": "„Govori poput munje“ još duguje:",
+    "c": [
+      "Rimu",
+      "Džule i sekunde za nalet — raspored, ne usporedbu",
+      "Font",
+      "Logotip"
+    ],
+    "e": "Munja je radni ciklus. Zapiši ga."
+  },
+  "ca-t27": {
+    "p": "Zajedničkost nasljeđa s prošlogodišnjom silicijskom sondom, u maglici:",
+    "c": [
+      "Spašava misiju",
+      "Zatvara proračun zračenja",
+      "Uvozi način kvara koji je zadatak zabranio",
+      "Mijenja fiziku flasha"
+    ],
+    "e": "Zajedničkost nije medij."
+  },
+  "ca-t28": {
+    "p": "Pčele kao voditelji skladišta:",
+    "c": [
+      "Jesu TTL oznake",
+      "Jesu isparavajuće oznake",
+      "Jesu poznato informacijsko pravilo",
+      "Karikatura su, ne provediva posudba"
+    ],
+    "e": "Zaposliti kukca nije feromonsko pravilo."
+  },
+  "ca-t29": {
+    "p": "Knjižnica sonde koja još radi:",
+    "c": [
+      "Stabilna struktura u krutini otpornoj na zračenje; računanje i radijsko odašiljanje samo u kratkim oklopljenim naletima",
+      "Bolji flash",
+      "Zamoli maglicu da pričeka",
+      "Pohrani na Zemlji unatrag kao brodsku knjižnicu"
+    ],
+    "e": "Struktura nasuprot naboju. Naleti nasuprot boravku."
+  },
+  "ca-t30": {
+    "p": "Dva testa rekombinacije jesu udaljenost i:",
+    "c": [
+      "Iznenađujući pridjev",
+      "Protokol koji bi u utorak mogao raditi bez magije",
+      "Rima",
+      "Logotip"
+    ],
+    "e": "Udaljeno + provedivo."
+  }
+}

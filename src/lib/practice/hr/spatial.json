@@ -1,0 +1,1802 @@
+{
+  "se-d1": {
+    "p": "Koliko strana ima kocka?",
+    "c": [
+      "6",
+      "8",
+      "12",
+      "4"
+    ],
+    "e": "Šest kvadratnih strana. Osam su vrhovi; dvanaest su bridovi."
+  },
+  "se-d2": {
+    "p": "Koliko bridova ima kocka?",
+    "c": [
+      "8",
+      "12",
+      "6",
+      "4"
+    ],
+    "e": "Dvanaest bridova. Tri se sastaju u svakom od osam vrhova: 8×3/2=12."
+  },
+  "se-d3": {
+    "p": "Koliko vrhova ima kocka?",
+    "c": [
+      "6",
+      "12",
+      "8",
+      "4"
+    ],
+    "e": "Osam kutova. Četiri na bazi, četiri na vrhu."
+  },
+  "se-d4": {
+    "p": "Na standardnoj igraćoj kocki nasuprotne strane zbrojene daju:",
+    "c": [
+      "5",
+      "6",
+      "8",
+      "7"
+    ],
+    "e": "1 je nasuprot 6, 2 nasuprot 5, 3 nasuprot 4."
+  },
+  "se-d5": {
+    "p": "Mreža kocke sastavljena je od koliko kvadrata?",
+    "c": [
+      "6",
+      "5",
+      "8",
+      "12"
+    ],
+    "e": "Jedan kvadrat po strani. Pet bi ostavilo jednu stranu otvorenu."
+  },
+  "se-d6": {
+    "p": "Zakreni strelicu koja pokazuje na sjever za 180° u ravnini. Tada pokazuje:",
+    "c": [
+      "Na istok",
+      "Na jug",
+      "Na zapad",
+      "Na sjever"
+    ],
+    "e": "Poluokret preokreće strelicu."
+  },
+  "se-d7": {
+    "p": "Zakreni strelicu koja pokazuje gore za 90° u smjeru kazaljke na satu. Tada pokazuje:",
+    "c": [
+      "Gore",
+      "Lijevo",
+      "Desno",
+      "Dolje"
+    ],
+    "e": "90° u smjeru kazaljke na satu: gore → desno."
+  },
+  "se-d8": {
+    "p": "Gledaš prema sjeveru. Zakreni se 90° desno. Sada gledaš:",
+    "c": [
+      "Prema sjeveru",
+      "Prema zapadu",
+      "Prema jugu",
+      "Prema istoku"
+    ],
+    "e": "Desno od sjevera jest istok."
+  },
+  "se-d9": {
+    "p": "Koraci po mreži, bez dijagonala, od (0,0) do (2,3). Najkraća duljina:",
+    "c": [
+      "5",
+      "√13",
+      "6",
+      "1"
+    ],
+    "e": "Manhattan |2|+|3|=5."
+  },
+  "se-d10": {
+    "p": "Ravninski rez usporedan sa stranom kocke daje:",
+    "c": [
+      "Trokut",
+      "Kvadrat",
+      "Šesterokut",
+      "Krug"
+    ],
+    "e": "Presjek preslikava stranu: kvadrat."
+  },
+  "se-d11": {
+    "p": "Gledaš prema sjeveru, pa je istok na tvojoj desnoj strani. Nakon zakreta 90° lijevo, istok je:",
+    "c": [
+      "Još na tvojoj desnoj strani",
+      "Na tvojoj lijevoj strani",
+      "Iza tebe",
+      "Ispred tebe"
+    ],
+    "e": "Sada gledaš prema zapadu. Istok ti je za leđima."
+  },
+  "se-d12": {
+    "p": "Koje veliko slovo izgleda isto nakon rotacije od 180° u ravnini?",
+    "c": [
+      "F",
+      "G",
+      "P",
+      "N"
+    ],
+    "e": "N, S, Z, H, I, O, X imaju simetriju od 180°. F nema."
+  },
+  "se-d13": {
+    "p": "Lijeva i desna cipela jesu:",
+    "c": [
+      "Zrcalne slike koje 3D rotacija neće poklopiti",
+      "Isti predmet nakon zakreta od 90°",
+      "Istovjetne mreže kocke",
+      "Nasuprotne strane igraće kocke"
+    ],
+    "e": "Cipele su kiralne. Rotacija čuva usmjerenost."
+  },
+  "se-d14": {
+    "p": "Neprozirna kocka, jedno gledište. Najviše strana koje možeš vidjeti jest:",
+    "c": [
+      "1",
+      "3",
+      "6",
+      "4"
+    ],
+    "e": "U pogledu se sastaju najviše tri strane. Stražnje tri su skrivene."
+  },
+  "se-d15": {
+    "p": "Presavij kvadratni papir jednom na pola. Probij jednu rupu kroz oba sloja. Razmotano vidiš:",
+    "c": [
+      "1 rupu",
+      "4 rupe",
+      "2 rupe",
+      "8 rupa"
+    ],
+    "e": "Jedan pregib, dva sloja, dvije rupe."
+  },
+  "se-d16": {
+    "p": "U mreži kocke dva kvadrata koja dijele brid savit će se u:",
+    "c": [
+      "Nasuprotne strane",
+      "Samo vrhove",
+      "Prostornu dijagonalu",
+      "Susjedne strane"
+    ],
+    "e": "Zajednički brid mreže jest šarka: te strane postaju susjedi."
+  },
+  "se-d17": {
+    "p": "90° u smjeru kazaljke na satu (odozgo) kazaljku koja je ciljala istok šalje na:",
+    "c": [
+      "Jug",
+      "Sjever",
+      "Zapad",
+      "Istok"
+    ],
+    "e": "Istok → jug pod četvrtinom okreta u smjeru kazaljke na satu."
+  },
+  "se-d18": {
+    "p": "Nasuprot strani 1 na standardnoj igraćoj kocki jest:",
+    "c": [
+      "3",
+      "6",
+      "2",
+      "4"
+    ],
+    "e": "Nasuprotne se zbrajaju u 7, pa je 1 nasuprot 6."
+  },
+  "se-d19": {
+    "p": "Pravokutnik 2×3 od šest kvadrata savija se u:",
+    "c": [
+      "Kocku",
+      "Kocku s jednim suvišnim preklopom",
+      "Kvadratnu cijev bez završnih strana",
+      "Dvije kocke"
+    ],
+    "e": "Omata četiri stijenke. Preostali kvadrati ne postaju dva završetka kocke."
+  },
+  "se-d20": {
+    "p": "L od 2 koraka na istok, zatim 1 korak na sjever. Nakon 90° u smjeru kazaljke na satu to je:",
+    "c": [
+      "2 koraka na sjever, zatim 1 korak na istok",
+      "2 koraka na zapad, zatim 1 korak na jug",
+      "2 koraka na jug, zatim 1 korak na istok",
+      "2 koraka na jug, zatim 1 korak na zapad"
+    ],
+    "e": "Istok → jug, sjever → zapad. Dugi krak na jug, kratki na zapad."
+  },
+  "se-d21": {
+    "p": "Najkraći put po mreži od (1,2) do (4,3), bez dijagonala:",
+    "c": [
+      "4",
+      "5",
+      "3",
+      "√10"
+    ],
+    "e": "|4−1|+|3−2|=4."
+  },
+  "se-d22": {
+    "p": "Što je od ovoga mreža kocke?",
+    "c": [
+      "Traka 1×6 od kvadrata",
+      "Latinski križ: četiri u stupcu s jednim kvadratom sa svake strane srednjeg kvadrata",
+      "Blok 2×3",
+      "Prsten od šest kvadrata"
+    ],
+    "e": "Latinski križ jedna je od 11 mreža. Traka, 2×3 i prsten od šest ne zatvaraju se."
+  },
+  "se-d23": {
+    "p": "Prozor je na tvojoj desnoj strani. Nakon što se okreneš 180°, prozor je:",
+    "c": [
+      "Još na tvojoj desnoj strani",
+      "Ispred tebe",
+      "Na tvojoj lijevoj strani",
+      "Iza tebe"
+    ],
+    "e": "Poluokret zamjenjuje lijevo i desno."
+  },
+  "se-d24": {
+    "p": "Ravnina kroz kocku koja sadrži cijelu jednu stranu daje:",
+    "c": [
+      "Šesterokut",
+      "Jednakostranični trokut",
+      "Peterokut",
+      "Tu kvadratnu stranu"
+    ],
+    "e": "Presjek jest sama strana."
+  },
+  "se-d25": {
+    "p": "Kiralnost u ravnini znači da se lik:",
+    "c": [
+      "Ne može rotacijom poklopiti sa svojom zrcalnom slikom",
+      "Ima okomitu os simetrije",
+      "Pravilan je mnogokut",
+      "Izgleda isto nakon 180°"
+    ],
+    "e": "Nijedna rotacija u ravnini ne odgovara preokretu. Kvadrati su akiralni."
+  },
+  "se-d26": {
+    "p": "Koja je silueta neprozirne kocke moguća?",
+    "c": [
+      "Peterokut",
+      "Šesterokut",
+      "Sedmerokut",
+      "Krug"
+    ],
+    "e": "Licem: kvadrat ili pravokutnik. Vrhom: šesterokut. Nikad peterokut, sedmerokut ni krug."
+  },
+  "se-d27": {
+    "p": "Samo koraci na sjever ili istok. Broj najkraćih putova od (0,0) do (2,1):",
+    "c": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "e": "Tri koraka: dva na istok, jedan na sjever. Sjever može sjediti u bilo kojem od 3 mjesta: C(3,1)=3."
+  },
+  "se-d28": {
+    "p": "Zakreni slovo Z za 90° u smjeru kazaljke na satu. Rezultat izgleda kao:",
+    "c": [
+      "Z nepromijenjen",
+      "N samo nakon preokreta",
+      "S",
+      "N"
+    ],
+    "e": "Dvije vodoravne crte od Z postaju okomite; dijagonala odgovara N."
+  },
+  "se-d29": {
+    "p": "Dijagonala strane kocke leži:",
+    "c": [
+      "Na jednoj kvadratnoj strani",
+      "Kroz unutrašnjost kao prostorna dijagonala",
+      "Uzduž brida",
+      "Samo na šesterokutnom presjeku"
+    ],
+    "e": "Dijagonala strane spaja nasuprotne kutove jedne strane. Prostorna dijagonala spaja nasuprotne vrhove tijela."
+  },
+  "se-d30": {
+    "p": "Hodaš 5 na istok, 2 na sjever, 5 na zapad. Pomak od polazišta jest:",
+    "c": [
+      "5 na istok",
+      "2 na sjever",
+      "0",
+      "7"
+    ],
+    "e": "Istok i zapad se poništavaju. Ostaju dva na sjever."
+  },
+  "se-t1": {
+    "p": "Koliko strana, bridova, vrhova ima kocka, tim redom?",
+    "c": [
+      "6, 12, 8",
+      "8, 12, 6",
+      "6, 8, 12",
+      "12, 6, 8"
+    ],
+    "e": "F=6, E=12, V=8. Euler: 8−12+6=2."
+  },
+  "se-t2": {
+    "p": "Standardna igraća kocka pokazuje 4. Skrivena nasuprotna strana jest:",
+    "c": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "e": "Nasuprotne se zbrajaju u 7, pa 4 skriva 3."
+  },
+  "se-t3": {
+    "p": "Koji heksomino nije mreža kocke?",
+    "c": [
+      "Latinski križ",
+      "Cik-cak Z od šest kvadrata koji je jedan od 11",
+      "Traka 1×6",
+      "T od četiri u redu s jednim pričvršćenim sa svake strane drugog kvadrata"
+    ],
+    "e": "Šest u nizu omata se na već iskorištenu stranu. Križ, Z i ovdje imenovani T mreže su."
+  },
+  "se-t4": {
+    "p": "Strelica koja pokazuje na zapad zakrenuta je 90° obrnuto od smjera kazaljke na satu. Tada pokazuje:",
+    "c": [
+      "Na zapad",
+      "Na sjever",
+      "Na istok",
+      "Na jug"
+    ],
+    "e": "90° obrnuto od kazaljke na satu: zapad → jug."
+  },
+  "se-t5": {
+    "p": "Gledaš prema istoku. Zakreni se 180°. Sada gledaš:",
+    "c": [
+      "Prema zapadu",
+      "Prema istoku",
+      "Prema sjeveru",
+      "Prema jugu"
+    ],
+    "e": "Poluokret preokreće smjer gledanja."
+  },
+  "se-t6": {
+    "p": "Manhattanova udaljenost od (0,0) do (5,0) bez dijagonala:",
+    "c": [
+      "0",
+      "5",
+      "√25 kao broj koraka po mreži",
+      "10"
+    ],
+    "e": "Samo istok–zapad: |5|+|0|=5. √25 je euklidska duljina, ne broj koraka."
+  },
+  "se-t7": {
+    "p": "Kocka stoji na strani. Vodoravan rez koji ne prolazi vrhom daje:",
+    "c": [
+      "Trokut",
+      "Šesterokut",
+      "Kvadrat",
+      "Peterokut"
+    ],
+    "e": "Vodoravno znači usporedno s bazom, pa je presjek kvadrat."
+  },
+  "se-t8": {
+    "p": "Nakon zakreta 90° desno, tvoj prijašnji sprijeda sada je:",
+    "c": [
+      "Još sprijeda",
+      "Na tvojoj desnoj strani",
+      "Iza",
+      "Na tvojoj lijevoj strani"
+    ],
+    "e": "Gledaš prema sjeveru, skreneš desno, gledaš prema istoku: staro sprijeda (sjever) sjedi na tvojoj lijevoj strani."
+  },
+  "se-t9": {
+    "p": "Mreža, bez dijagonala, od (0,0) do (1,4). Najkraća duljina:",
+    "c": [
+      "5",
+      "4",
+      "√17",
+      "3"
+    ],
+    "e": "|1|+|4|=5."
+  },
+  "se-t10": {
+    "p": "Nasuprot 2 na standardnoj igraćoj kocki jest:",
+    "c": [
+      "7",
+      "5",
+      "6",
+      "3"
+    ],
+    "e": "2+5=7."
+  },
+  "se-t11": {
+    "p": "Koji je pogled na kocku nemoguć kao silueta?",
+    "c": [
+      "Kvadrat",
+      "Šesterokut",
+      "Peterokut",
+      "Pravokutnik"
+    ],
+    "e": "Obrisi kocke jesu četverokuti ili šesterokuti. Pet strana ne može nastati."
+  },
+  "se-t12": {
+    "p": "Smiješ rotirati u ravnini, ali ne preokrenuti. Koji se par podudara?",
+    "c": [
+      "b i d",
+      "p i b",
+      "n i s",
+      "N i N nakon 180°"
+    ],
+    "e": "N ima simetriju od 180°. b/d i p/b trebaju preokret."
+  },
+  "se-t13": {
+    "p": "Kiralan 2D lik i njegovo zrcalo:",
+    "c": [
+      "Trebaju preokret da se podudare; rotacija nije dovoljna",
+      "Podudaraju se nakon 90°",
+      "Par su mreže kocke",
+      "Imaju numeraciju nasuprotnih strana"
+    ],
+    "e": "Taj neuspjeh rotacije jest definicija ravninske kiralnosti."
+  },
+  "se-t14": {
+    "p": "Gledajući kocku iz kuta (tri strane vidljive), obris je:",
+    "c": [
+      "Trokut",
+      "Šesterokut",
+      "Kvadrat",
+      "Peterokut"
+    ],
+    "e": "Tri paralelograma; vanjski put ima šest strana."
+  },
+  "se-t15": {
+    "p": "Ravna šipka od 3 kocke. S kraja pogled je:",
+    "c": [
+      "Tri kvadrata",
+      "Pravokutnik 1×3",
+      "Jedan kvadrat",
+      "Šesterokut"
+    ],
+    "e": "S kraja dvije dalje kocke skrivaju se iza bliže: jedan kvadrat."
+  },
+  "se-t16": {
+    "p": "Dvije strane kocke nasuprotne su ako i samo ako:",
+    "c": [
+      "Dijele brid",
+      "Sastaju se samo u vrhu",
+      "U svakoj mreži izgledaju susjedne",
+      "Ne dijele brid (i nisu ista strana)"
+    ],
+    "e": "Nasuprotne strane su disjunktne. Susjedne strane dijele brid."
+  },
+  "se-t17": {
+    "p": "90° u smjeru kazaljke na satu odozgo šalje krak koji pokazuje na sjever na:",
+    "c": [
+      "Istok",
+      "Zapad",
+      "Jug",
+      "Sjever"
+    ],
+    "e": "Sjever → istok pod četvrtinom okreta u smjeru kazaljke na satu."
+  },
+  "se-t18": {
+    "p": "Igraća kocka pokazuje 6 na vrhu. Dno je:",
+    "c": [
+      "6",
+      "1",
+      "5",
+      "2"
+    ],
+    "e": "6 je nasuprot 1."
+  },
+  "se-t19": {
+    "p": "Koliko različitih mreža kocke postoji?",
+    "c": [
+      "6",
+      "8",
+      "11",
+      "35"
+    ],
+    "e": "Postoji trideset pet heksomina; jedanaest se savija u kocku."
+  },
+  "se-t20": {
+    "p": "Gledaš prema jugu, zakreni se 90° lijevo. Sada gledaš:",
+    "c": [
+      "Prema jugu",
+      "Prema zapadu",
+      "Prema sjeveru",
+      "Prema istoku"
+    ],
+    "e": "Lijevo od juga jest istok."
+  },
+  "se-t21": {
+    "p": "Bez dijagonala. Od (2,2) do (2,7): najkraća duljina:",
+    "c": [
+      "5",
+      "9",
+      "√25",
+      "0"
+    ],
+    "e": "Isti stupac: |7−2|=5."
+  },
+  "se-t22": {
+    "p": "Koja se mreža MOŽE saviti u kocku?",
+    "c": [
+      "Pet kvadrata u redu s jednim pričvršćenim na krajnji kvadrat",
+      "T: red od četiri kvadrata s jednim kvadratom pričvršćenim sa svake strane kvadrata u sredini reda",
+      "Pravokutnik 2×3",
+      "Zatvoren prsten od šest"
+    ],
+    "e": "T od četiri plus dva krila jedan je od 11. Pet u redu nikad nije mreža."
+  },
+  "se-t23": {
+    "p": "Vrata su bila na tvojoj lijevoj strani. Nakon zakreta od 180° vrata su:",
+    "c": [
+      "Još lijevo",
+      "Ispred tebe",
+      "Na tvojoj desnoj strani",
+      "Iza tebe"
+    ],
+    "e": "Poluokret zamjenjuje lijevo i desno."
+  },
+  "se-t24": {
+    "p": "Presjek kocke ravninom koja zahvaća jedan vrh i tri susjedna brida, jednako, jest:",
+    "c": [
+      "Šesterokut",
+      "Pravokutnik",
+      "Peterokut",
+      "Jednakostranični trokut"
+    ],
+    "e": "Jednaki rezovi triju bridova od vrha daju jednakostranični trokut."
+  },
+  "se-t25": {
+    "p": "Slovo S i njegova slika nakon 180°:",
+    "c": [
+      "Podudaraju se (S ima simetriju od 180°)",
+      "Izgledaju kao Z",
+      "Trebaju preokret",
+      "Izgledaju kao N"
+    ],
+    "e": "S, N, Z, H, I, O, X preživljavaju poluokret."
+  },
+  "se-t26": {
+    "p": "Što je moguć ortografski pogled na L od 3 kocke (tromino)?",
+    "c": [
+      "Kvadrat 2×2 od četiri kocke",
+      "Pravokutnik od 2 kvadrata",
+      "Peterokut od pet kocki",
+      "Krug"
+    ],
+    "e": "Iz smjera kraka L čita se kao dva kvadrata. Četiri kocke trebale bi četvrtu kocku."
+  },
+  "se-t27": {
+    "p": "Samo jug ili zapad. Od (3,3) do (1,0): najkraća duljina:",
+    "c": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "e": "Dva na zapad i tri na jug: |3−1|+|3−0|=5."
+  },
+  "se-t28": {
+    "p": "Zakreni znak plus (okomita i vodoravna crta) za 90°. Dobiješ:",
+    "c": [
+      "X",
+      "Samo minus",
+      "T",
+      "Isti znak plus"
+    ],
+    "e": "Znak plus ima rotacijsku simetriju od 90°."
+  },
+  "se-t29": {
+    "p": "Prostorna dijagonala jedinične kocke ima duljinu:",
+    "c": [
+      "√3",
+      "√2",
+      "2",
+      "1"
+    ],
+    "e": "√(1²+1²+1²)=√3. Dijagonala strane jest √2."
+  },
+  "se-t30": {
+    "p": "Hodaš 1 na sjever, 1 na istok, 1 na jug, 1 na zapad. Pomak:",
+    "c": [
+      "2 na sjever",
+      "0 (natrag na polazištu)",
+      "4",
+      "√2"
+    ],
+    "e": "Četiri kraka poništavaju se u parovima."
+  },
+  "sf-d1": {
+    "p": "Kocku reže ravnina kroz polovišta šest bridova („pojas”). Presjek je:",
+    "c": [
+      "Pravilan šesterokut",
+      "Trokut",
+      "Kvadrat",
+      "Krug"
+    ],
+    "e": "Pojas pogađa šest bridova na jednakoj duljini. Presjek je pravilan šesterokut."
+  },
+  "sf-d2": {
+    "p": "Slovo p zakreneš za 180° u ravnini. Dobiješ:",
+    "c": [
+      "b",
+      "q",
+      "d",
+      "p nepromijenjen"
+    ],
+    "e": "180° u ravnini šalje trbuh i stapku od p na položaje od q."
+  },
+  "sf-d3": {
+    "p": "Koja se mreža ne može saviti u kocku?",
+    "c": [
+      "Križ od pet kvadrata s jednim dodatnim uz bok središta",
+      "Red od 3 kvadrata s dva kvadrata pričvršćena na srednji, s nasuprotnih strana, plus jedan na kraju",
+      "Ravna crta od šest kvadrata",
+      "Klasični latinski križ od šest"
+    ],
+    "e": "Traka 1×6 nema načina da omota posljednju stranu bez preklapanja. Mreže kocke među su 11 oblika, ne crta heksomina."
+  },
+  "sf-d4": {
+    "p": "Karta, bez dijagonalnih poteza. Najkraći put od (0,0) do (3,2) u koracima mreže ima duljinu:",
+    "c": [
+      "6",
+      "√13",
+      "3",
+      "5"
+    ],
+    "e": "Manhattanova udaljenost |3|+|2|=5."
+  },
+  "sf-d5": {
+    "p": "Presavij kvadratni papir dvaput na pola (četvrtine). Probij jednu rupu kroz sve slojeve. Razmotano vidiš:",
+    "c": [
+      "4 rupe",
+      "1 rupu",
+      "2 rupe",
+      "8 rupa"
+    ],
+    "e": "Svaki pregib udvostručuje slojeve. Dva pregiba → četiri sloja → četiri rupe."
+  },
+  "sf-d6": {
+    "p": "Koja velika slova izgledaju isto u okomitom zrcalu (os niz stranicu)?",
+    "c": [
+      "B, C, D, E",
+      "A, H, I, M, O, T, U, V, W, X, Y",
+      "N, S, Z",
+      "F, G, J"
+    ],
+    "e": "Okomita simetrija čuva slovo. B, C i E imaju vodoravnu, ne okomitu, simetriju."
+  },
+  "sf-d7": {
+    "p": "Mreža kocke ne smije sadržavati:",
+    "c": [
+      "Latinski križ",
+      "Cik-cak koji je jedan od 11",
+      "Pet kvadrata u ravnoj crti",
+      "T od šest"
+    ],
+    "e": "Nijedna od 11 mreža nema pet u redu. Četiri u redu maksimum je."
+  },
+  "sf-d8": {
+    "p": "Zakreni zastavu koja pokazuje na sjever za 90° obrnuto od smjera kazaljke na satu (odozgo). Tada pokazuje:",
+    "c": [
+      "Na istok",
+      "Na jug",
+      "Na sjever",
+      "Na zapad"
+    ],
+    "e": "90° obrnuto od kazaljke na satu: sjever → zapad."
+  },
+  "sf-d9": {
+    "p": "Standardna igraća kocka, 6 je dolje. Vrh je:",
+    "c": [
+      "1",
+      "6",
+      "5",
+      "3"
+    ],
+    "e": "6 je nasuprot 1, pa je vrh 1."
+  },
+  "sf-d10": {
+    "p": "Kocka rezana blizu jednog vrha, kroz tri brida na jednakoj udaljenosti, daje:",
+    "c": [
+      "Kvadrat",
+      "Jednakostranični trokut",
+      "Šesterokut",
+      "Krug"
+    ],
+    "e": "Tri jednaka reza brida od vrha omeđuju jednakostranični trokut."
+  },
+  "sf-d11": {
+    "p": "Gledaš prema zapadu. Lijevo je jug. Nakon zakreta 90° desno gledaš prema sjeveru; jug je sada:",
+    "c": [
+      "Lijevo",
+      "Ispred tebe",
+      "Iza tebe",
+      "Na tvojoj desnoj strani"
+    ],
+    "e": "Gledajući prema sjeveru, jug ti je za leđima."
+  },
+  "sf-d12": {
+    "p": "Od (0,0) do (2,0). Polje (1,0) jest zid. Smiješ rabiti (1,1). Najkraća duljina po mreži:",
+    "c": [
+      "2",
+      "3",
+      "√5",
+      "4"
+    ],
+    "e": "Moraš zaobići na sjever i natrag: četiri koraka umjesto dva."
+  },
+  "sf-d13": {
+    "p": "Lik koji se sa svojim zrcalom podudara samo rotacijom jest:",
+    "c": [
+      "Akiralan (rotacija ostvaruje preokret)",
+      "Kiralan",
+      "Lijeva rukavica",
+      "Möbiusova traka"
+    ],
+    "e": "Ako rotacija odgovara zrcalu, lik nije kiralan."
+  },
+  "sf-d14": {
+    "p": "Koji crtež ne može biti pogled na jednu neprozirnu kocku?",
+    "c": [
+      "Kvadrat",
+      "Svih šest strana odjednom",
+      "Tri strane koje se sastaju u vrhu",
+      "Šesterokutna silueta"
+    ],
+    "e": "Neprozirna kocka pokazuje najviše tri strane. Šest odjednom jest mreža, ne pogled."
+  },
+  "sf-d15": {
+    "p": "Mreža latinskog križa (četiri u stupcu, po jedno krilo sa svake strane drugog kvadrata). Dva krajnja kvadrata stupca savijaju se u:",
+    "c": [
+      "Nasuprotne strane",
+      "Istu stranu",
+      "Susjedne strane",
+      "Prostornu dijagonalu"
+    ],
+    "e": "Crta od četiri omata se; dva kraja sastaju se kao susjedi, ne kao nasuprotni."
+  },
+  "sf-d16": {
+    "p": "Zakreni slovo S za 180°. Dobiješ:",
+    "c": [
+      "Z",
+      "N",
+      "F",
+      "S"
+    ],
+    "e": "S ima rotacijsku simetriju od 180°."
+  },
+  "sf-d17": {
+    "p": "Ako se 1, 2 i 3 sastaju u kutu igraće kocke, strana nasuprot 2 jest:",
+    "c": [
+      "5",
+      "2",
+      "4",
+      "7"
+    ],
+    "e": "Nasuprotne se zbrajaju u 7 bez obzira na usmjerenost 1-2-3, pa 2 skriva 5."
+  },
+  "sf-d18": {
+    "p": "Kocka na strani. Okomita ravnina kroz par nasuprotnih okomitih bridova daje:",
+    "c": [
+      "Trokut",
+      "Pravokutnik 1×√2",
+      "Pravilan šesterokut",
+      "Peterokut"
+    ],
+    "e": "Dva brida razmaknuta su 1 po visini i √2 u tlocrtu: pravokutnik 1×√2."
+  },
+  "sf-d19": {
+    "p": "Nakon dva uzastopna zakreta od 90° desno, tvoja izvorna lijeva strana sada je:",
+    "c": [
+      "Lijevo",
+      "Ispred tebe",
+      "Desno",
+      "Iza tebe"
+    ],
+    "e": "Dva desna čine poluokret, koji zamjenjuje lijevo i desno."
+  },
+  "sf-d20": {
+    "p": "Od (0,0) do (4,4), bez dijagonala. U usporedbi s euklidskim pravcem, put po mreži dulji je za:",
+    "c": [
+      "0",
+      "4",
+      "√32",
+      "8 − 4√2"
+    ],
+    "e": "Manhattan 8, euklidski 4√2, razlika 8−4√2."
+  },
+  "sf-d21": {
+    "p": "Slova b i d (standardni fontovi) povezana su:",
+    "c": [
+      "Zrcaljenjem (preokretom), ne rotacijom u ravnini",
+      "Rotacijom od 90°",
+      "Samo rotacijom od 180°",
+      "Savijanjem mreže kocke"
+    ],
+    "e": "b i d vodoravna su zrcala. Rotacija ne šalje jedno u drugo."
+  },
+  "sf-d22": {
+    "p": "Tri kocke slijepljene kao L. Koji je pogled moguć?",
+    "c": [
+      "Kvadrat 2×2 od četiri kocke",
+      "Šipka od dvije kocke",
+      "Šesterokut od šest kocki",
+      "Krug"
+    ],
+    "e": "Iz smjera kraka L čita se kao dva kvadrata. Četiri kocke trebale bi četvrtu kocku."
+  },
+  "sf-d23": {
+    "p": "Mreža kocke s pravokutnikom 2×3 od kvadrata:",
+    "c": [
+      "Jedna je od 11",
+      "Savija se u dvije piramide",
+      "Nije mreža: tvori pojas u kojem se obje preostale strane bore za iste stijenke",
+      "Treba sedmi kvadrat"
+    ],
+    "e": "Šest kvadrata, krivi oblik: 2×3 omata se u cijev, ne u kocku."
+  },
+  "sf-d24": {
+    "p": "Skretanje od 180° (odozgo) L-a čiji je dugi krak pokazivao na istok: dugi krak sada pokazuje:",
+    "c": [
+      "Na sjever",
+      "Na jug",
+      "Gore",
+      "Na zapad"
+    ],
+    "e": "Poluokret oko okomice šalje istok na zapad. Gore je nepromijenjeno."
+  },
+  "sf-d25": {
+    "p": "Nasuprotne strane kocke, u valjanoj mreži, nikad ne:",
+    "c": [
+      "Dijele brid mreže",
+      "Sjede u istom heksominu",
+      "Broje dva od šest",
+      "Uopće se savijaju"
+    ],
+    "e": "Zajednički brid mreže jest šarka, pa te strane postaju susjedne, ne nasuprotne."
+  },
+  "sf-d26": {
+    "p": "Presijeci tetraedar ravninom koja siječe sve četiri strane. Presjek je:",
+    "c": [
+      "Trokut",
+      "Četverokut",
+      "Šesterokut",
+      "Peterokut"
+    ],
+    "e": "Tri strane daju trokut; četiri strane daju četverokut."
+  },
+  "sf-d27": {
+    "p": "Gledaš prema sjeveru. Niz: lijevo 90°, zatim lijevo 90°. Sada gledaš:",
+    "c": [
+      "Prema istoku",
+      "Prema sjeveru",
+      "Prema jugu",
+      "Prema zapadu"
+    ],
+    "e": "Dva lijeva čine poluokret: sjever → jug."
+  },
+  "sf-d28": {
+    "p": "Najkraći put po mreži od (1,0) do (1,5) s blokiranim (1,2):",
+    "c": [
+      "5",
+      "6",
+      "4",
+      "7"
+    ],
+    "e": "Blokirano polje sjedi na ravnom stupcu, pa zaobiđeš jedno polje ustranu i natrag: +2, ukupno 7."
+  },
+  "sf-d29": {
+    "p": "Predmet se podudara sa svojim zrcalom nakon rotacije od 180° (kao S ili N). On je:",
+    "c": [
+      "Akiralan s obzirom na taj zrcalni test — rotacija ostvaruje preokret",
+      "Kiralan",
+      "Lijevoruki vijak",
+      "Nemoguć"
+    ],
+    "e": "Simetrija od 180° daje nedostajući preokret. Kiralnost pada."
+  },
+  "sf-d30": {
+    "p": "Neprozirna jedinična kocka. Crtež koji pokazuje četiri strane odjednom jest:",
+    "c": [
+      "Moguća perspektiva jedne kocke",
+      "Nemoguć za jednu neprozirnu kocku (najviše tri strane)",
+      "Pogled uz prostornu dijagonalu",
+      "Već savijena mreža latinskog križa"
+    ],
+    "e": "Izvana se tri strane sastaju u najbližem vrhu. Četvrta je otraga."
+  },
+  "sf-t1": {
+    "p": "Pravilan tetraedar stoji na strani. Rez usporedan sa stolom, na pola visine, daje:",
+    "c": [
+      "Manji jednakostranični trokut",
+      "Kvadrat",
+      "Šesterokut",
+      "Peterokut"
+    ],
+    "e": "Svi bočni bridovi rezani su u jednakom omjeru. Presjek je umanjena strana."
+  },
+  "sf-t2": {
+    "p": "Predmet izgleda kao L od tri kocke. Nakon skretanja od 90° u smjeru kazaljke na satu odozgo, dugi krak koji je pokazivao na sjever sada pokazuje:",
+    "c": [
+      "Na zapad",
+      "Na istok",
+      "Na jug",
+      "Gore"
+    ],
+    "e": "90° u smjeru kazaljke na satu odozgo: sjever → istok."
+  },
+  "sf-t3": {
+    "p": "Koja je tvrdnja o mrežama kocke istinita?",
+    "c": [
+      "Svaki heksomino jest mreža kocke",
+      "Pravokutnik 2×3 od kvadrata savija se u kocku",
+      "Postoji točno 11 različitih mreža kocke",
+      "Trebaš sedam kvadrata"
+    ],
+    "e": "Jedanaest mreža. 2×3 rabi šest kvadrata, ali savija se u cijev bez završetaka — ne u kocku."
+  },
+  "sf-t4": {
+    "p": "Pravokutni trokut 3-4-5. Visina na hipotenuzu dijeli ga na dva trokuta slična jedan drugomu i izvorniku. Hipotenuza manjeg sličnog trokuta jest:",
+    "c": [
+      "3",
+      "4",
+      "2",
+      "9/5"
+    ],
+    "e": "Projekcija: 3²/5 = 9/5."
+  },
+  "sf-t5": {
+    "p": "Hodaš 3 na sjever, 4 na istok, 3 na jug. Pomak od polazišta jest:",
+    "c": [
+      "4 na istok",
+      "0",
+      "3 na jug",
+      "5"
+    ],
+    "e": "Sjever i jug se poništavaju. Ostaju četiri na istok."
+  },
+  "sf-t6": {
+    "p": "Igraća kocka (nasuprotne strane zbrojene daju 7) pokazuje 2 na vrhu i 3 prema tebi. Strana na desnoj strani jest:",
+    "c": [
+      "2",
+      "1 ili 6, ovisno o usmjerenosti numeracije — ne 4, koja je nasuprot 3",
+      "3",
+      "Uvijek 5"
+    ],
+    "e": "Nasuprot 3 jest 4, pa je 4 straga, ne desno. Lijevo/desno jest 1 ili 6."
+  },
+  "sf-t7": {
+    "p": "Ravnina reže svih šest strana kocke. Presjek može biti:",
+    "c": [
+      "Sedmerokut",
+      "Krug",
+      "Pravilan šesterokut",
+      "Peterokut od sedam strana"
+    ],
+    "e": "Rezovi šest strana daju šesterokute. Od šest strana ne možeš dobiti sedam stranica."
+  },
+  "sf-t8": {
+    "p": "Razvijanje plašta valjka daje:",
+    "c": [
+      "Krug",
+      "Trokut",
+      "Nužno Möbiusovu traku",
+      "Pravokutnik"
+    ],
+    "e": "Visina × opseg. Baze ostaju krugovi, stijenka je pravokutnik."
+  },
+  "sf-t9": {
+    "p": "Koji heksomino ne može biti mreža kocke?",
+    "c": [
+      "Onaj s pet kvadrata u redu i šestim sa strane kraja",
+      "Latinski križ",
+      "Kosi Z od šest",
+      "T od četiri plus dva krila"
+    ],
+    "e": "Pet u crti već se preklapa kad se omota. Ostala tri među su 11."
+  },
+  "sf-t10": {
+    "p": "Kazaljka uzduž +x zakrenuta je 180° oko okomice. Tada leži uzduž:",
+    "c": [
+      "+x",
+      "−x",
+      "+y",
+      "+z"
+    ],
+    "e": "Poluokret oko z šalje x na −x. Okomica je fiksirana."
+  },
+  "sf-t11": {
+    "p": "Igraća kocka pokazuje 1 na vrhu, 2 prema tebi. Nasuprot 1 (dno) jest:",
+    "c": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "e": "1 je nasuprot 6. 2 je bok, ne dno."
+  },
+  "sf-t12": {
+    "p": "Kocka, ravnina kroz polovišta četiriju usporednih bridova. Presjek:",
+    "c": [
+      "Šesterokut",
+      "Trokut",
+      "Peterokut",
+      "Kvadrat"
+    ],
+    "e": "Ta četiri polovišta sjede u ravnini usporednoj s parom strana: kvadrat."
+  },
+  "sf-t13": {
+    "p": "Gledaš prema istoku. Dvaput skreneš desno 90°. Sada gledaš:",
+    "c": [
+      "Prema zapadu",
+      "Prema istoku",
+      "Prema sjeveru",
+      "Prema jugu"
+    ],
+    "e": "Dva desna čine poluokret: istok → zapad."
+  },
+  "sf-t14": {
+    "p": "Od (0,0) do (8,0), polje (4,0) blokirano. Najkraća duljina po mreži:",
+    "c": [
+      "8",
+      "10",
+      "16",
+      "√64"
+    ],
+    "e": "Jedno blokirano polje na crti prisiljava zaobilazak od jednog polja i povratak: +2, ukupno 10."
+  },
+  "sf-t15": {
+    "p": "Rukavice: lijeva rukavica okrenuta naopako postaje:",
+    "c": [
+      "Još lijeva",
+      "Mreža kocke",
+      "Desna rukavica (naopako preokreće usmjerenost)",
+      "Akiralna"
+    ],
+    "e": "Naopako jest preslikavanje koje preokreće orijentaciju. Lijevo postaje desno."
+  },
+  "sf-t16": {
+    "p": "Što je moguć pogled na jednu neprozirnu kocku?",
+    "c": [
+      "Šest strana",
+      "Peterokutan obris",
+      "Kružni obris",
+      "Tri strane koje se sastaju u kutu"
+    ],
+    "e": "Tri strane u vrhu jest opći pogled. Šest, pet i krug nisu."
+  },
+  "sf-t17": {
+    "p": "Mreža latinskog križa: dva kvadrata-krila savijaju se u:",
+    "c": [
+      "Nasuprotne strane",
+      "Susjedne strane",
+      "Jednu stranu",
+      "Krajeve stupca"
+    ],
+    "e": "Krila sprijeda postaju lijevo i desno, koja su međusobno nasuprotna."
+  },
+  "sf-t18": {
+    "p": "Zakreni 90° u smjeru kazaljke na satu, zatim opet 90° u smjeru kazaljke na satu. Taj par jednak je:",
+    "c": [
+      "Okretu od 90°",
+      "Okretu od 180°",
+      "Okretu od 0°",
+      "Zrcaljenju"
+    ],
+    "e": "Dvije četvrtine okreta u istom smislu čine poluokret."
+  },
+  "sf-t19": {
+    "p": "Nasuprot 3 na standardnoj igraćoj kocki:",
+    "c": [
+      "6",
+      "1",
+      "4",
+      "2"
+    ],
+    "e": "3+4=7."
+  },
+  "sf-t20": {
+    "p": "Ravnina reže kocku kroz tri međusobno susjedne strane blizu vrha, udaljenosti jednake. Presjek:",
+    "c": [
+      "Šesterokut",
+      "Kvadrat",
+      "Peterokut",
+      "Jednakostranični trokut"
+    ],
+    "e": "Jednaki odsječci na tri brida od jednog vrha: jednakostranični trokut."
+  },
+  "sf-t21": {
+    "p": "Nakon zakreta 90° lijevo, smjer koji ti je bio iza sada je:",
+    "c": [
+      "Na tvojoj lijevoj strani",
+      "Na tvojoj desnoj strani",
+      "Još iza",
+      "Ispred tebe"
+    ],
+    "e": "Gledaš prema sjeveru, iza je jug; okreneš se prema zapadu, jug sjedi na tvojoj lijevoj strani."
+  },
+  "sf-t22": {
+    "p": "Od (0,0) do (0,3) s (0,1) i (0,2) oba blokirana. Najkraća duljina po mreži:",
+    "c": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "e": "Stupac je zazidan, pa zakoračiš ustranu, ideš usporedno i zakoračiš natrag: 5."
+  },
+  "sf-t23": {
+    "p": "Velika slova N, S, Z ne mijenja:",
+    "c": [
+      "Okomito zrcalo",
+      "Okret od 90°",
+      "Rotacija od 180° u ravnini",
+      "Okret od 45°"
+    ],
+    "e": "Svako ima simetriju od 180°. Okomito zrcalo pretvara N u drugi znak."
+  },
+  "sf-t24": {
+    "p": "Koji je pogled na L od 3 kocke nemoguć?",
+    "c": [
+      "L od dva-plus-jedan",
+      "Šipka 1×2",
+      "Jedan kvadrat",
+      "2×2 od četiri kvadrata"
+    ],
+    "e": "Postoje samo tri kocke, pa se 2×2 od četiri ne može pojaviti."
+  },
+  "sf-t25": {
+    "p": "Valjana mreža kocke uvijek rabi:",
+    "c": [
+      "Točno šest kvadrata, spojenih bridom, među 11 oblika",
+      "Sedam kvadrata",
+      "Bilo koji heksomino",
+      "Pet kvadrata"
+    ],
+    "e": "Šest strana, jedanaest dopuštenih uzoraka spajanja. Ne radi svaki heksomino."
+  },
+  "sf-t26": {
+    "p": "90° u smjeru kazaljke na satu, zatim 90° obrnuto od kazaljke na satu:",
+    "c": [
+      "Okret od 180°",
+      "Identitet (natrag na početni smjer)",
+      "Zrcaljenje",
+      "Okret od 270°"
+    ],
+    "e": "Drugi zakret poništava prvi."
+  },
+  "sf-t27": {
+    "p": "Igraća kocka: 5 na vrhu. Dno je:",
+    "c": [
+      "4",
+      "6",
+      "2",
+      "3"
+    ],
+    "e": "5+2=7."
+  },
+  "sf-t28": {
+    "p": "Presjek kocke koji pogađa pet strana jest:",
+    "c": [
+      "Nemoguć",
+      "Šesterokut",
+      "Trokut",
+      "Peterokut"
+    ],
+    "e": "Pet strana daje peterokut. Šest daje šesterokut. Sedam je nemoguće."
+  },
+  "sf-t29": {
+    "p": "Gledaš prema sjeveru. Desno, desno, desno (tri puta 90° desno). Gledaš:",
+    "c": [
+      "Prema zapadu",
+      "Prema istoku",
+      "Prema jugu",
+      "Prema sjeveru"
+    ],
+    "e": "Tri desna jesu 270° u smjeru kazaljke na satu, što je 90° lijevo: sjever → zapad."
+  },
+  "sf-t30": {
+    "p": "Prečac na karti: od (0,0) do (3,4) bez dijagonala nasuprot dopuštenim dijagonalnim koracima (8-susjed). Duljine su:",
+    "c": [
+      "7 i 7",
+      "7 (Manhattan) nasuprot 4 (Chebyshev max(|3|,|4|))",
+      "5 i 5",
+      "√25 i 7"
+    ],
+    "e": "Koraci mreže se zbrajaju; koraci 8-susjeda uzimaju veću koordinatu."
+  },
+  "sa-d1": {
+    "p": "Pravilan oktaedar leži na trokutnoj strani. Ravnina usporedna sa stolom, na pola puta od te strane do nasuprotnog vrha, siječe tijelo u:",
+    "c": [
+      "Pravilan šesterokut",
+      "Trokut",
+      "Kvadrat",
+      "Peterokut"
+    ],
+    "e": "Rez na srednjoj visini pogađa šest bočnih bridova jednako. Trostruka simetrija daje pravilan šesterokut."
+  },
+  "sa-d2": {
+    "p": "Isti oktaedar, ista orijentacija, ali rez je vrlo blizu gornjeg vrha. Presjek postaje:",
+    "c": [
+      "Još pravilan šesterokut iste veličine",
+      "Mali trokut sličan rasporedu gornje strane — tri duge stranice šesterokuta skupljaju se prema trokutu",
+      "Krug",
+      "Kvadrat"
+    ],
+    "e": "Samo blizu srednje visine šest duljina presjeka jednake su. Blizu vrha presjek se približava malom trokutu."
+  },
+  "sa-d3": {
+    "p": "2D lik je kiralan (nema simetrije preokreta). Njegova zrcalna slika:",
+    "c": [
+      "Može se rotacijom poklopiti s izvornikom u ravnini",
+      "Ne postoji",
+      "Ne može se rotacijom poklopiti s izvornikom bez preokreta",
+      "Ima više stranica"
+    ],
+    "e": "Kiralnost je upravo to: rotacija pada, zrcaljenje uspijeva."
+  },
+  "sa-d4": {
+    "p": "Najkraći put po površini jedinične kocke od kuta do nasuprotnog kuta (dva kraja prostorne dijagonale) jest:",
+    "c": [
+      "√3, kroz unutrašnjost",
+      "3, uzduž bridova",
+      "2",
+      "√5, razvijanjem u mrežu 1×2 i pravcem"
+    ],
+    "e": "Unutarnji √3 nije na površini. Razvij pravokutnik 1×2; hipotenuza √(1²+2²)=√5."
+  },
+  "sa-d5": {
+    "p": "Koliko bridova ima oktaedar?",
+    "c": [
+      "12",
+      "6",
+      "8",
+      "24"
+    ],
+    "e": "8 strana × 3 brida / 2 = 12."
+  },
+  "sa-d6": {
+    "p": "Ravnina usporedna s prostornom dijagonalom kocke može presjeći:",
+    "c": [
+      "Sedmerokut",
+      "Pravilan šesterokut",
+      "Peterokut od osam strana",
+      "Kleinovu bocu"
+    ],
+    "e": "Pravilni šesterokutni presjek kocke okomit je na prostornu dijagonalu."
+  },
+  "sa-d7": {
+    "p": "Razgranati heksomino čije bi savijanje složilo dvije strane na jednu stranu:",
+    "c": [
+      "Još je mreža",
+      "Broji se kao dva od 11",
+      "Nije mreža — preklapanje to zabranjuje",
+      "Treba samo preokret"
+    ],
+    "e": "Mreža mora pokriti svaku stranu jednom. Preklapanje odbacuje heksomino."
+  },
+  "sa-d8": {
+    "p": "Jedinična kocka, najkraći put po površini od središta jedne strane do središta nasuprotne strane:",
+    "c": [
+      "1 kroz unutrašnjost",
+      "√3",
+      "√2",
+      "2, preko bočne strane (razvij 1×3)"
+    ],
+    "e": "Središta nasuprotnih strana nisu na zajedničkoj strani. Razvij prednju–bočnu–stražnju: središta leže 2 razmaknuta."
+  },
+  "sa-d9": {
+    "p": "Igraća kocka numerirana tako da se 1-2-3 sastaju u smjeru kazaljke na satu u kutu enantiomorf je kocke na kojoj se sastaju obrnuto od kazaljke na satu. One:",
+    "c": [
+      "Ne mogu se rotacijom poklopiti; kiralni su parovi (lijevoruke i desnoruke kocke)",
+      "Podudaraju se nakon 90°",
+      "Imaju različita pravila zbroja nasuprotnih",
+      "Ista su mreža"
+    ],
+    "e": "Zbrojevi nasuprotnih još mogu biti 7. Ciklički redoslijed u kutu jest usmjerenost."
+  },
+  "sa-d10": {
+    "p": "Pravilan tetraedar. Ravnina koja reže sva četiri brida „pojasa” (propuštajući dva nasuprotna brida) daje:",
+    "c": [
+      "Trokut",
+      "Pravokutnik, a ako su rezovi polovišta, kvadrat",
+      "Šesterokut",
+      "Peterokut"
+    ],
+    "e": "Pojas nasuprotnih bridova tetraedra jest četverokut. Polovišta ga čine kvadratom."
+  },
+  "sa-d11": {
+    "p": "Hodaš kvadrat: sjever, istok, jug, zapad, jednake duljine. Nakon prvih triju krakova gledaš prema jugu. Tvoje lijevo tada pokazuje:",
+    "c": [
+      "Na sjever",
+      "Na zapad",
+      "Na istok",
+      "Na jug"
+    ],
+    "e": "Gledajući prema jugu, lijevo je istok."
+  },
+  "sa-d12": {
+    "p": "Mrav na jediničnoj kocki, od vrha do nasuprotnog vrha po površini. Put √5:",
+    "c": [
+      "Prelezi tri strane kao cik-cak bridova",
+      "Ide kroz unutrašnjost",
+      "Dulji je od 3",
+      "Prelezi dvije strane (pravokutnik 1×2) kao pravac"
+    ],
+    "e": "Razvij 1×2; pravac je √5. Tri brida ukupno 3, što je dulje."
+  },
+  "sa-d13": {
+    "p": "Neparan broj zrcaljenja:",
+    "c": [
+      "Preokreće kiralnost; paran broj je čuva",
+      "Uvijek čuva kiralnost",
+      "Jednak je rotaciji od 90°",
+      "Stvara mrežu kocke"
+    ],
+    "e": "Svako zrcalo preokreće usmjerenost. Dva zrcala (rotacija ili translacija) vraćaju je."
+  },
+  "sa-d14": {
+    "p": "Neprozirna kocka uzduž prostorne dijagonale: koliko je strana vidljivo i kakav je obris?",
+    "c": [
+      "1 strana, kvadratni obris",
+      "3 strane, šesterokutni obris",
+      "6 strana, šesterokutni obris",
+      "2 strane, pravokutni obris"
+    ],
+    "e": "Tri strane sastaju se u bližem vrhu; silueta je pravilan šesterokut."
+  },
+  "sa-d15": {
+    "p": "Koje je razvijanje tetraedra mreža?",
+    "c": [
+      "Središnji trokut s jednim trokutom na svakom bridu (tronožac) — strane se sudaraju",
+      "Romb 2×2 od četiri trokuta",
+      "Lanac od četiri jednakostranična trokuta (cik-cak)",
+      "Pet trokuta"
+    ],
+    "e": "Mreže tetraedra jesu lanac i T. Tronožac se pri savijanju preklapa."
+  },
+  "sa-d16": {
+    "p": "Rotacije u 3D oko različitih osi:",
+    "c": [
+      "Uvijek komutiraju",
+      "Uvijek su 90°",
+      "Jednake su jednom zrcaljenju",
+      "Ne moraju komutirati: skretanje pa propinjanje nije propinjanje pa skretanje"
+    ],
+    "e": "SO(3) nije abelov. Redoslijed zakreta oko osi važan je."
+  },
+  "sa-d17": {
+    "p": "Nasuprotne strane na igraćoj kocki zbrojene daju 7. Ako se 1-2-3 sastaju u kutu, tada oko tog kuta tri strane:",
+    "c": [
+      "Međusobno su susjedne, pa se 6, 5, 4 sastaju u nasuprotnom kutu",
+      "Uključuju nasuprotni par",
+      "Zbrajaju se u 6",
+      "Ne mogu se sastati"
+    ],
+    "e": "Kut spaja tri strane koje su međusobno susjedne. Njihove nasuprotne spajaju nasuprotni kut."
+  },
+  "sa-d18": {
+    "p": "Presjek kocke: pravilan šesterokut okomit je na prostornu dijagonalu. Rez malo izvan te srednje ravnine, koji još pogađa šest strana, daje:",
+    "c": [
+      "Kvadrat",
+      "Nepravilan šesterokut (jednak samo u središtu)",
+      "Peterokut",
+      "Trokut"
+    ],
+    "e": "Rezovi šest strana jesu šesterokuti. Pravilnost vrijedi samo kad se šest odsječaka podudara."
+  },
+  "sa-d19": {
+    "p": "Od (0,0) do (2,2) preko obaveznog stajanja u (5,0). Najkraća duljina po mreži:",
+    "c": [
+      "4",
+      "8",
+      "10",
+      "7"
+    ],
+    "e": "(0,0)→(5,0) jest 5; (5,0)→(2,2) jest 5; ukupno 10. Izravni Manhattan bio bi 4."
+  },
+  "sa-d20": {
+    "p": "Lijevoruki heliks (vijak) i desnoruki heliks:",
+    "c": [
+      "Podudaraju se nakon rotacije od 180° oko osi",
+      "Podudaraju se nakon okretanja papira",
+      "Ista su mreža kocke",
+      "Enantiomorfi su: rotacija u 3-prostoru neće ih poklopiti"
+    ],
+    "e": "Heliksi su kiralni. Okretanje papira jest rotacija, ne zrcalo."
+  },
+  "sa-d21": {
+    "p": "Kocka nacrtana u izometričkom pogledu obično pokazuje:",
+    "c": [
+      "Tri strane, sa šesterokutnim (ili šesterokutu sličnim) obrisom",
+      "Samo jednu stranu",
+      "Šest strana",
+      "Kružni obris"
+    ],
+    "e": "Izometrička projekcija iz vrha pokazuje tri strane i obris sličan šesterokutu."
+  },
+  "sa-d22": {
+    "p": "Najkraći put po površini jedinične kocke od (0,0,0) do (1,1,0) (nasuprotni kut iste strane):",
+    "c": [
+      "√5 preko boka",
+      "√2 uzduž dijagonale te strane",
+      "3 uzduž bridova",
+      "√3 kroz unutrašnjost"
+    ],
+    "e": "Točke već dijele stranu. Ostani na tom kvadratu: √2."
+  },
+  "sa-d23": {
+    "p": "Pet kvadrata u redu plus šesti pričvršćen sa strane središnjeg kvadrata:",
+    "c": [
+      "Jedan je od 11 mreža",
+      "Savija se u oktaedar",
+      "Nije mreža kocke: pet u crti već se preklapa kad se omota",
+      "Treba zrcalni pregib"
+    ],
+    "e": "Najdulji niz u mreži kocke jest četiri. Stupac od 5 odbacuje se prije nego što se razmotri dodatni kvadrat."
+  },
+  "sa-d24": {
+    "p": "Rotacija od 90° oko osi kroz središta nasuprotnih strana šalje svaku bočnu stranu na:",
+    "c": [
+      "Nasuprotnu stranu",
+      "Samu sebe",
+      "Vrh",
+      "Susjednu bočnu stranu"
+    ],
+    "e": "Dvije strane na osi ostaju. Četiri ekvatorske strane kruže za četvrtinu okreta."
+  },
+  "sa-d25": {
+    "p": "Ravninski presjek kocke može biti peterokut. Ne može biti:",
+    "c": [
+      "Sedmerokut (samo šest strana za rezanje)",
+      "Trokut",
+      "Šesterokut",
+      "Pravokutnik"
+    ],
+    "e": "Svaka strana pridonosi najviše jedan brid ravninskom presjeku, pa je sedam stranica nemoguće."
+  },
+  "sa-d26": {
+    "p": "Velika kružnica nasuprot loksodromi: iz točke koja nije pol, loksodroma točno na istok jest paralela. Najkraći put do točke točno na istok (ne preblizu) jest:",
+    "c": [
+      "Ta paralela",
+      "Velika kružnica koja skrene prema polu, kraća od paralele",
+      "Dijagonala mreže kocke",
+      "Prostorna dijagonala"
+    ],
+    "e": "Paralele osim ekvatora nisu geodezijske. Velika kružnica savija se prema polu."
+  },
+  "sa-d27": {
+    "p": "Zrcalo u ravnini xy, zatim zrcalo u ravnini yz. Kompozicija jest:",
+    "c": [
+      "Jedno preostalo zrcalo",
+      "Identitet",
+      "Rotacija od 180° oko y (dva zrcaljenja u okomitim ravninama)",
+      "Kiralna inverzija koja ne može biti rotacija"
+    ],
+    "e": "Dva okomita zrcala slažu se u poluokret oko njihova pravca presjeka. Kiralnost je očuvana."
+  },
+  "sa-d28": {
+    "p": "Razvij jediničnu kocku u pravokutnik 1×2. Pravac od kuta stranice 1 do dalekog kuta stranice 2 ima duljinu:",
+    "c": [
+      "√2",
+      "2",
+      "3",
+      "√5"
+    ],
+    "e": "√(1²+2²)=√5. To je površinska geodezijska nasuprotnih vrhova."
+  },
+  "sa-d29": {
+    "p": "Neproziran L od 3 kocke. Crtež koji pokazuje 2×2 od četiri stranice kocke kao da su prisutne četiri kocke:",
+    "c": [
+      "Ne može biti istinit pogled na taj L (postoje samo tri kocke)",
+      "Jest pogled uz prostornu dijagonalu",
+      "Jest mreža latinskog križa",
+      "Prisiljen je nakon skretanja od 180°"
+    ],
+    "e": "Tri kocke ne mogu zauzeti četiri polja 2×2."
+  },
+  "sa-d30": {
+    "p": "Pravilan oktaedar ima V=6, F=8, E=12. Dualan je kocki (V=8, F=6, E=12). Srednji rez usporedan sa stranom oktaedra okrenutog stranom prema dolje pogađa:",
+    "c": [
+      "Četiri brida",
+      "Šest bočnih bridova",
+      "Samo dva vrha",
+      "Dvanaest bridova"
+    ],
+    "e": "Gornja i donja strana ostaju usporedne s rezačem. Šest stijenki daje šesterokut."
+  },
+  "sa-t1": {
+    "p": "Zašto je srednja ravnina oktaedra okrenutog stranom prema dolje šesterokut, a ne trokut?",
+    "c": [
+      "Rez siječe šest bočnih strana, ne tri; gornja i donja strana usporedne su s ravninom i nisu pogođene",
+      "Jer je netko tako rekao",
+      "Oktaedri imaju samo šest strana",
+      "Šesterokuti su češći"
+    ],
+    "e": "Gornja i donja strana usporedne su s rezačem, pa ne pridonose bridove. Šest stijenki pridonosi."
+  },
+  "sa-t2": {
+    "p": "Držiš dvije sukladne kiralne rukavice. Da zauzmu istu oblast prostora:",
+    "c": [
+      "Zakreni jednu u 3D — to je dovoljno za rukavice",
+      "Još trebaš zrcalo (ili jednu okreneš naopako); 3D rotacija ne preslikava lijevo u desno",
+      "Operi ih",
+      "Složi ih"
+    ],
+    "e": "Lijeva i desna rukavica enantiomorfi su. Rotacija u 3D čuva usmjerenost."
+  },
+  "sa-t3": {
+    "p": "Kvadratna piramida (baza plus četiri trokuta). Rez usporedan s bazom daje:",
+    "c": [
+      "Trokut",
+      "Peterokut",
+      "Manji kvadrat",
+      "Šesterokut"
+    ],
+    "e": "Izvodnice su ravne do vrha; usporedan rez jest umanjena baza."
+  },
+  "sa-t4": {
+    "p": "Razvij pravilan tetraedar. Koji raspored NIJE mreža?",
+    "c": [
+      "Cik-cak lanac od četiri jednakostranična trokuta",
+      "Red od tri trokuta s četvrtim pričvršćenim sa strane srednjega",
+      "Red od dva trokuta s još dva pričvršćena u pomaknutom S",
+      "Središnji trokut s trokutom zalijepljenim na svaki od njegova tri brida"
+    ],
+    "e": "Tri vanjska trokuta oko jednog središta izgledaju ravno, ali se dvije strane sudare pri savijanju. Mreže tetraedra jesu lanac i T — ne tronožac."
+  },
+  "sa-t5": {
+    "p": "Na sferi je najkraći put između dviju točaka:",
+    "c": [
+      "Luk velike kružnice",
+      "Euklidski pravac kroz unutrašnjost",
+      "Paralela, uvijek",
+      "Loksodroma, uvijek"
+    ],
+    "e": "Geodezijske na sferi jesu velike kružnice."
+  },
+  "sa-t6": {
+    "p": "Kocka projicirana ortografski uzduž prostorne dijagonale pokazuje:",
+    "c": [
+      "Kvadrat",
+      "Pravilan šesterokut",
+      "Pravokutnik koji nije kvadrat",
+      "Peterokut"
+    ],
+    "e": "Silueta uzduž prostorne dijagonale jest pravilan šesterokut."
+  },
+  "sa-t7": {
+    "p": "Smiješ rotirati, ali ne zrcaliti. Koji je par isti predmet?",
+    "c": [
+      "p i b (za neke fontove u ravnini trebao bi preokret; nisu rotacija)",
+      "b i q za 90°",
+      "p i q (180°)",
+      "n i z za 45°"
+    ],
+    "e": "p→q jest rotacija od 180°. p→b jest zrcaljenje."
+  },
+  "sa-t8": {
+    "p": "Ravnina reže torus. Što je nemoguće?",
+    "c": [
+      "Jedna kružnica",
+      "Dvije ugniježđene kružnice",
+      "Osmica (lemniskata) u tangentnom rezu",
+      "Sedmerokut od sedam ravnih stranica kao ravninski presjek glatkog torusa"
+    ],
+    "e": "Glatki torus daje glatke krivulje (kružnice, lemniskate), ne ravni sedmerokut."
+  },
+  "sa-t9": {
+    "p": "Zašto heksomino 2×3 nije mreža kocke?",
+    "c": [
+      "Omata se u cijev od četiri stijenke; preostala dva kvadrata oba pokrivaju stijenke, ostavljajući krajeve otvorene",
+      "Ima krivi broj kvadrata",
+      "Jedan je od 11",
+      "Mreža je tetraedra"
+    ],
+    "e": "Šest kvadrata jest pravi broj; uzorak spajanja je kriv."
+  },
+  "sa-t10": {
+    "p": "Kompozicija dviju rotacija od 180° oko okomitih osi kroz središte kocke jest:",
+    "c": [
+      "Identitet",
+      "Rotacija od 180° oko treće osi (preostale koordinatne osi)",
+      "Zrcaljenje",
+      "Skretanje od 90°"
+    ],
+    "e": "180° oko x, zatim 180° oko y, jednako je 180° oko z."
+  },
+  "sa-t11": {
+    "p": "Igraća kocka s 1-2-3 u smjeru kazaljke na satu u kutu i druga s 1-2-3 obrnuto od kazaljke:",
+    "c": [
+      "Imaju različite zbrojeve nasuprotnih",
+      "Mogu se rotacijom podudariti",
+      "Zrcalne su slike (lijeva nasuprot desnoj numeraciji)",
+      "Savijaju se iz različitih brojeva kvadrata"
+    ],
+    "e": "Isto pravilo zbroja nasuprotnih, suprotan ciklički redoslijed. Rotacija ne može zamijeniti usmjerenost."
+  },
+  "sa-t12": {
+    "p": "Kocka: pravilni šesterokutni presjek jest:",
+    "c": [
+      "Usporedan sa stranom",
+      "Samo kroz tri vrha",
+      "2D mreža",
+      "Okomit na prostornu dijagonalu, kroz šest polovišta bridova"
+    ],
+    "e": "Pojas od šest polovišta okomit je na prostornu dijagonalu, nije joj usporedan."
+  },
+  "sa-t13": {
+    "p": "Gledaš u smjeru +x, +z je gore. Nakon valjanja od 90° (oko +x, desnoručno), +z ide na:",
+    "c": [
+      "−y",
+      "+y",
+      "−z",
+      "+x"
+    ],
+    "e": "Desnoručna rotacija oko x šalje z na −y (a y na z)."
+  },
+  "sa-t14": {
+    "p": "Najkraći put po površini od središta jedne strane jedinične kocke do središta susjedne strane:",
+    "c": [
+      "2",
+      "1 (razvij dvije strane u 1×2; središta su razmaknuta 1)",
+      "√2",
+      "√3"
+    ],
+    "e": "Položi dvije strane ravno. Dva središta sjede razmaknuta 1 preko šarke."
+  },
+  "sa-t15": {
+    "p": "Dvije ugniježđene kružnice nastaju kao presjek torusa kad je ravnina:",
+    "c": [
+      "Tangentna u jednoj točki",
+      "Osna ravnina (dva meridijana jedan uz drugi)",
+      "Okomita na os i kroz ekvatorski pojas cijevi (vanjski i unutarnji ekvator)",
+      "Slučajan pravac"
+    ],
+    "e": "Ekvatorska ravnina reže vanjski ekvator i unutarnji ekvator rupe: dvije koncentrične kružnice."
+  },
+  "sa-t16": {
+    "p": "Koji je pogled na kocku moguć?",
+    "c": [
+      "Sedmerokut",
+      "Svih šest strana",
+      "Peterokutna silueta",
+      "Pravilan šesterokut (ortografski uz prostornu dijagonalu)"
+    ],
+    "e": "Ortografski iz vrha: šesterokutni obris, tri strane. Sedam stranica i šest strana nisu pogledi."
+  },
+  "sa-t17": {
+    "p": "U svakoj mreži kocke strane koje će biti nasuprotne:",
+    "c": [
+      "Nikad nisu susjedne u mreži; uobičajen test jest jedan kvadrat između njih u redu, ili jednakovrijedan razmak",
+      "Uvijek dijele brid mreže",
+      "Moraju biti dva krila svakog križa",
+      "Broje sedam"
+    ],
+    "e": "Šarka bi ih učinila susjednima u tijelu. Nasuprotne strane u svakoj mreži sjede razmaknute."
+  },
+  "sa-t18": {
+    "p": "Skretanje 90°, zatim propinjanje 90°, nasuprot propinjanju 90°, zatim skretanju 90°. Oznaka na prednjoj strani:",
+    "c": [
+      "Završava na istom mjestu",
+      "Ne mora: 3D rotacije oko različitih osi ne komutiraju",
+      "Uvijek završava straga",
+      "Postaje mreža"
+    ],
+    "e": "Nekomutirajući zakreti osi šalju oznaku na različite strane."
+  },
+  "sa-t19": {
+    "p": "Ako je 6 nasuprot 1 i 5 nasuprot 2, tada je 4 nasuprot:",
+    "c": [
+      "1",
+      "5",
+      "3",
+      "2"
+    ],
+    "e": "Preostali par jest 3 i 4."
+  },
+  "sa-t20": {
+    "p": "Paralelogram (koji nije pravokutnik) može se pojaviti kao presjek kocke kad:",
+    "c": [
+      "Kocka je kugla",
+      "Režeš samo stranu",
+      "Režeš vrh",
+      "Ravnina nije usporedna ni s jednom stranom, ali još pogađa četiri strane"
+    ],
+    "e": "Rezovi četiriju strana jesu paralelogrami. Pravokutnik i kvadrat posebni su položaji."
+  },
+  "sa-t21": {
+    "p": "Lijevo, lijevo, lijevo (tri puta 90° lijevo). Smjer koji je počeo na sjeveru sada je:",
+    "c": [
+      "Istok",
+      "Zapad",
+      "Jug",
+      "Sjever"
+    ],
+    "e": "Tri lijeva jesu 270° obrnuto od kazaljke na satu, što je 90° desno: sjever → istok."
+  },
+  "sa-t22": {
+    "p": "Mrav na jediničnoj kocki od (0,0,1) (gornji vrh) do (1,1,0) (prostorno nasuprotni vrh dna). Najkraće po površini još je:",
+    "c": [
+      "3",
+      "√5 preko razvijanja 1×2",
+      "√3 unutrašnjost",
+      "2"
+    ],
+    "e": "Ti vrhovi nasuprotni su kroz tijelo. Površinska geodezijska jest hipotenuza 1×2, √5."
+  },
+  "sa-t23": {
+    "p": "Okretanje lijeve rukavice naopako:",
+    "c": [
+      "Ostavlja je lijevom",
+      "Uništava je",
+      "Daje desnu rukavicu (preokreće orijentaciju)",
+      "Jest skretanje od 90°"
+    ],
+    "e": "Naopako preokreće orijentaciju. Lijevo postaje desno."
+  },
+  "sa-t24": {
+    "p": "Najveći broj strana konveksne kocke vidljiv u linearnom (perspektivnom ili ortogonalnom) pogledu izvana:",
+    "c": [
+      "6",
+      "1",
+      "4",
+      "3"
+    ],
+    "e": "Konveksno tijelo pokazuje potporni skup strana. Za kocku taj skup ima veličinu najviše 3."
+  },
+  "sa-t25": {
+    "p": "Heksomino s blokom 2×2 ponekad je mreža, a ponekad nije. Test jest:",
+    "c": [
+      "Stvara li savijanje preklapanje ili nedostajuću stranu — pripadnost u 11, ne sam 2×2",
+      "Da je svaki 2×2 uvijek zabranjen",
+      "Da je svaki 2×2 nužan",
+      "Sama Eulerova formula"
+    ],
+    "e": "Neki od 11 uključuju 2×2 (P, F). 2×3, koji također ima 2×2, ne savija se."
+  },
+  "sa-t26": {
+    "p": "Rotacija od 180°, kao izometrija, ekvivalentna je:",
+    "c": [
+      "Jednom zrcalu",
+      "Dvama zrcalima u ravninama koje se sastaju pod 90° uzduž osi rotacije",
+      "Trima zrcalima",
+      "Translaciji"
+    ],
+    "e": "Dva okomita zrcaljenja slažu se u poluokret oko njihova presjeka."
+  },
+  "sa-t27": {
+    "p": "Pravilan oktaedar uravnotežen na vrhu. Ekvatorska srednja ravnina siječe ga u:",
+    "c": [
+      "Trokut",
+      "Šesterokut",
+      "Kvadrat (četiri ekvatorska vrha)",
+      "Peterokut"
+    ],
+    "e": "Vrhom gore: jedan vrh iznad, jedan ispod, četiri na ekvatoru. Taj ekvator jest kvadrat."
+  },
+  "sa-t28": {
+    "p": "Jedinična kocka, razvij mrežu 1×2. Pravac na toj mreži od (0,0) do (2,1) ima duljinu:",
+    "c": [
+      "2",
+      "1",
+      "√2",
+      "√5"
+    ],
+    "e": "√(2²+1²)=√5. Ista geodezijska kao od kuta do nasuprotnog kuta po površini."
+  },
+  "sa-t29": {
+    "p": "Nemoguć pogled na L od 3 kocke jest:",
+    "c": [
+      "Blok 2×2 (to bi trebalo četvrtu kocku)",
+      "L od dva-plus-jedan",
+      "Šipka 1×2",
+      "Jedan kvadrat (s kraja na jednu kocku, s ostalima skrivenima)"
+    ],
+    "e": "Tri kocke ne mogu ispuniti četiri polja. L, šipka 1×2 i kvadrat skrivenog sloga mogući su."
+  },
+  "sa-t30": {
+    "p": "Smiješ rotirati, ali ne zrcaliti. Lijevoruki trolisni čvor i desnoruki trolisni čvor:",
+    "c": [
+      "Isti su predmet",
+      "Ostaju različiti; kiralni su (kao lijeva i desna rukavica)",
+      "Savijaju se u kocku",
+      "Imaju nasuprotne strane koje se zbrajaju u 7"
+    ],
+    "e": "Dva trolista enantiomorfi su. Rotacija u 3-prostoru čuva usmjerenost čvora."
+  }
+}

@@ -1,0 +1,1160 @@
+{
+  "ui": {
+    "en": {
+      "nav": {
+        "home": "Home",
+        "theory": "Theory",
+        "practice": "Practice",
+        "about": "About"
+      },
+      "appearance": {
+        "light": "Light",
+        "dark": "Dark",
+        "switchToLight": "Switch to light theme",
+        "switchToDark": "Switch to dark theme",
+        "textSize": "Text size",
+        "smaller": "Smaller text",
+        "larger": "Larger text"
+      },
+      "gate": {
+        "kicker": "Mind Atlas",
+        "title": "Choose a language",
+        "lede": "Same map, same drills, same tests. The score stays on this device.",
+        "en": "English",
+        "hr": "Hrvatski",
+        "de": "Deutsch",
+        "es": "Español"
+      },
+      "home": {
+        "kicker": "Field guide",
+        "title": "Intelligence is not a single number.",
+        "lede": "A map of how the mind is carved up — general factor, multiple intelligences, triarchic skill, and emotional ability — and rooms to train each operation.",
+        "start": "Start the theory",
+        "continue": "Continue reading",
+        "practice": "Open practice menu",
+        "reading": "Reading",
+        "ofAtlas": "of the atlas",
+        "readingNote": "This percent is chapters opened on this device. It is not an ability score.",
+        "trainEasy": "Or start with Easy language drills",
+        "nine": "Nine modalities",
+        "nineDeck": "Gardner’s set, including the existential candidate he still marks as provisional.",
+        "nineHint": "Tap any intelligence to read its operations, neural correlates, and a worked problem.",
+        "theoryCard": "Fifteen chapters: CHC psychometrics, Gardner’s nine, Sternberg, emotional intelligence, and the evidence.",
+        "theoryEnter": "Enter the library",
+        "practiceCard": "Thirteen tracks. Easy, Foundation, and Advanced — thirty drills, then a shuffled test.",
+        "practiceEnter": "See the tracks",
+        "three": "Three other maps",
+        "threeDeck": "CHC and g, Sternberg’s triarchic theory, Mayer and Salovey’s ability model."
+      },
+      "theory": {
+        "kicker": "Library",
+        "title": "Theory",
+        "lede": "Read in order, or jump. Each chapter is self-contained. Worked examples sit at the end of the Gardner and ability chapters.",
+        "ofRead": "read",
+        "modality": "Modality",
+        "min": "min",
+        "all": "All chapters",
+        "neural": "Neural correlates",
+        "professions": "Where it shows up",
+        "example": "Worked example",
+        "hideAnswer": "Hide model answer",
+        "showAnswer": "Reveal model answer",
+        "practice": "Practice this",
+        "track": "Practice track",
+        "openDrills": "Open drills and tests",
+        "prev": "Previous",
+        "next": "Next",
+        "read": "Read",
+        "unread": "Unread",
+        "onThisPage": "On this page",
+        "contents": "Contents"
+      },
+      "practice": {
+        "kicker": "Training",
+        "title": "Practice",
+        "lede": "Thirteen tracks. Easy, Foundation, and Advanced — thirty drills in a fixed order, then a thirty-question test that shuffles on every attempt. The score is how many you got right.",
+        "lens": "These rooms follow the pedagogical map — Gardner, Sternberg, and ability EI. CHC and g stay in Theory. Practice is not a second architecture of the mind.",
+        "bannerTitle": "Training is not measurement",
+        "bannerBody": "A check of operations you just practiced. Not g. Not normed. No percentiles. Not a diagnosis.",
+        "transfer": "Near transfer only: the same operation, a nearby case. A lasting rise in g is not on offer.",
+        "scoreNot": "Items correct on this drill set. Not an ability estimate, not MSCEIT or STAT, and not a clinical IQ.",
+        "startHere": "Start here",
+        "startHereBody": "Easy language drills. Five is enough to see how a room works. The other twelve tracks can wait.",
+        "startHereHow": "A track is one room. Drills stay in a fixed order and tell you at once. The test shuffles and counts only at the end — items correct, not an IQ.",
+        "startHereAction": "Open Easy language drills",
+        "scoredAtEnd": "Nothing is marked until the end.",
+        "pickFirst": "Select an answer, then check.",
+        "ethics": "Not therapy, and not help in a crisis. When you need a person, this is the wrong room.",
+        "candidate": "Candidate — not equal evidence to language or logic",
+        "talent": "Skill or talent, not a confirmed separate intelligence",
+        "overlap": "Overlaps personality more than it stands apart from g",
+        "knowledge": "Mostly learned knowledge, not a separate engine",
+        "chc": "CHC pocket",
+        "all": "All tracks",
+        "roomPractice": "Practice",
+        "roomTest": "Test",
+        "drills": "drills",
+        "questions": "questions",
+        "drillHint": "Fixed order. Feedback after each check.",
+        "testHint": "Shuffled each attempt. Scored only at the end. A short ad may play once, then the questions.",
+        "startDrills": "Start drills",
+        "startTest": "Start test",
+        "train": "What you will train",
+        "theory": "Theory chapter",
+        "last": "Last",
+        "correct": "correct",
+        "none": "No score yet",
+        "check": "Check",
+        "lock": "Lock answer",
+        "right": "Correct",
+        "wrong": "Not this one",
+        "next": "Next",
+        "score": "See score",
+        "yours": "Yours",
+        "answer": "Answer",
+        "incorrect": "Incorrect",
+        "again": "Try again",
+        "back": "Back to track",
+        "answers": "Answers",
+        "ad": "Advertisement",
+        "adBody": "A short sponsored break before the test. Close the ad to continue.",
+        "adSoft": "A short ad keeps Mind Atlas free. Your test starts right after.",
+        "continue": "Continue to the test",
+        "loadingAd": "Loading ad…",
+        "openTheory": "Open theory chapter",
+        "questionsN": "questions"
+      },
+      "levels": {
+        "easy": "Easy",
+        "foundation": "Foundation",
+        "advanced": "Advanced"
+      },
+      "groups": {
+        "gardner": {
+          "title": "Multiple intelligences",
+          "deck": "Pedagogical tracks, not a validated architecture. Existential stays a candidate."
+        },
+        "sternberg": {
+          "title": "Triarchic training",
+          "deck": "Analytic, creative, and practical components."
+        },
+        "emotional": {
+          "title": "Emotional intelligence",
+          "deck": "The four Mayer–Salovey branches as one track."
+        }
+      },
+      "notFound": {
+        "title": "This page is not on the map",
+        "body": "The chapter or training track you asked for does not exist.",
+        "home": "Return home"
+      },
+      "about": {
+        "kicker": "Colophon",
+        "title": "About Mind Atlas",
+        "lede": "A field guide to theories of intelligence, in English, Croatian, German or Spanish. Not a clinical IQ test, not a learning-styles quiz, and not a promise to raise g in a weekend.",
+        "what": "What is here",
+        "whatBody": "Fifteen theory chapters covering the Cattell–Horn–Carroll hierarchy, Howard Gardner’s eight intelligences plus the existential candidate, Robert Sternberg’s triarchic model, and Mayer and Salovey’s four-branch emotional intelligence. The last chapter is the scientific reckoning: the positive manifold, g, and why a humane educational map is not the same thing as a validated architecture of the mind.",
+        "practiceBody": "Thirteen practice tracks, each with Easy, Foundation, and Advanced. Thirty drills in a fixed order, then a thirty-question test that shuffles every time you open it. The score is the number correct — a check of the operations, not a second IQ number.",
+        "note": "A note on training",
+        "noteBody": "Reading a chapter marks it as read after a few seconds, on this device only. Nothing here is uploaded, and nothing is a diagnosis. Practice trains operations — syntax, invariants, cross-sections, voice leading, perspective-taking — not a mythical second IQ score.",
+        "glossTitle": "Three words the rest of the atlas uses",
+        "glossBody": "g is the general factor: people who do well on one broad cognitive test tend to do well on others. That pattern of positive correlations is the positive manifold. Fluid ability (Gf) is reasoning on novel problems. Crystallized ability (Gc) is knowledge you have already learned. A drill score is none of these.",
+        "sourcesTitle": "Sources you can open",
+        "library": "Open the library",
+        "tracks": "See practice tracks",
+        "privacy": "Privacy policy"
+      }
+    },
+    "hr": {
+      "nav": {
+        "home": "Početna",
+        "theory": "Teorija",
+        "practice": "Vježba",
+        "about": "O atlasu"
+      },
+      "appearance": {
+        "light": "Svijetla",
+        "dark": "Tamna",
+        "switchToLight": "Uključi svijetlu temu",
+        "switchToDark": "Uključi tamnu temu",
+        "textSize": "Veličina teksta",
+        "smaller": "Manji tekst",
+        "larger": "Veći tekst"
+      },
+      "gate": {
+        "kicker": "Mind Atlas",
+        "title": "Odaberi jezik",
+        "lede": "Ista karta, iste vježbe, isti testovi. Rezultat ostaje na ovom uređaju.",
+        "en": "English",
+        "hr": "Hrvatski",
+        "de": "Deutsch",
+        "es": "Español"
+      },
+      "home": {
+        "kicker": "Vodič",
+        "title": "Inteligencija nije jedan broj.",
+        "lede": "Karta toga kako se um rasčlanjuje — opći faktor, višestruke inteligencije, trijarhijska vještina i emocionalna sposobnost — i sobe u kojima se svaka operacija vježba.",
+        "start": "Kreni s teorijom",
+        "continue": "Nastavi čitati",
+        "practice": "Otvori vježbe",
+        "reading": "Čitanje",
+        "ofAtlas": "atlasa",
+        "readingNote": "Ovaj postotak pokazuje koliko je poglavlja otvoreno na ovom uređaju. Nije mjera sposobnosti.",
+        "trainEasy": "Ili kreni s laganim jezičnim vježbama",
+        "nine": "Devet modaliteta",
+        "nineDeck": "Gardnerov skup, uključujući egzistencijalnog kandidata kojeg i dalje drži privremenim.",
+        "nineHint": "Otvori bilo koji modalitet: operacije, neuralni korelati i razrađeni problem.",
+        "theoryCard": "Petnaest poglavlja: CHC psihometrija, Gardnerovih devet, Sternberg, emocionalna inteligencija i dokazi.",
+        "theoryEnter": "Uđi u knjižnicu",
+        "practiceCard": "Trinaest staza. Lagano, osnova i napredno — trideset vježbi, zatim pomiješani test.",
+        "practiceEnter": "Vidi staze",
+        "three": "Tri druge karte",
+        "threeDeck": "CHC i g, Sternbergova trijarhijska teorija, Mayerov i Saloveyev model sposobnosti."
+      },
+      "theory": {
+        "kicker": "Knjižnica",
+        "title": "Teorija",
+        "lede": "Čitaj redom ili preskoči. Svako poglavlje stoji za sebe. Razrađeni primjeri su na kraju Gardnerovih poglavlja i poglavlja o sposobnostima.",
+        "ofRead": "pročitano",
+        "modality": "Modalitet",
+        "min": "min",
+        "all": "Sva poglavlja",
+        "neural": "Neuralni korelati",
+        "professions": "Gdje se vidi",
+        "example": "Razrađeni primjer",
+        "hideAnswer": "Sakrij primjerni odgovor",
+        "showAnswer": "Pokaži primjerni odgovor",
+        "practice": "Vježbaj ovo",
+        "track": "Staza za vježbu",
+        "openDrills": "Otvori vježbe i testove",
+        "prev": "Prethodno",
+        "next": "Sljedeće",
+        "read": "Pročitano",
+        "unread": "Nepročitano",
+        "onThisPage": "Na ovoj stranici",
+        "contents": "Sadržaj"
+      },
+      "practice": {
+        "kicker": "Trening",
+        "title": "Vježba",
+        "lede": "Trinaest staza. Lagano, osnova i napredno — trideset vježbi fiksnim redom, zatim test od trideset pitanja koji se miješa pri svakom otvaranju. Rezultat je broj točnih.",
+        "lens": "Ove sobe slijede pedagošku kartu — Gardner, Sternberg i EI kao sposobnost. CHC i g ostaju u teoriji. Vježba nije druga arhitektura uma.",
+        "bannerTitle": "Trening nije mjerenje",
+        "bannerBody": "Provjera operacija koje si upravo vježbao ili vježbala. Nije g. Nije normirano. Nema percentila. Nije dijagnoza.",
+        "transfer": "Samo bliski prijenos: ista operacija, susjedni slučaj. Trajan skok u g ovdje nije obećan.",
+        "scoreNot": "Broj točnih odgovora na ovom skupu vježbi. Nije procjena sposobnosti, nije MSCEIT ni STAT, i nije klinički IQ.",
+        "startHere": "Kreni ovdje",
+        "startHereBody": "Lagane jezične vježbe. Pet je dosta da vidiš kako soba radi. Ostalih dvanaest staza može pričekati.",
+        "startHereHow": "Staza je jedna soba. Vježbe ostaju fiksnim redom i odmah kažu je li točno. Test se miješa i broji tek na kraju — točan broj, ne IQ.",
+        "startHereAction": "Otvori lagane jezične vježbe",
+        "scoredAtEnd": "Ništa se ne boduje do kraja.",
+        "pickFirst": "Odaberi odgovor, pa provjeri.",
+        "ethics": "Nije terapija i nije pomoć u krizi. Kad ti treba čovjek, ovo nije prava soba.",
+        "candidate": "Kandidat — nema istu težinu dokaza kao jezik ili logika",
+        "talent": "Vještina ili talent, ne potvrđena zasebna inteligencija",
+        "overlap": "Više se preklapa s osobnošću nego što stoji odvojeno od g",
+        "knowledge": "Uglavnom naučeno znanje, ne zaseban mehanizam",
+        "chc": "CHC sažetak",
+        "all": "Sve staze",
+        "roomPractice": "Vježba",
+        "roomTest": "Test",
+        "drills": "vježbi",
+        "questions": "pitanja",
+        "drillHint": "Fiksni red. Povratna informacija nakon svake provjere.",
+        "testHint": "Miješa se pri svakom pokušaju. Boduje se tek na kraju. Jednom se može pojaviti kratak oglas, pa pitanja.",
+        "startDrills": "Kreni s vježbama",
+        "startTest": "Kreni s testom",
+        "train": "Što ćeš trenirati",
+        "theory": "Poglavlje teorije",
+        "last": "Zadnje",
+        "correct": "točno",
+        "none": "Još nema rezultata",
+        "check": "Provjeri",
+        "lock": "Zaključaj odgovor",
+        "right": "Točno",
+        "wrong": "Ovo nije to",
+        "next": "Dalje",
+        "score": "Vidi rezultat",
+        "yours": "Tvoj odgovor",
+        "answer": "Odgovor",
+        "incorrect": "Netočno",
+        "again": "Pokušaj opet",
+        "back": "Natrag na stazu",
+        "answers": "Odgovori",
+        "ad": "Oglas",
+        "adBody": "Kratka sponzorirana pauza prije testa. Zatvori oglas da nastaviš.",
+        "adSoft": "Kratka reklama drži Mind Atlas besplatnim. Test kreće odmah nakon nje.",
+        "continue": "Nastavi na test",
+        "loadingAd": "Oglas se učitava…",
+        "openTheory": "Otvori poglavlje teorije",
+        "questionsN": "pitanja"
+      },
+      "levels": {
+        "easy": "Lagano",
+        "foundation": "Osnova",
+        "advanced": "Napredno"
+      },
+      "groups": {
+        "gardner": {
+          "title": "Višestruke inteligencije",
+          "deck": "Pedagoške staze, ne validirana arhitektura. Egzistencijalna ostaje kandidat."
+        },
+        "sternberg": {
+          "title": "Trijarhijski trening",
+          "deck": "Analitička, kreativna i praktična sastavnice."
+        },
+        "emotional": {
+          "title": "Emocionalna inteligencija",
+          "deck": "Četiri Mayer–Saloveyeve grane kao jedna staza."
+        }
+      },
+      "notFound": {
+        "title": "Ove stranice nema na karti",
+        "body": "Poglavlje ili staza koju tražiš ne postoji.",
+        "home": "Natrag na početak"
+      },
+      "about": {
+        "kicker": "Kolofon",
+        "title": "O Mind Atlasu",
+        "lede": "Vodič kroz teorije inteligencije, na engleskom, hrvatskom, njemačkom ili španjolskom. Nije klinički IQ test, nije kviz o stilovima učenja i nije obećanje da ćeš dignuti g za vikend.",
+        "what": "Što je ovdje",
+        "whatBody": "Petnaest poglavlja teorije: hijerarhija Cattell–Horn–Carroll, Gardnerovih osam inteligencija plus egzistencijalni kandidat, Sternbergov trijarhijski model i četiri grane emocionalne inteligencije Mayera i Saloveya. Zadnje poglavlje je znanstveni obračun: pozitivna mnogostrukost, g, i zašto humana obrazovna karta nije isto što i validirana arhitektura uma.",
+        "practiceBody": "Trinaest staza, svaka s razinama Lagano, Osnova i Napredno. Trideset vježbi fiksnim redom, zatim test od trideset pitanja koji se miješa svaki put kad ga otvoriš. Rezultat je broj točnih — provjera operacija, ne drugi IQ.",
+        "note": "Bilješka o treningu",
+        "noteBody": "Poglavlje se nakon nekoliko sekundi označi kao pročitano, samo na ovom uređaju. Ništa se ne šalje van, i ništa nije dijagnoza. Vježba trenira operacije — sintaksu, invarijante, presjeke, vođenje glasova, zauzimanje perspektive — ne mitski drugi IQ.",
+        "glossTitle": "Tri riječi koje ostatak atlasa koristi",
+        "glossBody": "g je opći faktor: tko je dobar na jednom širokom kognitivnom testu, obično je dobar i na drugima. Taj obrazac pozitivnih korelacija zove se pozitivna mnogostrukost. Fluidna sposobnost (Gf) je zaključivanje na novim problemima. Kristalizirana sposobnost (Gc) je znanje koje si već naučio ili naučila. Rezultat vježbe nije ništa od toga.",
+        "sourcesTitle": "Izvori koje možeš otvoriti",
+        "library": "Otvori knjižnicu",
+        "tracks": "Vidi staze",
+        "privacy": "Pravila privatnosti"
+      }
+    },
+    "de": {
+      "nav": {
+        "home": "Start",
+        "theory": "Theorie",
+        "practice": "Übung",
+        "about": "Über den Atlas"
+      },
+      "appearance": {
+        "light": "Hell",
+        "dark": "Dunkel",
+        "switchToLight": "Helles Design einschalten",
+        "switchToDark": "Dunkles Design einschalten",
+        "textSize": "Textgröße",
+        "smaller": "Kleinerer Text",
+        "larger": "Größerer Text"
+      },
+      "gate": {
+        "kicker": "Mind Atlas",
+        "title": "Sprache wählen",
+        "lede": "Dieselbe Karte, dieselben Übungen, dieselben Tests. Das Ergebnis bleibt auf diesem Gerät.",
+        "en": "English",
+        "hr": "Hrvatski",
+        "de": "Deutsch",
+        "es": "Español"
+      },
+      "home": {
+        "kicker": "Leitfaden",
+        "title": "Intelligenz ist keine einzelne Zahl.",
+        "lede": "Eine Karte davon, wie der Geist aufgeteilt wird — Generalfaktor, multiple Intelligenzen, triarchische Fähigkeit und emotionale Kompetenz — und Räume, in denen jede Operation geübt wird.",
+        "start": "Mit der Theorie beginnen",
+        "continue": "Weiterlesen",
+        "practice": "Übungsmenü öffnen",
+        "reading": "Lesefortschritt",
+        "ofAtlas": "des Atlas",
+        "readingNote": "Dieser Prozentwert sind die auf diesem Gerät geöffneten Kapitel. Es ist kein Fähigkeitswert.",
+        "trainEasy": "Oder mit leichten Sprachübungen beginnen",
+        "nine": "Neun Modalitäten",
+        "nineDeck": "Gardners Satz, einschließlich des existenziellen Kandidaten, den er noch als vorläufig kennzeichnet.",
+        "nineHint": "Öffne eine beliebige Intelligenz: Operationen, neurale Korrelate und ein durchgearbeitetes Problem.",
+        "theoryCard": "Fünfzehn Kapitel: CHC-Psychometrie, Gardners neun, Sternberg, emotionale Intelligenz und die Befundlage.",
+        "theoryEnter": "In die Bibliothek",
+        "practiceCard": "Dreizehn Pfade. Leicht, Grundlagen und Fortgeschritten — dreißig Übungen, dann ein gemischter Test.",
+        "practiceEnter": "Pfade ansehen",
+        "three": "Drei andere Karten",
+        "threeDeck": "CHC und g, Sternbergs triarchische Theorie, Mayer und Saloveys Fähigkeitsmodell."
+      },
+      "theory": {
+        "kicker": "Bibliothek",
+        "title": "Theorie",
+        "lede": "Der Reihe nach lesen oder springen. Jedes Kapitel steht für sich. Durchgearbeitete Beispiele stehen am Ende der Gardner- und Fähigkeitskapitel.",
+        "ofRead": "gelesen",
+        "modality": "Modalität",
+        "min": "Min.",
+        "all": "Alle Kapitel",
+        "neural": "Neurale Korrelate",
+        "professions": "Wo sie sichtbar wird",
+        "example": "Durchgearbeitetes Beispiel",
+        "hideAnswer": "Musterlösung ausblenden",
+        "showAnswer": "Musterlösung zeigen",
+        "practice": "Dies üben",
+        "track": "Übungspfad",
+        "openDrills": "Übungen und Tests öffnen",
+        "prev": "Zurück",
+        "next": "Weiter",
+        "read": "Gelesen",
+        "unread": "Ungelesen",
+        "onThisPage": "Auf dieser Seite",
+        "contents": "Inhalt"
+      },
+      "practice": {
+        "kicker": "Training",
+        "title": "Übung",
+        "lede": "Dreizehn Pfade. Leicht, Grundlagen und Fortgeschritten — dreißig Übungen in fester Reihenfolge, dann ein Test mit dreißig Fragen, der bei jedem Versuch neu gemischt wird. Das Ergebnis ist die Zahl der richtigen Antworten.",
+        "lens": "Diese Räume folgen der pädagogischen Karte — Gardner, Sternberg und EI als Fähigkeit. CHC und g bleiben in der Theorie. Übung ist keine zweite Architektur des Geistes.",
+        "bannerTitle": "Training ist keine Messung",
+        "bannerBody": "Eine Prüfung der Operationen, die du gerade geübt hast. Nicht g. Nicht normiert. Keine Perzentile. Keine Diagnose.",
+        "transfer": "Nur naher Transfer: dieselbe Operation, ein benachbarter Fall. Ein dauerhafter Anstieg von g steht nicht im Angebot.",
+        "scoreNot": "Richtige Aufgaben in diesem Übungssatz. Keine Fähigkeitsschätzung, nicht MSCEIT oder STAT, und kein klinischer IQ.",
+        "startHere": "Hier beginnen",
+        "startHereBody": "Leichte Sprachübungen. Fünf reichen, um zu sehen, wie ein Raum funktioniert. Die anderen zwölf Pfade können warten.",
+        "startHereHow": "Ein Pfad ist ein Raum. Übungen bleiben in fester Reihenfolge und sagen sofort Bescheid. Der Test mischt und zählt erst am Ende — richtige Antworten, kein IQ.",
+        "startHereAction": "Leichte Sprachübungen öffnen",
+        "scoredAtEnd": "Erst am Ende wird bewertet.",
+        "pickFirst": "Wähle eine Antwort, dann prüfe.",
+        "ethics": "Keine Therapie und keine Hilfe in einer Krise. Wenn du einen Menschen brauchst, ist dies der falsche Raum.",
+        "candidate": "Kandidat — nicht gleich gut belegt wie Sprache oder Logik",
+        "talent": "Fertigkeit oder Talent, keine bestätigte eigene Intelligenz",
+        "overlap": "Überlappt stärker mit der Persönlichkeit, als dass sie sich von g abhebt",
+        "knowledge": "Vor allem gelerntes Wissen, kein eigener Mechanismus",
+        "chc": "CHC-Tasche",
+        "all": "Alle Pfade",
+        "roomPractice": "Übung",
+        "roomTest": "Test",
+        "drills": "Übungen",
+        "questions": "Fragen",
+        "drillHint": "Feste Reihenfolge. Rückmeldung nach jeder Prüfung.",
+        "testHint": "Bei jedem Versuch neu gemischt. Erst am Ende bewertet. Davor kann kurz eine Anzeige erscheinen, dann kommen die Fragen.",
+        "startDrills": "Übungen starten",
+        "startTest": "Test starten",
+        "train": "Was du üben wirst",
+        "theory": "Theoriekapitel",
+        "last": "Zuletzt",
+        "correct": "richtig",
+        "none": "Noch kein Ergebnis",
+        "check": "Prüfen",
+        "lock": "Antwort festlegen",
+        "right": "Richtig",
+        "wrong": "Nicht diese",
+        "next": "Weiter",
+        "score": "Ergebnis ansehen",
+        "yours": "Deine Antwort",
+        "answer": "Lösung",
+        "incorrect": "Falsch",
+        "again": "Nochmal versuchen",
+        "back": "Zurück zum Pfad",
+        "answers": "Antworten",
+        "ad": "Anzeige",
+        "adBody": "Eine kurze, gesponserte Pause vor dem Test. Schließe die Anzeige, um fortzufahren.",
+        "adSoft": "Eine kurze Anzeige hält Mind Atlas kostenlos. Der Test beginnt gleich danach.",
+        "continue": "Weiter zum Test",
+        "loadingAd": "Anzeige wird geladen…",
+        "openTheory": "Theoriekapitel öffnen",
+        "questionsN": "Fragen"
+      },
+      "levels": {
+        "easy": "Leicht",
+        "foundation": "Grundlagen",
+        "advanced": "Fortgeschritten"
+      },
+      "groups": {
+        "gardner": {
+          "title": "Multiple Intelligenzen",
+          "deck": "Pädagogische Pfade, keine validierte Architektur. Das Existenzielle bleibt ein Kandidat."
+        },
+        "sternberg": {
+          "title": "Triarchisches Training",
+          "deck": "Analytische, kreative und praktische Komponenten."
+        },
+        "emotional": {
+          "title": "Emotionale Intelligenz",
+          "deck": "Die vier Mayer–Salovey-Zweige als ein Pfad."
+        }
+      },
+      "notFound": {
+        "title": "Diese Seite steht nicht auf der Karte",
+        "body": "Das Kapitel oder der Übungspfad, den du gesucht hast, existiert nicht.",
+        "home": "Zur Startseite"
+      },
+      "about": {
+        "kicker": "Kolophon",
+        "title": "Über Mind Atlas",
+        "lede": "Ein Leitfaden zu Theorien der Intelligenz, auf Deutsch, Englisch, Kroatisch oder Spanisch. Kein klinischer IQ-Test, kein Lernstile-Quiz und kein Versprechen, g an einem Wochenende zu steigern.",
+        "what": "Was hier liegt",
+        "whatBody": "Fünfzehn Theoriekapitel zur Cattell–Horn–Carroll-Hierarchie, Howard Gardners acht Intelligenzen plus dem existenziellen Kandidaten, Robert Sternbergs triarchischem Modell und Mayer und Saloveys emotionaler Intelligenz mit vier Zweigen. Das letzte Kapitel ist die wissenschaftliche Abrechnung: die positive Mannigfaltigkeit, g, und warum eine humane pädagogische Karte nicht dasselbe ist wie eine validierte Architektur des Geistes.",
+        "practiceBody": "Dreizehn Übungspfade, jeweils mit Leicht, Grundlagen und Fortgeschritten. Dreißig Übungen in fester Reihenfolge, dann ein Test mit dreißig Fragen, der bei jedem Öffnen neu gemischt wird. Das Ergebnis ist die Zahl der Richtigen — eine Prüfung der Operationen, keine zweite IQ-Zahl.",
+        "note": "Eine Anmerkung zum Training",
+        "noteBody": "Ein Kapitel gilt nach wenigen Sekunden als gelesen, nur auf diesem Gerät. Hier wird nichts hochgeladen, und nichts ist eine Diagnose. Die Übung trainiert Operationen — Syntax, Invarianten, Querschnitte, Stimmführung, Perspektivenübernahme — nicht einen mythischen zweiten IQ-Wert.",
+        "glossTitle": "Drei Wörter, die der übrige Atlas verwendet",
+        "glossBody": "g ist der Generalfaktor: wer in einem breiten kognitiven Test gut abschneidet, schneidet tendenziell auch in anderen gut ab. Dieses Muster positiver Korrelationen ist die positive Mannigfaltigkeit. Fluide Fähigkeit (Gf) ist das Denken bei neuen Problemen. Kristalline Fähigkeit (Gc) ist bereits gelerntes Wissen. Ein Übungsergebnis ist keines davon.",
+        "sourcesTitle": "Quellen, die du öffnen kannst",
+        "library": "Bibliothek öffnen",
+        "tracks": "Übungspfade ansehen",
+        "privacy": "Datenschutz"
+      }
+    },
+    "es": {
+      "nav": {
+        "home": "Inicio",
+        "theory": "Teoría",
+        "practice": "Práctica",
+        "about": "Sobre el atlas"
+      },
+      "appearance": {
+        "light": "Claro",
+        "dark": "Oscuro",
+        "switchToLight": "Activar tema claro",
+        "switchToDark": "Activar tema oscuro",
+        "textSize": "Tamaño del texto",
+        "smaller": "Texto más pequeño",
+        "larger": "Texto más grande"
+      },
+      "gate": {
+        "kicker": "Mind Atlas",
+        "title": "Elige un idioma",
+        "lede": "El mismo mapa, los mismos ejercicios, los mismos tests. El resultado se queda en este dispositivo.",
+        "en": "English",
+        "hr": "Hrvatski",
+        "de": "Deutsch",
+        "es": "Español"
+      },
+      "home": {
+        "kicker": "Guía de campo",
+        "title": "La inteligencia no es un solo número.",
+        "lede": "Un mapa de cómo se trocea la mente — factor general, inteligencias múltiples, habilidad triárquica y capacidad emocional — y salas para entrenar cada operación.",
+        "start": "Empezar la teoría",
+        "continue": "Seguir leyendo",
+        "practice": "Abrir el menú de práctica",
+        "reading": "Lectura",
+        "ofAtlas": "del atlas",
+        "readingNote": "Este porcentaje son los capítulos abiertos en este dispositivo. No es una puntuación de capacidad.",
+        "trainEasy": "O empieza con los ejercicios fáciles de lenguaje",
+        "nine": "Nueve modalidades",
+        "nineDeck": "El conjunto de Gardner, incluido el candidato existencial que sigue marcando como provisional.",
+        "nineHint": "Abre cualquier inteligencia: operaciones, correlatos neurales y un problema trabajado.",
+        "theoryCard": "Quince capítulos: psicometría CHC, los nueve de Gardner, Sternberg, inteligencia emocional y la evidencia.",
+        "theoryEnter": "Entrar en la biblioteca",
+        "practiceCard": "Trece recorridos. Fácil, base y avanzado: treinta ejercicios y luego un test mezclado.",
+        "practiceEnter": "Ver los recorridos",
+        "three": "Tres mapas más",
+        "threeDeck": "CHC y g, la teoría triárquica de Sternberg, el modelo de habilidad de Mayer y Salovey."
+      },
+      "theory": {
+        "kicker": "Biblioteca",
+        "title": "Teoría",
+        "lede": "Lee en orden o salta. Cada capítulo se sostiene solo. Los ejemplos trabajados están al final de los capítulos de Gardner y de habilidad.",
+        "ofRead": "leídos",
+        "modality": "Modalidad",
+        "min": "min",
+        "all": "Todos los capítulos",
+        "neural": "Correlatos neurales",
+        "professions": "Dónde aparece",
+        "example": "Ejemplo trabajado",
+        "hideAnswer": "Ocultar la respuesta modelo",
+        "showAnswer": "Mostrar la respuesta modelo",
+        "practice": "Practicar esto",
+        "track": "Recorrido de práctica",
+        "openDrills": "Abrir ejercicios y tests",
+        "prev": "Anterior",
+        "next": "Siguiente",
+        "read": "Leído",
+        "unread": "No leído",
+        "onThisPage": "En esta página",
+        "contents": "Contenido"
+      },
+      "practice": {
+        "kicker": "Entrenamiento",
+        "title": "Práctica",
+        "lede": "Trece recorridos. Fácil, base y avanzado: treinta ejercicios en un orden fijo y luego un test de treinta preguntas que se baraja en cada intento. La puntuación es cuántas acertaste.",
+        "lens": "Estas salas siguen el mapa pedagógico — Gardner, Sternberg e IE como habilidad. CHC y g se quedan en Teoría. La práctica no es una segunda arquitectura de la mente.",
+        "bannerTitle": "Entrenar no es medir",
+        "bannerBody": "Una comprobación de las operaciones que acabas de practicar. No es g. No está baremado. Sin percentiles. No es un diagnóstico.",
+        "transfer": "Solo transferencia cercana: la misma operación, un caso vecino. No se ofrece un aumento duradero de g.",
+        "scoreNot": "Aciertos en este conjunto de ejercicios. No es una estimación de capacidad, ni MSCEIT ni STAT, ni un CI clínico.",
+        "startHere": "Empieza aquí",
+        "startHereBody": "Ejercicios fáciles de lenguaje. Cinco bastan para ver cómo funciona una sala. Los otros doce recorridos pueden esperar.",
+        "startHereHow": "Un recorrido es una sala. Los ejercicios van en orden fijo y te dicen al momento. El test se mezcla y cuenta solo al final: aciertos, no un CI.",
+        "startHereAction": "Abrir ejercicios fáciles de lenguaje",
+        "scoredAtEnd": "Nada se puntúa hasta el final.",
+        "pickFirst": "Elige una respuesta y luego comprueba.",
+        "ethics": "No es terapia ni ayuda en una crisis. Si necesitas a una persona, esta no es la sala adecuada.",
+        "candidate": "Candidata — no tiene la misma evidencia que el lenguaje o la lógica",
+        "talent": "Habilidad o talento, no una inteligencia aparte confirmada",
+        "overlap": "Se solapa más con la personalidad de lo que se separa de g",
+        "knowledge": "Sobre todo conocimiento aprendido, no un motor aparte",
+        "chc": "Bolsillo CHC",
+        "all": "Todos los recorridos",
+        "roomPractice": "Práctica",
+        "roomTest": "Test",
+        "drills": "ejercicios",
+        "questions": "preguntas",
+        "drillHint": "Orden fijo. Comentario después de cada comprobación.",
+        "testHint": "Se baraja en cada intento. Se puntúa solo al final. Puede aparecer un anuncio breve y luego las preguntas.",
+        "startDrills": "Empezar ejercicios",
+        "startTest": "Empezar el test",
+        "train": "Qué vas a entrenar",
+        "theory": "Capítulo de teoría",
+        "last": "Último",
+        "correct": "correctas",
+        "none": "Aún no hay puntuación",
+        "check": "Comprobar",
+        "lock": "Fijar respuesta",
+        "right": "Correcto",
+        "wrong": "Esta no",
+        "next": "Siguiente",
+        "score": "Ver puntuación",
+        "yours": "La tuya",
+        "answer": "Respuesta",
+        "incorrect": "Incorrecto",
+        "again": "Intentarlo de nuevo",
+        "back": "Volver al recorrido",
+        "answers": "Respuestas",
+        "ad": "Anuncio",
+        "adBody": "Una breve pausa patrocinada antes del test. Cierra el anuncio para continuar.",
+        "adSoft": "Un anuncio breve mantiene Mind Atlas gratis. El test empieza justo después.",
+        "continue": "Continuar al test",
+        "loadingAd": "Cargando anuncio…",
+        "openTheory": "Abrir el capítulo de teoría",
+        "questionsN": "preguntas"
+      },
+      "levels": {
+        "easy": "Fácil",
+        "foundation": "Base",
+        "advanced": "Avanzado"
+      },
+      "groups": {
+        "gardner": {
+          "title": "Inteligencias múltiples",
+          "deck": "Recorridos pedagógicos, no una arquitectura validada. Lo existencial sigue siendo un candidato."
+        },
+        "sternberg": {
+          "title": "Entrenamiento triárquico",
+          "deck": "Componentes analítico, creativo y práctico."
+        },
+        "emotional": {
+          "title": "Inteligencia emocional",
+          "deck": "Las cuatro ramas de Mayer–Salovey como un solo recorrido."
+        }
+      },
+      "notFound": {
+        "title": "Esta página no está en el mapa",
+        "body": "El capítulo o el recorrido de entrenamiento que buscas no existe.",
+        "home": "Volver al inicio"
+      },
+      "about": {
+        "kicker": "Colofón",
+        "title": "Sobre Mind Atlas",
+        "lede": "Una guía de campo sobre las teorías de la inteligencia, en inglés, croata, alemán o español. No es un test clínico de CI, ni un cuestionario de estilos de aprendizaje, ni la promesa de subir g en un fin de semana.",
+        "what": "Qué hay aquí",
+        "whatBody": "Quince capítulos de teoría sobre la jerarquía de Cattell–Horn–Carroll, las ocho inteligencias de Howard Gardner más el candidato existencial, el modelo triárquico de Robert Sternberg y la inteligencia emocional de cuatro ramas de Mayer y Salovey. El último capítulo es el ajuste de cuentas científico: la variedad positiva, g, y por qué un mapa educativo humano no es lo mismo que una arquitectura validada de la mente.",
+        "practiceBody": "Trece recorridos de práctica, cada uno con Fácil, Base y Avanzado. Treinta ejercicios en un orden fijo y luego un test de treinta preguntas que se baraja cada vez que lo abres. La puntuación es el número de aciertos: una comprobación de las operaciones, no un segundo número de CI.",
+        "note": "Una nota sobre el entrenamiento",
+        "noteBody": "Leer un capítulo lo marca como leído al cabo de unos segundos, solo en este dispositivo. Aquí no se sube nada, y nada es un diagnóstico. La práctica entrena operaciones — sintaxis, invariantes, secciones, conducción de voces, toma de perspectiva — no un segundo CI mítico.",
+        "glossTitle": "Tres palabras que usa el resto del atlas",
+        "glossBody": "g es el factor general: quien rinde bien en un test cognitivo amplio suele rendir bien en otros. Ese patrón de correlaciones positivas es la variedad positiva. La habilidad fluida (Gf) es el razonamiento ante problemas nuevos. La habilidad cristalizada (Gc) es el conocimiento que ya has aprendido. La puntuación de un ejercicio no es ninguna de estas cosas.",
+        "sourcesTitle": "Fuentes que puedes abrir",
+        "library": "Abrir la biblioteca",
+        "tracks": "Ver recorridos de práctica",
+        "privacy": "Política de privacidad"
+      }
+    }
+  },
+  "extra": {
+    "errors": {
+      "en": {
+        "title": "Something went wrong",
+        "body": "An unexpected error occurred. Try reloading the page."
+      },
+      "hr": {
+        "title": "Nešto je pošlo po zlu",
+        "body": "Dogodila se neočekivana pogreška. Pokušaj ponovno učitati stranicu."
+      },
+      "de": {
+        "title": "Etwas ist schiefgelaufen",
+        "body": "Es ist ein unerwarteter Fehler aufgetreten. Lade die Seite neu."
+      },
+      "es": {
+        "title": "Algo ha salido mal",
+        "body": "Se ha producido un error inesperado. Prueba a recargar la página."
+      }
+    },
+    "skip": {
+      "en": "Skip to content",
+      "hr": "Preskoči na sadržaj",
+      "de": "Zum Inhalt springen",
+      "es": "Saltar al contenido"
+    },
+    "privacy": {
+      "en": {
+        "kicker": "Legal",
+        "title": "Privacy Policy",
+        "updated": "Last updated 21 September 2026 · app.mindatlas.guide",
+        "intro": "Mind Atlas is an educational app about theories of intelligence. It is not a clinical test, not a diagnosis, and not a medical device.",
+        "device": "On your device",
+        "deviceBody": "Reading progress and practice scores stay on this device only. There is no account. We do not upload your answers or history to our servers. Clearing app data or uninstalling deletes that local record.",
+        "ads": "Advertising",
+        "adsBodyBefore": "A full-screen ad may appear before each test, served by Google AdMob. Google may collect advertising identifiers, IP address, device type, and ad interaction data. We do not sell personal information. See",
+        "adsLink": "Google’s privacy policy",
+        "children": "Children",
+        "childrenBody": "The app is written for a general adult audience and is not directed at children under 13.",
+        "contact": "Contact",
+        "aboutLink": "About Mind Atlas"
+      },
+      "hr": {
+        "kicker": "Pravno",
+        "title": "Politika privatnosti",
+        "updated": "Zadnja izmjena 21. rujna 2026. · app.mindatlas.guide",
+        "intro": "Mind Atlas je edukativna aplikacija o teorijama inteligencije. Nije klinički test, nije dijagnoza i nije medicinski proizvod.",
+        "device": "Na tvom uređaju",
+        "deviceBody": "Napredak u čitanju i rezultati vježbe ostaju samo na ovom uređaju. Nema računa. Tvoje odgovore i povijest ne šaljemo na naše poslužitelje. Brisanje podataka aplikacije ili deinstalacija briše taj lokalni zapis.",
+        "ads": "Oglasi",
+        "adsBodyBefore": "Prije svakog testa može se pojaviti oglas preko cijelog zaslona, koji poslužuje Google AdMob. Google može prikupljati oglašivačke identifikatore, IP-adresu, vrstu uređaja i podatke o interakciji s oglasom. Osobne podatke ne prodajemo. Vidi",
+        "adsLink": "Googlevu politiku privatnosti",
+        "children": "Djeca",
+        "childrenBody": "Aplikacija je pisana za opću odraslu publiku i nije namijenjena djeci mlađoj od 13 godina.",
+        "contact": "Kontakt",
+        "aboutLink": "O Mind Atlasu"
+      },
+      "de": {
+        "kicker": "Rechtliches",
+        "title": "Datenschutzerklärung",
+        "updated": "Zuletzt aktualisiert am 21. September 2026 · app.mindatlas.guide",
+        "intro": "Mind Atlas ist eine Bildungs-App über Theorien der Intelligenz. Sie ist kein klinischer Test, keine Diagnose und kein Medizinprodukt.",
+        "device": "Auf deinem Gerät",
+        "deviceBody": "Lesefortschritt und Übungsergebnisse bleiben nur auf diesem Gerät. Es gibt kein Konto. Wir laden deine Antworten und deinen Verlauf nicht auf unsere Server hoch. Das Löschen der App-Daten oder die Deinstallation entfernt diesen lokalen Datensatz.",
+        "ads": "Werbung",
+        "adsBodyBefore": "Vor jedem Test kann eine vollflächige Anzeige erscheinen, ausgeliefert von Google AdMob. Google kann Werbekennungen, IP-Adresse, Gerätetyp und Interaktionsdaten zur Anzeige erfassen. Wir verkaufen keine personenbezogenen Daten. Siehe",
+        "adsLink": "Googles Datenschutzerklärung",
+        "children": "Kinder",
+        "childrenBody": "Die App richtet sich an ein allgemeines erwachsenes Publikum und nicht an Kinder unter 13 Jahren.",
+        "contact": "Kontakt",
+        "aboutLink": "Über Mind Atlas"
+      },
+      "es": {
+        "kicker": "Legal",
+        "title": "Política de privacidad",
+        "updated": "Última actualización: 21 de septiembre de 2026 · app.mindatlas.guide",
+        "intro": "Mind Atlas es una aplicación educativa sobre teorías de la inteligencia. No es un test clínico, ni un diagnóstico, ni un producto sanitario.",
+        "device": "En tu dispositivo",
+        "deviceBody": "El progreso de lectura y las puntuaciones de práctica se quedan solo en este dispositivo. No hay cuenta. No subimos tus respuestas ni tu historial a nuestros servidores. Borrar los datos de la app o desinstalarla elimina ese registro local.",
+        "ads": "Publicidad",
+        "adsBodyBefore": "Antes de cada test puede aparecer un anuncio a pantalla completa, servido por Google AdMob. Google puede recopilar identificadores publicitarios, dirección IP, tipo de dispositivo y datos de interacción con el anuncio. No vendemos información personal. Consulta",
+        "adsLink": "la política de privacidad de Google",
+        "children": "Menores",
+        "childrenBody": "La aplicación está escrita para un público adulto general y no está dirigida a menores de 13 años.",
+        "contact": "Contacto",
+        "aboutLink": "Sobre Mind Atlas"
+      }
+    }
+  },
+  "tracks": {
+    "linguistic": {
+      "en": {
+        "title": "Linguistic drills",
+        "tagline": "Ambiguity, compression, and argument."
+      },
+      "hr": {
+        "title": "Jezične vježbe",
+        "tagline": "Dvoznačnost, sažimanje i argument."
+      },
+      "de": {
+        "title": "Sprachliche Übungen",
+        "tagline": "Mehrdeutigkeit, Verdichtung und Argument."
+      },
+      "es": {
+        "title": "Ejercicios lingüísticos",
+        "tagline": "Ambigüedad, condensación y argumento."
+      }
+    },
+    "logical-mathematical": {
+      "en": {
+        "title": "Logical-mathematical drills",
+        "tagline": "Invariants first, arithmetic second."
+      },
+      "hr": {
+        "title": "Logičko-matematičke vježbe",
+        "tagline": "Prvo invarijanta, onda račun."
+      },
+      "de": {
+        "title": "Logisch-mathematische Übungen",
+        "tagline": "Zuerst die Invariante, dann die Rechnung."
+      },
+      "es": {
+        "title": "Ejercicios lógico-matemáticos",
+        "tagline": "Primero la invariante, después la cuenta."
+      }
+    },
+    "spatial": {
+      "en": {
+        "title": "Visual-spatial drills",
+        "tagline": "Rotate, cut, unfold, navigate."
+      },
+      "hr": {
+        "title": "Vidno-prostorne vježbe",
+        "tagline": "Rotiraj, reži, rasklopi, navigiraj."
+      },
+      "de": {
+        "title": "Visuell-räumliche Übungen",
+        "tagline": "Rotieren, schneiden, auffalten, navigieren."
+      },
+      "es": {
+        "title": "Ejercicios visoespaciales",
+        "tagline": "Rota, corta, despliega, navega."
+      }
+    },
+    "bodily-kinesthetic": {
+      "en": {
+        "title": "Bodily-kinesthetic drills",
+        "tagline": "Name the compensation. Then practice it."
+      },
+      "hr": {
+        "title": "Tjelesno-kinestetičke vježbe",
+        "tagline": "Imenuj kompenzaciju. Onda je vježbaj."
+      },
+      "de": {
+        "title": "Körperlich-kinästhetische Übungen",
+        "tagline": "Benenne die Kompensation. Dann übe sie."
+      },
+      "es": {
+        "title": "Ejercicios corporal-kinestésicos",
+        "tagline": "Nombra la compensación. Luego practícala."
+      }
+    },
+    "musical": {
+      "en": {
+        "title": "Musical drills",
+        "tagline": "Hear the structure. Then rewrite the inner voices."
+      },
+      "hr": {
+        "title": "Glazbene vježbe",
+        "tagline": "Čuj strukturu. Onda prepiši unutarnje glasove."
+      },
+      "de": {
+        "title": "Musikalische Übungen",
+        "tagline": "Hör die Struktur. Dann schreibe die Innenstimmen um."
+      },
+      "es": {
+        "title": "Ejercicios musicales",
+        "tagline": "Oye la estructura. Luego reescribe las voces internas."
+      }
+    },
+    "interpersonal": {
+      "en": {
+        "title": "Interpersonal drills",
+        "tagline": "The next sentence, not the nicer feeling."
+      },
+      "hr": {
+        "title": "Interpersonalne vježbe",
+        "tagline": "Sljedeća rečenica, ne ljepši osjećaj."
+      },
+      "de": {
+        "title": "Interpersonelle Übungen",
+        "tagline": "Der nächste Satz, nicht das netttere Gefühl."
+      },
+      "es": {
+        "title": "Ejercicios interpersonales",
+        "tagline": "La siguiente frase, no la sensación más amable."
+      }
+    },
+    "intrapersonal": {
+      "en": {
+        "title": "Intrapersonal drills",
+        "tagline": "A protocol for the moment the body votes against the evidence."
+      },
+      "hr": {
+        "title": "Intrapersonalne vježbe",
+        "tagline": "Protokol za trenutak kad tijelo glasa protiv dokaza."
+      },
+      "de": {
+        "title": "Intrapersonelle Übungen",
+        "tagline": "Ein Protokoll für den Moment, in dem der Körper gegen die Belege stimmt."
+      },
+      "es": {
+        "title": "Ejercicios intrapersonales",
+        "tagline": "Un protocolo para el momento en que el cuerpo vota contra la evidencia."
+      }
+    },
+    "naturalistic": {
+      "en": {
+        "title": "Naturalistic drills",
+        "tagline": "Look-alikes, diagnostic traits, the evolutionary why."
+      },
+      "hr": {
+        "title": "Naturalističke vježbe",
+        "tagline": "Dvojnici, dijagnostička svojstva, evolucijsko zašto."
+      },
+      "de": {
+        "title": "Naturalistische Übungen",
+        "tagline": "Doppelgänger, diagnostische Merkmale, das evolutionäre Warum."
+      },
+      "es": {
+        "title": "Ejercicios naturalistas",
+        "tagline": "Dobles, rasgos diagnósticos, el porqué evolutivo."
+      }
+    },
+    "existential": {
+      "en": {
+        "title": "Existential drills",
+        "tagline": "A stance, not a slogan."
+      },
+      "hr": {
+        "title": "Egzistencijalne vježbe",
+        "tagline": "Stav, ne slogan."
+      },
+      "de": {
+        "title": "Existenzielle Übungen",
+        "tagline": "Eine Haltung, kein Slogan."
+      },
+      "es": {
+        "title": "Ejercicios existenciales",
+        "tagline": "Una postura, no un eslogan."
+      }
+    },
+    "sternberg-analytic": {
+      "en": {
+        "title": "Analytic intelligence",
+        "tagline": "Evaluate, compare, find the cheaper loss."
+      },
+      "hr": {
+        "title": "Analitička inteligencija",
+        "tagline": "Procijeni, usporedi, nađi jeftiniji gubitak."
+      },
+      "de": {
+        "title": "Analytische Intelligenz",
+        "tagline": "Bewerten, vergleichen, den günstigeren Verlust finden."
+      },
+      "es": {
+        "title": "Inteligencia analítica",
+        "tagline": "Evalúa, compara, encuentra la pérdida más barata."
+      }
+    },
+    "sternberg-creative": {
+      "en": {
+        "title": "Creative intelligence",
+        "tagline": "A working draft for a problem that shouldn’t have one."
+      },
+      "hr": {
+        "title": "Kreativna inteligencija",
+        "tagline": "Radni nacrt za problem koji ga ne bi smio imati."
+      },
+      "de": {
+        "title": "Kreative Intelligenz",
+        "tagline": "Ein Arbeitsentwurf für ein Problem, das keinen haben sollte."
+      },
+      "es": {
+        "title": "Inteligencia creativa",
+        "tagline": "Un borrador de trabajo para un problema que no debería tenerlo."
+      }
+    },
+    "sternberg-practical": {
+      "en": {
+        "title": "Practical intelligence",
+        "tagline": "Tacit knowledge. The unofficial physics of the workplace."
+      },
+      "hr": {
+        "title": "Praktična inteligencija",
+        "tagline": "Prešutno znanje. Neslužbena fizika radnog mjesta."
+      },
+      "de": {
+        "title": "Praktische Intelligenz",
+        "tagline": "Stillschweigendes Wissen. Die inoffizielle Physik des Arbeitsplatzes."
+      },
+      "es": {
+        "title": "Inteligencia práctica",
+        "tagline": "Conocimiento tácito. La física no oficial del lugar de trabajo."
+      }
+    },
+    "emotional": {
+      "en": {
+        "title": "Emotional intelligence",
+        "tagline": "Perceive, use, understand, manage — in that order."
+      },
+      "hr": {
+        "title": "Emocionalna inteligencija",
+        "tagline": "Opažaj, koristi, razumij, upravljaj — tim redom."
+      },
+      "de": {
+        "title": "Emotionale Intelligenz",
+        "tagline": "Wahrnehmen, nutzen, verstehen, steuern — in dieser Reihenfolge."
+      },
+      "es": {
+        "title": "Inteligencia emocional",
+        "tagline": "Percibe, usa, comprende, gestiona — en ese orden."
+      }
+    }
+  },
+  "chc": {
+    "linguistic": {
+      "en": "Gc — words, reading, listening.",
+      "hr": "Gc — riječi, čitanje, slušanje.",
+      "de": "Gc — Wörter, Lesen, Hören.",
+      "es": "Gc — palabras, lectura, escucha."
+    },
+    "logical-mathematical": {
+      "en": "Gf — induction and quantitative reasoning.",
+      "hr": "Gf — indukcija i kvantitativno zaključivanje.",
+      "de": "Gf — Induktion und quantitatives Denken.",
+      "es": "Gf — inducción y razonamiento cuantitativo."
+    },
+    "spatial": {
+      "en": "Gv — visualization and spatial relations.",
+      "hr": "Gv — vizualizacija i prostorni odnosi.",
+      "de": "Gv — Visualisierung und räumliche Beziehungen.",
+      "es": "Gv — visualización y relaciones espaciales."
+    },
+    "bodily-kinesthetic": {
+      "en": "Psychomotor skill. Not a CHC broad ability.",
+      "hr": "Psihomotorna vještina. Nije široka CHC sposobnost.",
+      "de": "Psychomotorische Fertigkeit. Keine breite CHC-Fähigkeit.",
+      "es": "Habilidad psicomotora. No es una aptitud amplia CHC."
+    },
+    "musical": {
+      "en": "Auditory discrimination. Not a validated broad factor.",
+      "hr": "Slušno razlikovanje. Nije potvrđen široki faktor.",
+      "de": "Auditive Unterscheidung. Kein validierter breiter Faktor.",
+      "es": "Discriminación auditiva. No es un factor amplio validado."
+    },
+    "interpersonal": {
+      "en": "Emotion perception plus social knowledge. Not a separate g.",
+      "hr": "Opažanje emocija plus socijalno znanje. Nije zaseban g.",
+      "de": "Wahrnehmung von Emotionen plus soziales Wissen. Kein eigenes g.",
+      "es": "Percepción de emociones más conocimiento social. No es un g aparte."
+    },
+    "intrapersonal": {
+      "en": "Self-knowledge. Overlaps personality more than ability.",
+      "hr": "Samopoznavanje. Više se preklapa s osobnošću nego sa sposobnošću.",
+      "de": "Selbstkenntnis. Überlappt stärker mit der Persönlichkeit als mit Fähigkeit.",
+      "es": "Autoconocimiento. Se solapa más con la personalidad que con la habilidad."
+    },
+    "naturalistic": {
+      "en": "Gc — specialized knowledge of the natural world.",
+      "hr": "Gc — specijalizirano znanje o prirodi.",
+      "de": "Gc — spezialisiertes Wissen über die natürliche Welt.",
+      "es": "Gc — conocimiento especializado del mundo natural."
+    },
+    "existential": {
+      "en": "No CHC stratum. Gardner still marks it provisional.",
+      "hr": "Nema CHC sloja. Gardner ga i dalje drži privremenim.",
+      "de": "Keine CHC-Schicht. Gardner kennzeichnet sie weiterhin als vorläufig.",
+      "es": "Sin estrato CHC. Gardner la sigue marcando como provisional."
+    },
+    "sternberg-analytic": {
+      "en": "Closest to Gf/Gc: compare, judge, find the cheaper error.",
+      "hr": "Najbliže Gf/Gc: usporedi, prosudi, nađi jeftiniju pogrešku.",
+      "de": "Am nächsten bei Gf/Gc: vergleichen, urteilen, den günstigeren Fehler finden.",
+      "es": "Lo más cercano a Gf/Gc: compara, juzga, encuentra el error más barato."
+    },
+    "sternberg-creative": {
+      "en": "Idea production under constraints. Not a CHC factor.",
+      "hr": "Proizvodnja ideja pod ograničenjima. Nije CHC faktor.",
+      "de": "Ideenproduktion unter Einschränkungen. Kein CHC-Faktor.",
+      "es": "Producción de ideas bajo restricciones. No es un factor CHC."
+    },
+    "sternberg-practical": {
+      "en": "Tacit know-how. Not g, and not a normed scale.",
+      "hr": "Prešutno znanje. Nije g i nije normirana ljestvica.",
+      "de": "Stillschweigendes Können. Nicht g und keine normierte Skala.",
+      "es": "Saber hacer tácito. No es g ni una escala baremada."
+    },
+    "emotional": {
+      "en": "Ability EI: perceive, use, understand, manage. Not a rival IQ.",
+      "hr": "EI kao sposobnost: opažaj, koristi, razumij, upravljaj. Nije suparnički IQ.",
+      "de": "EI als Fähigkeit: wahrnehmen, nutzen, verstehen, steuern. Kein rivalisierender IQ.",
+      "es": "IE como habilidad: percibe, usa, comprende, gestiona. No es un CI rival."
+    }
+  },
+  "hr_fixes": [
+    [
+      "home.lede",
+      "Karta toga kako se um reže",
+      "Karta toga kako se um rasčlanjuje — (kalikiran glagol rezati)"
+    ],
+    [
+      "home.readingNote",
+      "Postotak su poglavlja otvorena na ovom uređaju.",
+      "Ovaj postotak pokazuje koliko je poglavlja otvoreno na ovom uređaju."
+    ],
+    [
+      "theory.lede",
+      "stoji samo; Gardnerovih i poglavlja",
+      "stoji za sebe; Gardnerovih poglavlja i poglavlja o sposobnostima"
+    ],
+    [
+      "theory.showAnswer/hideAnswer",
+      "uzorni odgovor",
+      "primjerni odgovor"
+    ],
+    [
+      "practice.bannerBody",
+      "vježbao",
+      "vježbao ili vježbala"
+    ],
+    [
+      "practice.scoreNot",
+      "Broj točnih na ovom skupu.",
+      "Broj točnih odgovora na ovom skupu vježbi."
+    ],
+    [
+      "practice.transfer",
+      "nije u ponudi",
+      "ovdje nije obećan"
+    ],
+    [
+      "practice.testHint",
+      "Jednom može proći kratak oglas",
+      "Jednom se može pojaviti kratak oglas"
+    ],
+    [
+      "practice.chc",
+      "CHC džep",
+      "CHC sažetak"
+    ],
+    [
+      "practice.knowledge",
+      "zaseban motor",
+      "zaseban mehanizam"
+    ],
+    [
+      "practice.openTheory",
+      "Otvori poglavlje",
+      "Otvori poglavlje teorije"
+    ],
+    [
+      "practice.ethics",
+      "Kad treba čovjek, ovo je kriva soba.",
+      "Kad ti treba čovjek, ovo nije prava soba."
+    ],
+    [
+      "practice.wrong",
+      "Nije to",
+      "Ovo nije to"
+    ],
+    [
+      "groups.sternberg.deck",
+      "sastavnica (jd.)",
+      "sastavnice (mn.)"
+    ],
+    [
+      "about.glossTitle",
+      "rabi",
+      "koristi"
+    ],
+    [
+      "about.noteBody",
+      "Čitanje poglavlja označava se pročitanim",
+      "Poglavlje se nakon nekoliko sekundi označi kao pročitano"
+    ],
+    [
+      "about.glossBody",
+      "koje si već naučio",
+      "koje si već naučio ili naučila"
+    ],
+    [
+      "about.lede",
+      "na engleskom ili hrvatskom",
+      "na engleskom, hrvatskom, njemačkom ili španjolskom"
+    ]
+  ]
+}

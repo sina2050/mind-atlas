@@ -1,0 +1,1802 @@
+{
+  "ie-d1": {
+    "p": "Interocepcija jest:",
+    "c": [
+      "Signal iznutra tijela — srce, utroba, dah — još ne činjenica o svijetu",
+      "Dokaz da je tržište u krivu",
+      "Naredba koju moraš poslušati",
+      "Vrsta pamćenja lica"
+    ],
+    "e": "Imenuj utrobu. Izvještava tijelo, ne imovinu."
+  },
+  "ie-d2": {
+    "p": "Osjećaj izvjesnosti jest:",
+    "c": [
+      "Dokaz",
+      "Tjelesno i kognitivno stanje — ne svojstvo svijeta",
+      "Pravni nalaz",
+      "Razlog da se dokaz preskoči"
+    ],
+    "e": "Izvjesnost je unutarnje vrijeme. Istina je podudaranje sa svijetom."
+  },
+  "ie-d3": {
+    "p": "Nepovratni trošak imenuje:",
+    "c": [
+      "Naknadu koju još možeš izbjeći",
+      "Sutrašnji poziv za doplatu marže",
+      "Vrijeme ili novac već potrošen koji se neće vratiti",
+      "Porez na sljedeću ideju"
+    ],
+    "e": "Prošlo je prošlo. Prošli izdatak nije razlog da ostaneš."
+  },
+  "ie-d4": {
+    "p": "Zaustavljanje gubitka korisno je samo ako je:",
+    "c": [
+      "Napisano nakon udarca, kao nekrolog",
+      "Pomaknuto kad god osjetiš nadu",
+      "Izmišljeno u panici",
+      "Napisano prije gubitka, dok je glava još hladna"
+    ],
+    "e": "Nakon udarca „pravilo” je priča. Obveži buduće ja unaprijed."
+  },
+  "ie-d5": {
+    "p": "Tijelo glasa protiv dokaza znači:",
+    "c": [
+      "Utroba je glasna dok činjenice pokazuju drugamo",
+      "Tijelo je uvijek bolji skup podataka",
+      "Dokaz nikad nije tjelesan",
+      "Osjećaje treba zabraniti"
+    ],
+    "e": "Taj glas uzmi kao unutarnje vrijeme. Pročitaj činjenice. Onda biraj."
+  },
+  "ie-d6": {
+    "p": "Otvarati samo bilješke koje bi spasile pokvareni model jest:",
+    "c": [
+      "Znanstvena vrlina",
+      "Pristranost potvrđivanja",
+      "Slučajni uzorak",
+      "Prirodni zakon"
+    ],
+    "e": "Potraga ima motiv. Motiv je utjeha, ne istina."
+  },
+  "ie-d7": {
+    "p": "Odbiti realizirati gubitak jer realizacija „čini ga stvarnim” jest:",
+    "c": [
+      "Ažuriranje karte",
+      "San",
+      "Averzija prema gubitku koja knjiženje tretira kao štetu",
+      "Pokloniti imovinu"
+    ],
+    "e": "Šteta se već dogodila. Knjiženje nije drugi tržišni događaj."
+  },
+  "ie-d8": {
+    "p": "Izgovoriti ime pristranosti u živoj odluci korisno je jer:",
+    "c": [
+      "Imena brišu pristranost",
+      "Zabavlja kolegu",
+      "Dokazuje da si nepristran",
+      "Imenovani pokretač može se provjeriti umjesto da ga se posluša"
+    ],
+    "e": "Neimenovan, pokretač vodi potragu. Imenovan, još je jedan predmet."
+  },
+  "ie-d9": {
+    "p": "Protokol počni ovako:",
+    "c": [
+      "Imenovati tjelesno stanje a da ga ne uzmeš kao smjernicu",
+      "Staviti novu okladu",
+      "Nazvati novinara",
+      "U šutnji obrisati model"
+    ],
+    "e": "Prvo oznaka. Drugo pristranost. Treće kontrafaktual."
+  },
+  "ie-d10": {
+    "p": "Pitanje koje skida prošli izdatak jest:",
+    "c": [
+      "Što će javnost reći?",
+      "Da danas držim nulu ovoga, bih li kupio?",
+      "Što moj suparnik želi?",
+      "Koliko sam mjeseci već potrošio?"
+    ],
+    "e": "Nulta pozicija, iste činjenice. Ako ne bi ušao, nemoj ostati."
+  },
+  "ie-d11": {
+    "p": "U ovom atlasu posao prednjeg cingularnog korteksa najbliži je:",
+    "c": [
+      "Pomicanju lijevog nožnog prsta",
+      "Pohranjivanju lica pasa",
+      "Označavanju sukoba i pogreške",
+      "Slikanju zalazaka"
+    ],
+    "e": "ACC označava „ovo se ne slaže”. Oznaka nije presuda."
+  },
+  "ie-d12": {
+    "p": "Posao inzule u poglavlju jest mapirati:",
+    "c": [
+      "Daleke galaksije",
+      "Francusku gramatiku",
+      "Veličinu stopala",
+      "Unutarnje tjelesno stanje"
+    ],
+    "e": "Srce, utroba, dah. To je interocepcija."
+  },
+  "ie-d13": {
+    "p": "Ventromedijalni prefrontalni korteks navodi se ovdje zbog:",
+    "c": [
+      "Toga kako se ja vrednuje i kako se izbori važu naspram tog ja",
+      "Samo boje mrežnice",
+      "Tetiva zapešća",
+      "Sažimanja datoteka"
+    ],
+    "e": "Testovi ovdje mogu preživjeti dok stvarni životni izbor ne."
+  },
+  "ie-d14": {
+    "p": "Razmak metacognicije jest:",
+    "c": [
+      "Razmišljati glasnije",
+      "Primijetiti misao a da je ne uzmeš kao naredbu",
+      "Nikad ne razmišljati",
+      "Samo sjediti mirno"
+    ],
+    "e": "Vještina sjedi između misli i čina."
+  },
+  "ie-d15": {
+    "p": "Kad je obraz u riziku, pažnja teži:",
+    "c": [
+      "Služiti najboljem dostupnom modelu",
+      "Uzorkovati nasumce",
+      "Spasiti ja radije nego kartu",
+      "Spavati"
+    ],
+    "e": "Utroba je stvarna. Štititi obraz krivi je cilj za knjigu."
+  },
+  "ie-d16": {
+    "p": "Kognitivna disonanca često preferira:",
+    "c": [
+      "Ažuriranje uvjerenja",
+      "Bolju kartu",
+      "Drijemež kao takav",
+      "Promjenu priče o dokazu radije nego uvjerenja"
+    ],
+    "e": "Jeftinija bol je priča. Protokol nameće ažuriranje."
+  },
+  "ie-d17": {
+    "p": "Vrijednost, kako se ovdje rabi, jest:",
+    "c": [
+      "Ograničenje koje držiš na dan kad boli",
+      "Raspoloženje",
+      "Font",
+      "Sklonost koja nikad ne košta"
+    ],
+    "e": "Nema cijene, nema vrijednosti. To je ukus s moralnim imenom."
+  },
+  "ie-d18": {
+    "p": "Žar je loš sat za:",
+    "c": [
+      "Izvršiti pravilo napisano jučer",
+      "Izmisliti kodeks po kojem ćeš živjeti",
+      "Imenovati tjelesno stanje",
+      "Napisati obdukciju poslije"
+    ],
+    "e": "Integritet se ne sastavlja na 180 otkucaja. Unaprijed ga učitaj."
+  },
+  "ie-d19": {
+    "p": "Tečnost („čini se istinitim”) treba zabilježiti kao:",
+    "c": [
+      "Činjenicu o svijetu",
+      "Statistički test",
+      "Stanje koje se može prilijepiti na lažnu kartu",
+      "Zamjenu za model"
+    ],
+    "e": "Činiti se istinitim i biti istinito može se razići. Ne stapaj ih."
+  },
+  "ie-d20": {
+    "p": "Kad se pozicija zatvori, ipak napiši:",
+    "c": [
+      "Ništa",
+      "Hvalisanje",
+      "Trenutni obrat",
+      "Obdukciju slijepe točke za sljedeće ja"
+    ],
+    "e": "Bol bez bilješke samo je bol. Bilješka je vještina."
+  },
+  "ie-d21": {
+    "p": "Afektivno razlikovanje jest:",
+    "c": [
+      "Razlikovati jedno unutarnje stanje od drugoga umjesto sve zvati „loše”",
+      "Nikad ne osjećati",
+      "Kviz osobnosti",
+      "Izbor fonta"
+    ],
+    "e": "Tjeskoba, sram, ljutnja i glad različiti su glasovi. Imenuj onaj koji imaš."
+  },
+  "ie-d22": {
+    "p": "Samoregulacija ovdje znači:",
+    "c": [
+      "Potisnuti svaki signal",
+      "Držati unutarnje vrijeme dovoljno dugo da se djeluje po napisanom pravilu",
+      "Čekati bolju osobnost",
+      "Više govoriti"
+    ],
+    "e": "Ne obamrlost. Odgodi dok ne bira pravilo, ne val."
+  },
+  "ie-d23": {
+    "p": "Pre-mortem se piše:",
+    "c": [
+      "Nakon neuspjeha, kao povijest",
+      "Samo od liječnika",
+      "Prije, zamišljajući kako će plan biti propao",
+      "Nikad; zabranjen je"
+    ],
+    "e": "Jedno obvezuje budućnost. Obdukcija ga zatim uči."
+  },
+  "ie-d24": {
+    "p": "Uvježbavanje večerašnjeg objašnjenja dok je pozicija još otvorena obično je:",
+    "c": [
+      "Prognoza novčanog toka",
+      "Čist rad na modelu",
+      "Pravna obveza",
+      "Rad na obrazu — znak da ego vozi"
+    ],
+    "e": "Publika u stolici znači da model nije."
+  },
+  "ie-d25": {
+    "p": "Odrasla zamjena za lov na grafove koji potvrđuju jest:",
+    "c": [
+      "Popis onoga što bi ubilo tezu — pa potražiti to",
+      "Skupljati još istih prijateljskih grafova",
+      "Tražiti od prijatelja da se složi",
+      "Uzeti dulji odmor od podataka"
+    ],
+    "e": "Opovrgavanje je lov u suprotnom smjeru."
+  },
+  "ie-d26": {
+    "p": "„Samo ću provjeriti još jedan izvor” upozorenje je kad:",
+    "c": [
+      "Tek si počeo",
+      "Unaprijed zapisano pravilo zaustavljanja već je ispunjeno",
+      "Gledanje nema motiv",
+      "Sat još nije krenuo"
+    ],
+    "e": "Ispunjeno pravilo plus još pregledavanja utjeha je, ne marljivost."
+  },
+  "ie-d27": {
+    "p": "Traktirati mučninu kao prognozu tržišta promašuje:",
+    "c": [
+      "Slovkati",
+      "Sjediti",
+      "Odvojiti interocepciju od dokaza",
+      "Disati"
+    ],
+    "e": "Utroba izvještava utrobu. Prijava izvještava pravilo. Ne stapaj ih."
+  },
+  "ie-d28": {
+    "p": "Poanta pisanja zaustave na hladno jest da:",
+    "c": [
+      "Regulatori traže poeziju",
+      "Fleksibilnost je uvijek bolja",
+      "Učitelji vole papir",
+      "U zaljubljenosti u tezu pomaknut ćeš zaustavu"
+    ],
+    "e": "Ti u žaru nisi pouzdan časnik. Na hladno još možeš obvezati."
+  },
+  "ie-d29": {
+    "p": "Čista unutarnja oznaka zvuči ovako:",
+    "c": [
+      "Žar u prsima, stisnuta utroba: prijetnja egu, ne novi skup podataka",
+      "Tržište je glupo",
+      "Genij sam",
+      "Platit će"
+    ],
+    "e": "Tijelo, pokretač, odbijanje: to je oznaka, ne prognoza."
+  },
+  "ie-d30": {
+    "p": "Držati tezu koju je javno pravilo već ubilo jest:",
+    "c": [
+      "Znanost to traži",
+      "Odluka platiti osjećaj novcem",
+      "Isto što i početi novu tezu",
+      "Hrabrost bez cijene"
+    ],
+    "e": "Imenuj kupnju. Mrtva priča je osjećaj s cijenom."
+  },
+  "ie-t1": {
+    "p": "Koja je rečenica interoceptivni izvještaj, ne tvrdnja o svijetu?",
+    "c": [
+      "Puls gore, čeljust stisnuta",
+      "Regulacija je nevažeća",
+      "Cijena se mora vratiti",
+      "Prijava je bila glasina"
+    ],
+    "e": "Srce i čeljust su tijelo. Valjanost i cijena su svijet."
+  },
+  "ie-t2": {
+    "p": "Koji potez misao tretira kao naredbu?",
+    "c": [
+      "Primijetiti „traži blogove” i pričekati",
+      "Zatvoriti datoteku jer je nagon stigao",
+      "Zapisati nagon",
+      "Imenovati nagon kao nagon"
+    ],
+    "e": "Hitnost nije autoritet. Primijetiti još nije djelovati."
+  },
+  "ie-t3": {
+    "p": "Koji je izdatak nepovratan?",
+    "c": [
+      "Najam sljedećeg mjeseca koji još možeš izbjeći",
+      "Naknada na koju još nisi pristao",
+      "Godina već potrošena na tezu",
+      "Sutrašnji mogući gubitak"
+    ],
+    "e": "Potrošeno vrijeme ne vraća se. Nije razlog da se doda godina."
+  },
+  "ie-t4": {
+    "p": "Kad zaustavljanje gubitka vrijedi kao pravilo, a ne kao nekrolog?",
+    "c": [
+      "U noći sloma",
+      "Kad se nada vrati",
+      "U panici",
+      "Na ulazu, dok je glava još hladna"
+    ],
+    "e": "Prvo papir, pa privrženost. Obrni taj red i imaš priču."
+  },
+  "ie-t5": {
+    "p": "Činjenice kažu izlaz; želudac kaže ostani. Prvo:",
+    "c": [
+      "Imenovati želudac a da ga ne poslušaš",
+      "Poslušati želudac",
+      "Prosječiti želudac i činjenice",
+      "Čekati dok želudac ne utihne"
+    ],
+    "e": "Oznaka, pa pristranost, pa hladno pravilo. Ne pregovor s utrobom."
+  },
+  "ie-t6": {
+    "p": "Nakon loma čitati samo blogove koji su i dalje prijateljski jest:",
+    "c": [
+      "Slučajni uzorak",
+      "Pristranost potvrđivanja",
+      "Opovrgavanje",
+      "Zaustavljanje gubitka"
+    ],
+    "e": "Samo prijateljsko je sedativ s bibliografijom."
+  },
+  "ie-t7": {
+    "p": "„Ako prodam, gubitak postaje stvaran” imenuje:",
+    "c": [
+      "Ažuriranje",
+      "Odmor",
+      "Averziju prema gubitku",
+      "Zakon cijena"
+    ],
+    "e": "Gubitak je već stvaran. Prodaja je priznanje, ne stvaranje."
+  },
+  "ie-t8": {
+    "p": "Zašto izgovoriti ime pristranosti prije sljedećeg klika?",
+    "c": [
+      "Ime je poništava",
+      "Otmeno je",
+      "Dokazuje čistoću",
+      "Da pokretač bude predmet koji možeš odbiti"
+    ],
+    "e": "Bezimenski pokretač vodi tebe. Imenovani može izgubiti spor."
+  },
+  "ie-t9": {
+    "p": "Što je prvi korak protokola?",
+    "c": [
+      "Označiti utrobu a da joj ne daš status smjernice",
+      "Kladiti se veće",
+      "Nazvati tisak",
+      "Obrisati model"
+    ],
+    "e": "Prvo unutarnje vrijeme. Onda pristranost. Onda hladni test."
+  },
+  "ie-t10": {
+    "p": "Koje pitanje skida nepovratni trošak sa stolice?",
+    "c": [
+      "Koliko sam dugo potrošio?",
+      "Bih li ovo danas kupio s praznom zalihom?",
+      "Tko gleda?",
+      "Što sam obećao prošlog tromjesečja?"
+    ],
+    "e": "Prazna zaliha, iste činjenice. Ostani samo ako bi ušao."
+  },
+  "ie-t11": {
+    "p": "Sukob koji označi cingularni korteks treba te natjerati da:",
+    "c": [
+      "Govoriš glasnije",
+      "Zatvoriš datoteku zauvijek",
+      "Pregledaš nesklad prije nego što djeluješ",
+      "Udvostručiš okladu"
+    ],
+    "e": "Oznaka sukoba je stanka, ne strana."
+  },
+  "ie-t12": {
+    "p": "Aktivnost inzule u ovom poglavlju čita se kao:",
+    "c": [
+      "Sudska presuda",
+      "Cijena",
+      "Dokaz karte",
+      "Karta tijela"
+    ],
+    "e": "Inzula izvještava utrobu. Ne rješava prijavu."
+  },
+  "ie-t13": {
+    "p": "Gardnerov primjer vmPFK ovdje je da pokaže:",
+    "c": [
+      "Vrednovanje sebe može pasti dok testovi rasuđivanja i dalje prolaze",
+      "Vid boja je cijelo ja",
+      "Brzina hoda je izbor",
+      "Algoritmi sažimanja odlučuju"
+    ],
+    "e": "Testovi čitavi, životni izbor razoren: sustav ja nije IQ."
+  },
+  "ie-t14": {
+    "p": "Što je metacognicija, a ne poslušnost?",
+    "c": [
+      "Djelovati jer je misao stigla",
+      "Pregledati „udvostruči” a da to ne uzmeš kao naredbu",
+      "Nikad nemati misli",
+      "Samo promijeniti držanje"
+    ],
+    "e": "Pregled bez izvršenja razmak je u kojem vještina živi."
+  },
+  "ie-t15": {
+    "p": "Prijetnja egu sljedeću potragu cilja u:",
+    "c": [
+      "Najbolji model",
+      "Nasumičnu stranicu",
+      "Spašavanje obraza",
+      "San"
+    ],
+    "e": "Obraz je krivi maksimand za imovinu."
+  },
+  "ie-t16": {
+    "p": "Pod disonancom jeftini potez jest:",
+    "c": [
+      "Ažurirati uvjerenje",
+      "Poboljšati kartu",
+      "Dodati kofein",
+      "Ispričati priču zbog koje dokaz manje boli"
+    ],
+    "e": "Priča je jeftinija od ažuriranja. Protokol zabranjuje popust."
+  },
+  "ie-t17": {
+    "p": "Slogan koji te nikad ne košta jest:",
+    "c": [
+      "Ukus u moralnom imenu",
+      "Ograničenje",
+      "Zakonska odredba",
+      "Zaustava"
+    ],
+    "e": "Nema cijene, nema vrijednosti — samo brend."
+  },
+  "ie-t18": {
+    "p": "Panika plus kodeks napisan prošlog mjeseca bolja je od panike plus:",
+    "c": [
+      "Izvršiti taj kodeks",
+      "Izmisliti kodeks sad",
+      "Imenovati paniku",
+      "Pričekati sat nakon pravila"
+    ],
+    "e": "Kodeks je morao postojati dok si još bio iskren."
+  },
+  "ie-t19": {
+    "p": "„Osjećam izvjesnost, dakle karta je točna” miješa:",
+    "c": [
+      "Dvije veličine cipela",
+      "Dva fonta",
+      "Osjećaj s činjenicom o svijetu",
+      "Ništa; to je isto"
+    ],
+    "e": "Tečnost nije podudaranje."
+  },
+  "ie-t20": {
+    "p": "Bilješka nakon izlaza jest za:",
+    "c": [
+      "Tisak",
+      "Hvalisanje",
+      "Automatski obrat",
+      "Sljedeće ja pred sličnom rupom"
+    ],
+    "e": "Sljedeće ja ne može upotrijebiti bol. Može upotrijebiti imenovanu rupu."
+  },
+  "ie-t21": {
+    "p": "„Osjećam se loše” loša je oznaka jer:",
+    "c": [
+      "Ne kaže koje stanje glasa",
+      "Preduga je",
+      "Rabi glagol",
+      "Spominje osjećaj"
+    ],
+    "e": "Loše je kanta. Sram, glad i prijetnja različiti su glasovi."
+  },
+  "ie-t22": {
+    "p": "Držati val dok napisano pravilo ne opali jest:",
+    "c": [
+      "Promjena osobnosti",
+      "Samoregulacija kako je ovo poglavlje rabi",
+      "Obamrlost kao politika",
+      "Više govora"
+    ],
+    "e": "Val može ostati. Čin čeka papir."
+  },
+  "ie-t23": {
+    "p": "Zamišljati neuspjeh dok se plan još može promijeniti jest:",
+    "c": [
+      "Nekrolog",
+      "Samo medicinski obrazac",
+      "Pre-mortem",
+      "Zabranjen čin"
+    ],
+    "e": "Jeftin neuspjeh na papiru. Skup neuspjeh u knjizi."
+  },
+  "ie-t24": {
+    "p": "Govor koji pišeš za večeru o još otvorenoj poziciji jest:",
+    "c": [
+      "Prognoza gotovine",
+      "Obveza",
+      "Nepovezana buka",
+      "Znak da obraz upravlja"
+    ],
+    "e": "Ako je publika u stolici, model nije."
+  },
+  "ie-t25": {
+    "p": "Nakon što je zaustava opalila, traži:",
+    "c": [
+      "Što bi bilo ubilo tezu",
+      "Još grafova koji potvrđuju",
+      "Prijateljevo da",
+      "Dulji odmor od svih činjenica"
+    ],
+    "e": "Lov u suprotnom smjeru. To je odrasli potez."
+  },
+  "ie-t26": {
+    "p": "Daljnje gledanje je sedativ kad:",
+    "c": [
+      "Tek si otvorio datoteku",
+      "Pravilo zaustavljanja već je odradilo, a ti i dalje pregledavaš",
+      "Nema motiva",
+      "Sat nikad nije postavljen"
+    ],
+    "e": "Ispunjena pravila plus još gledanja nisu marljivost."
+  },
+  "ie-t27": {
+    "p": "Mučnina uporabljena kao cijena promašaj je da se zadrži:",
+    "c": [
+      "Slovkanje",
+      "Držanje",
+      "Tjelesni izvještaji izvan tržišne knjige",
+      "Dah"
+    ],
+    "e": "Dvije knjige. Ne knjiži utrobu u knjigu."
+  },
+  "ie-t28": {
+    "p": "Piši zaustavu na hladno jer ćeš privržen:",
+    "c": [
+      "Strože je poslušati",
+      "Zaboraviti tezu",
+      "Trebati učiteljev obrazac",
+      "Pomaknuti brojku"
+    ],
+    "e": "Privrženost se cjenka. Hladan papir ne."
+  },
+  "ie-t29": {
+    "p": "Koja unutarnja rečenica odbija utrobu tretirati kao podatak?",
+    "c": [
+      "Stisnuta utroba: prijetnja, ne prijava. Neću dodati.",
+      "Muka mi je, dakle regulacija je kriva.",
+      "Mučnina znači da će se cijena vratiti.",
+      "Tržište je moje tijelo."
+    ],
+    "e": "Mjesto, pokretač, odbijanje. To je oznaka."
+  },
+  "ie-t30": {
+    "p": "Novac potrošen da se mrtva priča ne završi plaćanje je za:",
+    "c": [
+      "Znanost",
+      "Osjećaj",
+      "Novu tezu",
+      "Hrabrost bez cijene"
+    ],
+    "e": "Imenuj kupnju. Onda odluči želiš li je još."
+  },
+  "if-d1": {
+    "p": "Val mučnine nakon što ti se teza slomi, prvo, jest:",
+    "c": [
+      "Dokaz da je tržište u krivu",
+      "Interoceptivni signal — informacija o tijelu, još ne o svijetu",
+      "Božanska naredba da se udvostruči",
+      "Uvijek nevažan"
+    ],
+    "e": "Imenuj utrobu prije nego što je poslušaš. To je prvi potez."
+  },
+  "if-d2": {
+    "p": "Lov na rubne podatke da se spasi mrtav model jest:",
+    "c": [
+      "Znanstvena vrlina",
+      "Pristranost potvrđivanja koja smanjuje disonancu",
+      "Slučajni uzorak",
+      "Prirodni zakon"
+    ],
+    "e": "Utješuješ osjećaj potragom, ne tražiš."
+  },
+  "if-d3": {
+    "p": "Kontrafaktual nepovratnog troška jest:",
+    "c": [
+      "„Već sam potrošio šest mjeseci.”",
+      "„Da danas držim nulu ovoga, bih li kupio?”",
+      "„Javnost će se smijati.”",
+      "„Suparnik gleda.”"
+    ],
+    "e": "Nulta pozicija, iste činjenice. Ako ne bi ušao, ne treba ostati."
+  },
+  "if-d4": {
+    "p": "Metacognicija znači:",
+    "c": [
+      "Razmišljati glasnije",
+      "Razmišljati o vlastitom razmišljanju a da misao ne uzmeš kao naredbu",
+      "Nikad ne razmišljati",
+      "Samo meditirati"
+    ],
+    "e": "Misao se može primijetiti i ne poslušati. Taj razmak je vještina."
+  },
+  "if-d5": {
+    "p": "Prednji cingularni korteks ovdje se najviše vezuje uz:",
+    "c": [
+      "Otkrivanje sukoba i pogreške",
+      "Samo pomicanje lijevog nožnog prsta",
+      "Pohranjivanje lica pasa",
+      "Boju zalaska"
+    ],
+    "e": "ACC označava „ovo se ne slaže”. Korisno, ne sveznajuće."
+  },
+  "if-d6": {
+    "p": "Zaustavljanje gubitka napisano nakon gubitka jest:",
+    "c": [
+      "Pravilo",
+      "Priča — pravilo mora postojati prije udarca",
+      "Uvijek bolje nego ništa",
+      "Protivzakonito"
+    ],
+    "e": "Nakon udarca „pravilo” je samo nekrolog. Napiši ga na hladno."
+  },
+  "if-d7": {
+    "p": "Srce juri dok otvaraš dopis koji opovrgava, prvo, jest:",
+    "c": [
+      "Razlog da se dopis obriše",
+      "Dokaz da treba udvostručiti poziciju",
+      "Interocepcija — izvještaj tijela, ne presuda o dopisu",
+      "Uvijek nevažno"
+    ],
+    "e": "Imenuj utrobu. Dopis se i dalje mora čitati kao dopis."
+  },
+  "if-d8": {
+    "p": "Imenovati „averziju prema gubitku” u trenutku kad odbijaš prodati korisno je jer:",
+    "c": [
+      "Ime poništava gubitak",
+      "Pristojno je",
+      "Impresionira klijenta",
+      "Onda možeš pitati je li odbijanje pristranost ili nova činjenica"
+    ],
+    "e": "Ime otvara provjeru. Samo po sebi ne zatvara poziciju."
+  },
+  "if-d9": {
+    "p": "Već si potrošio godinu. Iskreno sljedeće pitanje nije „koliko sam potrošio?” nego:",
+    "c": [
+      "Bih li ovo danas počeo, po današnjoj cijeni, s današnjim činjenicama?",
+      "Kako da vratim godinu?",
+      "Koga mogu okriviti?",
+      "Što će soba misliti?"
+    ],
+    "e": "Godina je prošla. Današnje činjenice odlučuju današnji čin."
+  },
+  "if-d10": {
+    "p": "Zaustava napisana jutro nakon sloma jest:",
+    "c": [
+      "Obvezujuće pravilo",
+      "Pripovijest o pravilu koje u trenutku udarca nije postojalo",
+      "Bolja od pravila napisanog na hladno",
+      "Fizika to traži"
+    ],
+    "e": "Retroaktivni papir je nekrolog s brojkom."
+  },
+  "if-d11": {
+    "p": "Dokaz kaže izlaz; želudac kaže ostani. Vješt red jest:",
+    "c": [
+      "Poslušati želudac",
+      "Prosječiti ih",
+      "Imenovati želudac, imenovati pristranost, pa primijeniti unaprijed napisano pravilo",
+      "Čekati da želudac promijeni mišljenje"
+    ],
+    "e": "Utroba, pa pristranost, pa papir. Ne odbor organa."
+  },
+  "if-d12": {
+    "p": "Osjećaj da tvrdnja „mora biti istinita” jer ju je bilo lako ponovno pročitati jest:",
+    "c": [
+      "Svojstvo svijeta",
+      "Statistički test",
+      "Zamjena za model",
+      "Tečnost — stanje koje se može prilijepiti na lažnu kartu"
+    ],
+    "e": "Vrijeme na stranici nije dokaz. To je poznatost."
+  },
+  "if-d13": {
+    "p": "Oznaka sukoba cingularnog korteksa znak je da:",
+    "c": [
+      "Usporiš i pregledaš nesklad, ne da izabereš stranu po glasnoći",
+      "Uvijek okreneš",
+      "Uvijek udvostručiš",
+      "Zanemariš zadatak"
+    ],
+    "e": "Stanka je uporaba oznake. Glasnoća nije."
+  },
+  "if-d14": {
+    "p": "Sram u satu nakon izlaza jest:",
+    "c": [
+      "Dokaz da je izlaz bio kriv",
+      "Posljedica ego-događaja — ne trgovački signal za sljedeći sat",
+      "Razlog da se odmah uđe natrag",
+      "Dokaz da je teza bila točna"
+    ],
+    "e": "Sram je posljedica, ne kotacija. Ne otvaraj ponovno na njemu."
+  },
+  "if-d15": {
+    "p": "Potvrđivanje kao sedativ izgleda ovako:",
+    "c": [
+      "Prvo čitati prijavu koja opovrgava",
+      "Pitati što bi ubilo tezu",
+      "Otvarati samo blogove kojima se trgovina i dalje sviđa",
+      "Zatvoriti poziciju"
+    ],
+    "e": "Samo prijateljski unos lijek je za osjećaj, ne test karte."
+  },
+  "if-d16": {
+    "p": "Napisana rečenica koju odbaciš kad košta jest:",
+    "c": [
+      "Vrijednost",
+      "Zakon fizike",
+      "Zakonska odredba",
+      "Sklonost u odjeći vrijednosti"
+    ],
+    "e": "Cijena je test. Bez cijene to je tiskanica."
+  },
+  "if-d17": {
+    "p": "Test nula kapitala skida:",
+    "c": [
+      "Prošli izdatak i identitet srasao s njim",
+      "Trenutne činjenice",
+      "Regulaciju",
+      "Cijenu"
+    ],
+    "e": "Zadrži svijet. Odbaci autobiografiju kako si došao ovamo."
+  },
+  "if-d18": {
+    "p": "Panika se u protokolu tretira kao:",
+    "c": [
+      "Nadređeni skup podataka",
+      "Unutarnje vrijeme — stvarno, imenovano, ne poslušano",
+      "Razlog da se izmisle vrijednosti",
+      "Razlog da se zaustava preskoči"
+    ],
+    "e": "Unutarnje vrijeme može biti istinito kao takvo, a lažno kao izvještaj."
+  },
+  "if-d19": {
+    "p": "Biti viđen u krivu, povrh financijskog gubitka, dodaje:",
+    "c": [
+      "Bolje uzorkovanje",
+      "Čišću kartu",
+      "Prijetnju egu",
+      "Ništa; publika utrobi nije važna"
+    ],
+    "e": "Javna pogreška je dodatni pokretač. Imenuj je ili će voditi potragu."
+  },
+  "if-d20": {
+    "p": "Obdukcija je za:",
+    "c": [
+      "Hvalisanje",
+      "Brisanje godine",
+      "Novinara",
+      "Sljedeće ja, da ista rupa bude vidljiva na dnevnom svjetlu"
+    ],
+    "e": "Bez imenovane rupe sljedeće ja ponavlja godinu."
+  },
+  "if-d21": {
+    "p": "Koja je rečenica imenovanje bez poslušnosti?",
+    "c": [
+      "Stisnuta utroba; neću ovo tretirati kao nalog za kupnju.",
+      "Stisnuta utroba, dakle kupujem.",
+      "Nemam tijelo.",
+      "Tržište je moje tijelo."
+    ],
+    "e": "Imenuj, pa odbi status smjernice. To je prvi potez."
+  },
+  "if-d22": {
+    "p": "Rastavljanje pristranosti znači:",
+    "c": [
+      "Osjećati manje",
+      "Odvojiti imenovanog pokretača (nepovratni trošak, potvrđivanje, obraz) od odluke",
+      "Naći gurua",
+      "Obrisati dnevnik"
+    ],
+    "e": "Jednom imenovan, pokretač ne smije sjediti u stolici odluke."
+  },
+  "if-d23": {
+    "p": "Brojka koju pomakneš jer sad dobivaš jest:",
+    "c": [
+      "I dalje zaustava",
+      "Hladnija nego prije",
+      "Nije zaustava — to je sklonost s nacrtanom brojkom",
+      "Burza to traži"
+    ],
+    "e": "Ako je nada može uređivati, nikad nije obvezivala."
+  },
+  "if-d24": {
+    "p": "Glad, ljutnja i usamljenost sve mogu glasati. Vješt potez jest:",
+    "c": [
+      "Poslušati najglasnije",
+      "Prosječiti sve troje",
+      "Pitati sobu",
+      "Imenovati koje je stanje, pa ipak primijeniti hladno pravilo"
+    ],
+    "e": "Prvo razlikovanje. Poslušnost nikad."
+  },
+  "if-d25": {
+    "p": "„Već sam uložio šest mjeseci” jest:",
+    "c": [
+      "Opis prošlosti, ne razlog da se doda sedmi",
+      "Prognoza",
+      "Zaustavljanje gubitka",
+      "Test opovrgavanja"
+    ],
+    "e": "Autobiografija nije argument za sljedeću jedinicu vremena."
+  },
+  "if-d26": {
+    "p": "Knjiga ti ne duguje:",
+    "c": [
+      "Kotaciju",
+      "Povrat nepovratnog troška",
+      "Sat",
+      "Ponudu"
+    ],
+    "e": "Potreba za povratom je osjećaj. Cijena je činjenica."
+  },
+  "if-d27": {
+    "p": "Provjeriti da tjelesno „ne” nije samo strah da te se vidi jest:",
+    "c": [
+      "Uvijek odbiti",
+      "Uvijek uzeti novac",
+      "Rad integriteta — strah i vrijednost mogu dijeliti utrobu",
+      "Test osobnosti"
+    ],
+    "e": "Ista utroba, dva moguća pokretača. Samo napisana rečenica ih razlikuje."
+  },
+  "if-d28": {
+    "p": "Graditi pametnu inačicu kako ćeš izgledati za večerom jest:",
+    "c": [
+      "Prognozirati imovinu",
+      "Pravna obveza",
+      "Higijena modela",
+      "Rad na obrazu koji jaše na odluci"
+    ],
+    "e": "Ako se poslužuje publika, model se ne poslužuje."
+  },
+  "if-d29": {
+    "p": "Epistemički reset protokola jest:",
+    "c": [
+      "Da nemam poziciju, bih li je otvorio na ovim činjenicama?",
+      "Mogu li naći jedan blog koji se slaže?",
+      "Hoću li ispasti budala?",
+      "Što bi moj suparnik uživao?"
+    ],
+    "e": "Isprazni stolicu od prošlosti. Pitaj svijet pitanje ulaza."
+  },
+  "if-d30": {
+    "p": "Traktirati utrobu kao smjernicu jest:",
+    "c": [
+      "Uvijek mudrost",
+      "Poslušnost — suprotno od imenovanja",
+      "Metacognicija",
+      "Zaustavljanje gubitka"
+    ],
+    "e": "Oznaka koja i dalje sluša bila je samo ritual."
+  },
+  "if-t1": {
+    "p": "Inzula u ovom poglavlju mapira:",
+    "c": [
+      "Unutarnje tjelesno stanje",
+      "Daleke galaksije",
+      "Francusku gramatiku",
+      "Samo veličinu stopala"
+    ],
+    "e": "Interocepcija. Srce, utroba, dah."
+  },
+  "if-t2": {
+    "p": "Averzija prema gubitku u trenutku slomljene teze obično te gura da:",
+    "c": [
+      "Odmah ažuriraš",
+      "Tražiš dokaz da gubitak nije stvaran",
+      "Spavaš",
+      "Nasumce pokloniš imovinu"
+    ],
+    "e": "Osjećaj realizaciju tretira kao štetu. Šteta se već dogodila."
+  },
+  "if-t3": {
+    "p": "Koji je korak protokola prvi?",
+    "c": [
+      "Staviti novu okladu",
+      "Imenovati tjelesno stanje a da ga ne poslušaš",
+      "Nazvati novinara",
+      "U šutnji obrisati model"
+    ],
+    "e": "Oznaka, pa pristranost, pa kontrafaktual. Ne nova oklada u prvoj minuti."
+  },
+  "if-t4": {
+    "p": "vmPFK vezan je uz:",
+    "c": [
+      "Vrednovanje sebe i važenje odluka naspram tog ja",
+      "Samo boju mrežnice",
+      "Tetive zapešća",
+      "Sažimanje datoteka"
+    ],
+    "e": "Oštećenje ovdje može poštedjeti rezultate testova i razoriti stvarni životni izbor."
+  },
+  "if-t5": {
+    "p": "„Osjećam izvjesnost, dakle istinito je” brka:",
+    "c": [
+      "Osjećaj tečnosti s činjenicom o svijetu",
+      "Lijevu i desnu cipelu",
+      "Dva fonta",
+      "Ovo nitko nikad ne radi"
+    ],
+    "e": "Izvjesnost je stanje. Istina je odnos prema svijetu. Mogu se razići."
+  },
+  "if-t6": {
+    "p": "Izbor usklađen s vrijednošću pod panikom vjerojatniji je ako:",
+    "c": [
+      "Vrijednosti izmisliš u panici",
+      "Vrijednosti su napisane na hladno, a panika se tretira kao unutarnje vrijeme",
+      "Prepišeš najglasniju osobu",
+      "Čekaš raspoloženje junaštva"
+    ],
+    "e": "Integritet se učitava unaprijed, kao motorička sinergija. Ne možeš ga sastaviti na 180 otkucaja."
+  },
+  "if-t7": {
+    "p": "Prijetnja egu problem je jer:",
+    "c": [
+      "Egovi su protuzakoniti",
+      "Potragu regrutira prema spašavanju ja, ne prema najboljem modelu",
+      "Uvijek diže IQ",
+      "Izmišljena je i nema tijelo"
+    ],
+    "e": "Utroba je stvarna. Njihov cilj (zaštititi obraz) krivi je cilj za imovinu."
+  },
+  "if-t8": {
+    "p": "Nakon izlaza zadnji intrapersonalni potez jest:",
+    "c": [
+      "Nikad više o tome ne misliti",
+      "Napisati obdukciju slijepe točke da je sljedeće ja može upotrijebiti",
+      "Hvaliti se",
+      "Odmah okrenuti izlaz"
+    ],
+    "e": "Izlaz bez bilješke samo je bol. Bilješka je vještina."
+  },
+  "if-t9": {
+    "p": "Koja rečenica imenuje a da ne sluša?",
+    "c": [
+      "Puls gore, čeljust stisnuta: prijetnja egu. Neću loviti rubne radove.",
+      "Osjećam se loše, dakle teza je u redu.",
+      "Mučnina znači kupi.",
+      "Tijelo je tržište."
+    ],
+    "e": "Mjesto u tijelu, pokretač, odbijanje. To je prvi potez dobro odrađen."
+  },
+  "if-t10": {
+    "p": "Lov samo na prijateljske grafove nakon loma koja je imenovana pristranost?",
+    "c": [
+      "Samo nepovratni trošak",
+      "Pristranost potvrđivanja",
+      "Slučajna šetnja",
+      "Altruizam"
+    ],
+    "e": "Jednostrana potraga je potvrđivanje, obično u službi disonance."
+  },
+  "if-t11": {
+    "p": "Koje pitanje skida nepovratni trošak iz odluke?",
+    "c": [
+      "Koliko sam potrošio?",
+      "Tko će se smijati?",
+      "Da danas ne držim ništa, bih li kupio?",
+      "Što sam ljudima rekao prošlog mjeseca?"
+    ],
+    "e": "Isprazni stolicu. Pitaj pitanje ulaza na današnjim činjenicama."
+  },
+  "if-t12": {
+    "p": "Zaustavljanje gubitka pripada na papir:",
+    "c": [
+      "U noći sloma",
+      "Kad je teza već omiljena",
+      "Nakon nekrologa",
+      "Na dan ulaza, prije nego što je zavoliš"
+    ],
+    "e": "Hladna tinta. Ljubav će je pokušati uređivati; zato već mora postojati."
+  },
+  "if-t13": {
+    "p": "Regulacija je ubila tezu; prsa su vruća. Ti:",
+    "c": [
+      "Slijediš unaprijed napisanu zaustavu; žar imenuješ kao žar",
+      "Kupuješ još da utješiš prsa",
+      "Čekaš dok se prsa ne slože",
+      "Loviš još jednu prijateljsku bilješku"
+    ],
+    "e": "Prvo papir. Žar se imenuje, ne pita kao suautor."
+  },
+  "if-t14": {
+    "p": "Izvjesnost-kao-istina brkanje je:",
+    "c": [
+      "Dviju veličina cipela",
+      "Stanja s odnosom prema svijetu",
+      "Lijeve i desne ruke",
+      "Fontova"
+    ],
+    "e": "Stanja se događaju u tebi. Istina se događa između tvrdnje i svijeta."
+  },
+  "if-t15": {
+    "p": "Oznaka sukoba ACC-a treba te natjerati da:",
+    "c": [
+      "Govoriš glasnije",
+      "Zauvijek napustiš datoteku",
+      "Pregledaš nesklad prije nego što djeluješ",
+      "Udvostručiš veličinu"
+    ],
+    "e": "Oznaka je kočnica. Nije glas ni za jednu stranu."
+  },
+  "if-t16": {
+    "p": "Paljenje inzule, u ovom protokolu, jest:",
+    "c": [
+      "Sudska presuda",
+      "Kotirana cijena",
+      "Dokaz da je karta točna",
+      "Karta tijela"
+    ],
+    "e": "Zavedi to u tjelesnu evidenciju. Ne knjiži u knjigu."
+  },
+  "if-t17": {
+    "p": "Disocijacija vmPFK (testovi čitavi, izbor razoren) pokazuje da:",
+    "c": [
+      "Sustav vrednovanja sebe može pasti dok rezultati rasuđivanja i dalje prolaze",
+      "Važan je samo vid boja",
+      "Važna je samo brzina hoda",
+      "IQ je cijelo sebstvo"
+    ],
+    "e": "Gardner se oslonio na taj rascjep. Oslanja se i ovaj protokol."
+  },
+  "if-t18": {
+    "p": "Što je vrijednost, a ne ukus?",
+    "c": [
+      "Slogan na dobar dan",
+      "Ograničenje koje držiš na dan kad te košta promaknuće",
+      "Raspoloženje",
+      "Font"
+    ],
+    "e": "Bol je test. Nema boli, nema vrijednosti."
+  },
+  "if-t19": {
+    "p": "Zamijeni „još jedan graf koji potvrđuje” ovim:",
+    "c": [
+      "Duljim odmorom",
+      "Još istih grafova",
+      "Popisom opažanja koja ubijaju, pa pogledom za njima",
+      "Molbom da se prijatelj složi"
+    ],
+    "e": "Okreni lov. To je odrasli potez."
+  },
+  "if-t20": {
+    "p": "Olakšanje plus sram odmah nakon zaustave znači:",
+    "c": [
+      "Olakšanje je bilo u pravu; sram je bio u krivu",
+      "Odmah okreni",
+      "Kladi se veće",
+      "Posljedica — ne razlog da se okrene u sljedećem satu"
+    ],
+    "e": "Oba osjećaja su unutarnje vrijeme nakon ego-događaja. Pravilo je već odradilo."
+  },
+  "if-t21": {
+    "p": "Prijetnja egu skupa je u živoj knjizi jer:",
+    "c": [
+      "Potragu cilja u spašavanje obraza, ne u najbolji model",
+      "Egovi su protuzakoniti",
+      "Uvijek diže IQ",
+      "Nema tijelo"
+    ],
+    "e": "Krivi maksimand kupit će krive činjenice."
+  },
+  "if-t22": {
+    "p": "Bilješka nakon zaustave jest za:",
+    "c": [
+      "Tisak",
+      "Sljedeće ja koje će stajati pred sličnom rupom",
+      "Suparnika",
+      "Ukras"
+    ],
+    "e": "Sljedeće ja ne može upotrijebiti raspoloženje. Može upotrijebiti imenovani način pada."
+  },
+  "if-t23": {
+    "p": "„Samo još malo” nakon što je pravilo zaustavljanja opalilo jest:",
+    "c": [
+      "Marljivost",
+      "Znanost",
+      "Sedativ — pravilo je već odradilo",
+      "Novo pravilo"
+    ],
+    "e": "Ispunjena pravila plus još gledanja nisu istraživanje."
+  },
+  "if-t24": {
+    "p": "Tijelo kaže ne radnoj ulozi koja se tržištu sviđa. Prvo:",
+    "c": [
+      "Uzmi novac",
+      "Odbij na licu mjesta kao osobnost",
+      "Objavi o tome",
+      "Imenuj ne, pa provjeri je li to strah od vidljivosti ili napisana vrijednost"
+    ],
+    "e": "Nije svako ne kodeks. Provjeri, pa zadrži kodeks ako jest."
+  },
+  "if-t25": {
+    "p": "Napiši priču neuspjeha prije početka da:",
+    "c": [
+      "Plan još možeš promijeniti dok je priča jeftina",
+      "Imaš suvenir",
+      "Regulatori se nasmiju",
+      "Možeš preskočiti zaustavu"
+    ],
+    "e": "Pre-mortem je jeftin neuspjeh. Knjiga je skup neuspjeh."
+  },
+  "if-t26": {
+    "p": "Koja unutarnja rečenica utrobu tretira kao podatak o svijetu?",
+    "c": [
+      "Stisnuta utroba: ovo je prijetnja, ne prijava.",
+      "Muka mi je, dakle regulacija mora biti kriva.",
+      "Puls gore; pričekat ću pravilo.",
+      "Mučnina je izvještaj tijela."
+    ],
+    "e": "Muka-dakle-krivo je poslušnost prerušena u zaključak."
+  },
+  "if-t27": {
+    "p": "Jeftini potez pod disonancom jest:",
+    "c": [
+      "Promijeniti uvjerenje",
+      "Provesti test nula kapitala",
+      "Promijeniti priču o dokazu",
+      "Napisati obdukciju"
+    ],
+    "e": "Priča daje popust na bol. Protokol zabranjuje popust."
+  },
+  "if-t28": {
+    "p": "Hladne vrijednosti plus panika-kao-unutarnje-vrijeme postav je za:",
+    "c": [
+      "Junačko raspoloženje",
+      "Izmisliti kodeks sad",
+      "Prepisati najglasniju osobu",
+      "Izbor usklađen s vrijednošću pod žarom"
+    ],
+    "e": "Učitaj kodeks unaprijed. Žar tretiraj kao unutarnje vrijeme. Onda čin još može odgovarati kodeksu."
+  },
+  "if-t29": {
+    "p": "Zaustava koju prepišeš nakon što si privržen jest:",
+    "c": [
+      "Više nije zaustava — privrženost je već uzela pero",
+      "Hladnija",
+      "Jača",
+      "Obvezna"
+    ],
+    "e": "Časnik koji voli tezu ne može biti i časnik koji je obvezuje."
+  },
+  "if-t30": {
+    "p": "Radni model sebe, ovdje, uključuje:",
+    "c": [
+      "Samo naziv radnog mjesta",
+      "Afekt, pristranost, granice i protokol koji zaustavlja ego da vozi sljedeći čin",
+      "Samo javnu priču",
+      "Samo rezultate testova"
+    ],
+    "e": "Model plus protokol. Raspoloženje kao takvo nije inteligencija."
+  },
+  "ia-d1": {
+    "p": "Teza od šest mjeseci, nova regulacija je ubija, nagon da se love rubni radovi. Imenuj pokretača:",
+    "c": [
+      "Znatiželja kao takva",
+      "Prijetnja egu + nepovratni trošak + averzija prema gubitku, uz potvrđivanje kao sedativ",
+      "Pravna obveza pročitati svaki rad",
+      "Slučajnost"
+    ],
+    "e": "Lov ima motiv. Motivi se mogu imenovati."
+  },
+  "ia-d2": {
+    "p": "Iskreni test jest:",
+    "c": [
+      "„Mogu li naći jedan blog koji se slaže?”",
+      "„Nula kapitala danas — kupujem li ovo, pod novom regulacijom?” Ako ne, zaustava je već opravdana",
+      "„Hoću li ispasti budala?”",
+      "„Što bi moj suparnik uživao?”"
+    ],
+    "e": "Kontrafaktual skida prošlost. Što ostane, to je odluka."
+  },
+  "ia-d3": {
+    "p": "Zašto napisati zaustavljanje gubitka prije nego što se zaljubiš u tezu?",
+    "c": [
+      "Da udovoljiš učitelju",
+      "Jer u zaljubljenosti pomaknut ćeš zaustavu. Na hladno nećeš",
+      "Jer regulatori traže poeziju",
+      "Ne treba; fleksibilnost je uvijek bolja"
+    ],
+    "e": "Buduće ja je kompromitirano. Obveži ga."
+  },
+  "ia-d4": {
+    "p": "Promaknuće koje ne želiš, tijelo kaže ne, tržište kaže da. Integritet ovdje jest:",
+    "c": [
+      "Uvijek uzeti novac",
+      "Primijetiti ne, provjeriti da nije samo strah od vidljivosti, pa odbiti ako bi posao povrijedio napisanu vrijednost",
+      "Uvijek odbiti novac",
+      "Pitati društvene mreže"
+    ],
+    "e": "Nije svako ne mudrost. Provjeri ga — pa, ako je vrijednost, zadrži ga."
+  },
+  "ia-d5": {
+    "p": "Kognitivna disonanca želi:",
+    "c": [
+      "Bolju kartu",
+      "Jeftiniju od dvije boli: promijeniti uvjerenje, ili promijeniti priču o dokazu",
+      "Samo drijemež",
+      "Više kofeina kao takvog"
+    ],
+    "e": "Ljudi često izaberu priču. Protokol nameće ažuriranje uvjerenja."
+  },
+  "ia-d6": {
+    "p": "„Samo ću još malo gledati” crvena je zastavica kad:",
+    "c": [
+      "Imaš unaprijed zapisano pravilo zaustavljanja i ispunio si ga",
+      "Imaš unaprijed zapisano pravilo zaustavljanja i ispunio si ga — i i dalje gledaš",
+      "Tek si počeo",
+      "Gledanje je bez motiva"
+    ],
+    "e": "Pravilo je već opalilo. Daljnje gledanje je sedativ."
+  },
+  "ia-d7": {
+    "p": "Primijetiš da otvaraš jedini bilten kojem se trgovina i dalje sviđa. Iskreno ime jest:",
+    "c": [
+      "Istraživanje",
+      "Upravljanje rizikom",
+      "Potvrđivanje kao sedativ za prijetnju egu",
+      "Pravna obveza"
+    ],
+    "e": "Kartica ima motiv. Imenuj motiv prije nego što pročitaš još jedan redak."
+  },
+  "ia-d8": {
+    "p": "Zaustava je na ulazu napisana na −12%. Danas si na −11% i „čekaš odskok” bez novih činjenica. Što se slomilo?",
+    "c": [
+      "Maniri tržišta",
+      "Bilten",
+      "Sat",
+      "Pravilo — cjenkaš se s brojkom koju si već izabrao na hladno"
+    ],
+    "e": "Cjenkanje je predviđeni pad privrženog ja. Papir je trebao izgubiti taj spor."
+  },
+  "ia-d9": {
+    "p": "Dvije utrobe: strah da ispadneš malen ako odbiješ promaknuće, i napisana vrijednost koju bi posao povrijedio. Integritet jest:",
+    "c": [
+      "Zadrži napisanu vrijednost; ne daj strahu od vidljivosti da posudi njezin glas",
+      "Odbij jer je strah uvijek mudrost",
+      "Uzmi novac jer strah nikad nije mudrost",
+      "Pitaj vrpcu"
+    ],
+    "e": "Ista utroba, dva pokretača. Samo napisana rečenica smije dobiti."
+  },
+  "ia-d10": {
+    "p": "Možeš nabrojiti tri opažanja koja bi ubila tezu i nisi potražio nijedno. Dijagnoza jest:",
+    "c": [
+      "Potpun protokol",
+      "Jednostrani lov — potvrđivanje i dalje vodi kalendar",
+      "Opovrgavanje već obavljeno",
+      "Obdukcija već zavedena"
+    ],
+    "e": "Popis onoga što ubija tezu, a koji ne pretražiš, jest tiskanica. Pretraži ga ili nije test."
+  },
+  "ia-d11": {
+    "p": "Olakšanje u satu nakon zaustave jest:",
+    "c": [
+      "Dokaz da si trebao ostati",
+      "Dokaz da treba okrenuti",
+      "Posljedica završetka ego-događaja; ne novi skup podataka",
+      "Razlog da se poveća veličina"
+    ],
+    "e": "Završetak prijetnje osjeća se kao presuda. Nije."
+  },
+  "ia-d12": {
+    "p": "Sram u tom istom satu jest:",
+    "c": [
+      "Dokaz da je zaustava bila kriva",
+      "Naredba da se uđe natrag",
+      "Moralni nalaz o imovini",
+      "Isto unutarnje vrijeme — govori ego, ne pozicija"
+    ],
+    "e": "Dva osjećaja, jedan događaj. Nijedan nije razlog da se u sljedećem satu ponovno otvori."
+  },
+  "ia-d13": {
+    "p": "Pre-mortem koji imenuje „pomaknut ću zaustavu kad se zaljubim u priču” koristan je jer:",
+    "c": [
+      "Piše način pada dok ga još možeš zabraniti",
+      "Ukrasan je",
+      "Zamjenjuje zaustavu",
+      "Učitelj ga traži"
+    ],
+    "e": "Predviđeno cjenkanje može se zabraniti na hladno. Nepredviđeno, predstavit će se kao novi podatak."
+  },
+  "ia-d14": {
+    "p": "„Javnost će se smijati” kao razlog da se drži jest:",
+    "c": [
+      "Prognoza novčanog toka",
+      "Rad na obrazu — publika sjedi u stolici koja treba držati model",
+      "Regulacija",
+      "Zaustava"
+    ],
+    "e": "Smijeh je o tebi. Pozicija ga ne čuje."
+  },
+  "ia-d15": {
+    "p": "Provedeš test nula kapitala i odgovor je ne, pa zadržiš „malu jezgru” radi ponosa. Taj ostatak jest:",
+    "c": [
+      "Upravljanje rizikom",
+      "Diverzifikacija",
+      "Pozicija kupljena da se utješi identitet",
+      "Nova teza"
+    ],
+    "e": "Ponos ne dobiva iznimku. Ne je ne, i u smanjenoj veličini."
+  },
+  "ia-d16": {
+    "p": "Interoceptivno imenovanje koje i dalje sluša („imenujem paniku, i zato držim”) palo je jer:",
+    "c": [
+      "Imenovanje je uvijek dovoljno",
+      "Panika je uvijek u pravu",
+      "Ponos je hedž",
+      "Oznaka je uporabljena kao ritual; utroba je i dalje izdala naredbu"
+    ],
+    "e": "Prvi potez je imenovanje-bez-poslušnosti. Poslušnost nakon oznake samo je poslušnost."
+  },
+  "ia-d17": {
+    "p": "Dvije boli disonance su ažuriranje naspram priče. Protokol bira:",
+    "c": [
+      "Ažurirati uvjerenje; zabraniti priču po kojoj dokaz „ne vrijedi”",
+      "Priču, uvijek",
+      "Nijedno; čekati",
+      "Treću bol: objavljivanje"
+    ],
+    "e": "Učini ažuriranje jeftinijim od priče tako što je zaustava već napisana."
+  },
+  "ia-d18": {
+    "p": "Vrijednost koja se pojavi samo u godišnjem pismu, a nikad na gubitnom danu, jest:",
+    "c": [
+      "Ograničenje",
+      "Tiskanica — još te nije koštala, pa još nije vrijednost",
+      "Zakon",
+      "Zaustavljanje gubitka"
+    ],
+    "e": "Ako ne može ograničiti gubitni dan, to je proza."
+  },
+  "ia-d19": {
+    "p": "Tekst regulacije je nedvosmislen; tražiš fusnotu koja bi spasila model. Zamijeni potragu ovim:",
+    "c": [
+      "Duljom potragom iste vrste",
+      "Pozivom novinaru",
+      "Testom nula kapitala, pa zaustavom ako padne",
+      "Drijemežem kao cijelom metodom"
+    ],
+    "e": "Lov na fusnotu je potvrđivanje. Test je reset."
+  },
+  "ia-d20": {
+    "p": "Metacognicija padne kad:",
+    "c": [
+      "Primijetiš misao",
+      "Odgodiš čin",
+      "Napišeš pravilo",
+      "Primijećena misao i dalje se tretira kao naredba"
+    ],
+    "e": "Primijetiti bez izvršenja jest vještina. Primijetiti-i-poslušati je obično."
+  },
+  "ia-d21": {
+    "p": "Tijelo glasa ne; datoteka glasa da; napisana vrijednost šuti. Odrasli potez jest:",
+    "c": [
+      "Ne glumi da je utroba vrijednost; odluči po datoteci, i napiši vrijednost poslije ako je nedostajala",
+      "Poslušaj utrobu kao da je kodeks",
+      "Poslušaj datoteku i nazovi to integritetom",
+      "Baci novčić pred javnošću"
+    ],
+    "e": "Šutljiv kodeks ne može se naknadno skrojiti iz utrobe. Primijeti prazninu; ne lažiraj vrijednost."
+  },
+  "ia-d22": {
+    "p": "Obdukcija koja bilježi samo „loša sreća” jest:",
+    "c": [
+      "Potpuna bilješka",
+      "Priča koja spašava obraz — rupa (što nisi pitao) i dalje je nenapisana",
+      "Pre-mortem",
+      "Zaustava"
+    ],
+    "e": "Sreća nije mehanizam. Sljedećem ja treba pitanje koje nisi postavio."
+  },
+  "ia-d23": {
+    "p": "Izvjestan si da će odskok doći jer si sat buljio u isti graf. Imenuj stapanje:",
+    "c": [
+      "Novi skup podataka",
+      "Regulacija",
+      "Tečnost i nada srasle u prognozu",
+      "Inzula kao sud"
+    ],
+    "e": "Vrijeme na stranici plus želja nije informacija. To je privrženost."
+  },
+  "ia-d24": {
+    "p": "Obvezivanje budućeg ja potrebno je jer:",
+    "c": [
+      "Buduće ja je uvijek mudrije",
+      "Žar poboljšava uzorkovanje",
+      "Publika nestaje",
+      "Privrženost će se cjenkati; hladan papir neće"
+    ],
+    "e": "Kompromitirani časnik mora izgubiti od papira koji ne može voljeti tezu."
+  },
+  "ia-d25": {
+    "p": "Ako djeluješ prije nego što imenuješ utrobu, vjerojatni kupac čina jest:",
+    "c": [
+      "Neimenovano stanje — ego ili panika kupili su sljedeći klik",
+      "Karta",
+      "Napisana zaustava",
+      "Obdukcija"
+    ],
+    "e": "Neimenovano unutarnje vrijeme troši. Zato je imenovanje prvi korak."
+  },
+  "ia-d26": {
+    "p": "Provjeriti tjelesno „ne” naspram straha od vidljivosti potrebno je jer:",
+    "c": [
+      "Svako ne je vrijednost",
+      "Strah i integritet mogu dijeliti želudac; samo napisana rečenica ih razlikuje",
+      "Straha nikad nema",
+      "Vidljivost je zločin"
+    ],
+    "e": "Ista utroba. Rastavi pokretače prije nego što počastiš bilo kojega."
+  },
+  "ia-d27": {
+    "p": "„Ne mogu biti osoba koja je bila u krivu pred javnošću” kao razlog držanja jest:",
+    "c": [
+      "Novčana teza",
+      "Hedž",
+      "Zaštita identiteta terećena knjizi",
+      "Zaustavljanje gubitka"
+    ],
+    "e": "Knjiga se tereti za obraz. Imenuj taj račun."
+  },
+  "ia-d28": {
+    "p": "Odrasla zamjena za „još jedan graf koji potvrđuje” jest:",
+    "c": [
+      "Isti graf u novoj boji",
+      "Slaganje prijatelja",
+      "Odmor od svih podataka",
+      "Unaprijed zapisan popis činjenica koje ubijaju, pa potraga za njima"
+    ],
+    "e": "Okreni lov, i traži redom koji si napisao na hladno."
+  },
+  "ia-d29": {
+    "p": "Izađeš, pa večer provedeš gradeći slučaj da nisi smio. Vješto čitanje jest:",
+    "c": [
+      "Disonanca lovi priču; pravilo je već odradilo",
+      "Nova informacija iz večernjeg zraka",
+      "Obvezan obrat",
+      "Dokaz da je zaustava bila pad osobnosti"
+    ],
+    "e": "Večernji izvještaj je utjeha, ne uzorkovanje. Ne otvaraj ponovno na njemu."
+  },
+  "ia-d30": {
+    "p": "Intrapersonalna inteligencija, kako je ovaj atlas rabi, nije:",
+    "c": [
+      "Radni model afekta, pristranosti, granica i protokola",
+      "Raspoloženje kao takvo, ili biti introspektivan pred javnošću",
+      "Izbor usklađen s vrijednošću pod žarom",
+      "Imenovanje utrobe bez poslušnosti"
+    ],
+    "e": "Raspoloženje i izlaganje nisu vještina. Model plus protokol jesu."
+  },
+  "ia-t1": {
+    "p": "Poredaj protokol:",
+    "c": [
+      "Kladi se, pa osjeti, pa imenuj",
+      "Imenuj utrobu → imenuj pristranost → provedi test nula kapitala → djeluj → napiši obdukciju",
+      "Obdukcija, pa nijekanje da utroba postoji",
+      "Prvo nazovi novinara"
+    ],
+    "e": "Unutarnje vrijeme, pa pristranost, pa hladni test, pa svijet, pa bilješka."
+  },
+  "ia-t2": {
+    "p": "Regulacija je javna i kobna za tezu. Nastaviti jest:",
+    "c": [
+      "Neobvezna hrabrost",
+      "Odluka platiti osjećaj novcem",
+      "Znanost to traži",
+      "Isto što i istraživati novu tezu"
+    ],
+    "e": "Smiješ platiti. Znaj da to kupuješ."
+  },
+  "ia-t3": {
+    "p": "Koja je unutarnja rečenica čista oznaka?",
+    "c": [
+      "„Tržište je glupo.”",
+      "„Žar u prsima, stisnuta utroba: ovo je prijetnja egu, ne novi skup podataka.”",
+      "„Genij sam.”",
+      "„Platit će.”"
+    ],
+    "e": "Mjesto u tijelu, ime pokretača, odbijanje da se to tretira kao podatak."
+  },
+  "ia-t4": {
+    "p": "Pre-mortem naspram obdukcije:",
+    "c": [
+      "Isti su",
+      "Pre-mortem se piše prije, zamišljajući neuspjeh; obdukcija je poslije, bilježeći stvarnu rupu",
+      "Oboje je protuzakonito",
+      "Pre-mortem je samo za medicinu"
+    ],
+    "e": "Treba ti oboje. Jedno obvezuje budućnost, drugo je uči."
+  },
+  "ia-t5": {
+    "p": "Vrijednost koja se pojavi samo kad je zgodna jest:",
+    "c": [
+      "Vrijednost",
+      "Sklonost — vrijednosti te ograničavaju kad bole",
+      "Zakon fizike",
+      "Font"
+    ],
+    "e": "Ako nikad ne košta, to je ukus."
+  },
+  "ia-t6": {
+    "p": "Potragu za „još samo jednim grafom koji potvrđuje” treba zamijeniti:",
+    "c": [
+      "Još grafova iste vrste",
+      "Popisom opažanja koja bi ubila tezu — pa potražiti ta",
+      "Duljim odmorom od podataka",
+      "Molbom prijatelju da se složi"
+    ],
+    "e": "Opovrgavanje je lov u suprotnom smjeru. To je odrasli potez."
+  },
+  "ia-t7": {
+    "p": "Primijetiš da uvježbavaš kako ćeš gubitak objasniti za večerom. To je:",
+    "c": [
+      "Čisto prognoziranje",
+      "Rad na obrazu — znak da vozi ego, ne model",
+      "Zakonski uvjet",
+      "Nepovezano"
+    ],
+    "e": "Govor za večeru je o tebi. Poziciju nije briga."
+  },
+  "ia-t8": {
+    "p": "Nakon zaustavljanja gubitka osjetiš olakšanje i sram. Vješto čitanje jest:",
+    "c": [
+      "Olakšanje dokazuje da je bilo u pravu; sram dokazuje da je bilo u krivu",
+      "Oboje je posljedica ego-događaja; nijedno nije razlog da se okrene u sljedećem satu",
+      "Sram znači odmah okrenuti",
+      "Olakšanje znači kladiti se veće"
+    ],
+    "e": "Posljedica je unutarnje vrijeme. Pravilo je već odradilo."
+  },
+  "ia-t9": {
+    "p": "Koji korak protokola nedostaje ako si imenovao pristranost i odmah kupio još?",
+    "c": [
+      "Test nula kapitala — i zaustava koja bi slijedila na ne",
+      "Oznaka; pristranost jesi imenovao",
+      "Ništa; kupnja je test",
+      "Poziv tisku"
+    ],
+    "e": "Imenovana pristranost plus veća oklada je kazalište. Hladni test je preskočen."
+  },
+  "ia-t10": {
+    "p": "Lov na fusnotu nakon kobnog javnog pravila jest:",
+    "c": [
+      "Dužna pažnja kao takva",
+      "Plaćanje pažnjom da se osjećaj ne dovrši",
+      "Nova teza",
+      "Znanstvena metoda to traži"
+    ],
+    "e": "Pažnja se može trošiti kao novac. Ovdje se troši na odgodu."
+  },
+  "ia-t11": {
+    "p": "Koja je unutarnja rečenica i dalje poslušnost u odjeći oznake?",
+    "c": [
+      "Čeljust stisnuta: prijetnja. Neću dodati.",
+      "Puls gore: čekam pravilo.",
+      "Imenovao sam paniku, pa smijem držati.",
+      "Mučnina nije prijava."
+    ],
+    "e": "Dakle-držim odaje ritual. Imenovanje bez poslušnosti zabranjuje taj skok."
+  },
+  "ia-t12": {
+    "p": "Slučaj promaknuća dobro je odlučen kad:",
+    "c": [
+      "Novac uvijek dobije",
+      "Strah uvijek dobije",
+      "Vrpca glasa",
+      "Napisana vrijednost je provjerena, a strah da te se vidi ne smije je glumiti"
+    ],
+    "e": "Rastavi pokretače. Počasti samo rečenicu koja je napisana na hladno."
+  },
+  "ia-t13": {
+    "p": "Pre-mortem teze treba uključiti:",
+    "c": [
+      "Točan način na koji ćeš pokušati pomaknuti zaustavu, da se taj potez sad može zabraniti",
+      "Samo dobitak",
+      "Raspored sjedenja",
+      "Popis gostiju za večeru"
+    ],
+    "e": "Predviđeno cjenkanje je način pada. Napiši ga da se ne može pretvarati da je novi podatak."
+  },
+  "ia-t14": {
+    "p": "„Neka jezgra radi ponosa” nakon palog testa nula kapitala jest:",
+    "c": [
+      "Hedž",
+      "Ostatak identiteta — i dalje kupnja osjećaja",
+      "Regulatorni uvjet",
+      "Opovrgavanje"
+    ],
+    "e": "Smanjena veličina ne pere ne. Ponos je i dalje kupac."
+  },
+  "ia-t15": {
+    "p": "Obdukcija koja imenuje regulatornu slijepu točku bolja je od „loše sreće” jer:",
+    "c": [
+      "Dulja je",
+      "Okrivljuje osobu",
+      "Sljedeće ja može tražiti tu klasu rupe",
+      "Utješi večeru"
+    ],
+    "e": "Mehanizam, ne sreća. Sljedećem ja treba klasa pitanja."
+  },
+  "ia-t16": {
+    "p": "Tečnost od sata s jednim grafom treba čitati kao:",
+    "c": [
+      "Novi dokaz",
+      "Sudski nalaz",
+      "Dokaz inzule",
+      "Vrijeme na stranici, ne promjenu u svijetu"
+    ],
+    "e": "Buljenje nije uzorkovanje. Poznatost nije podudaranje."
+  },
+  "ia-t17": {
+    "p": "Ako je zaustava samo u glavi, vjerojatni događaj na −11% jest:",
+    "c": [
+      "Cjenkat ćeš se, jer nema hladnog papira kojem spor može izgubiti",
+      "Izvršit ćeš",
+      "Burza će izvršiti umjesto tebe",
+      "Ponos će nestati"
+    ],
+    "e": "Usmene zaustave umiru u privrženosti. Papir još može dobiti."
+  },
+  "ia-t18": {
+    "p": "Dvije boli disonance: posao protokola jest:",
+    "c": [
+      "Izabrati priču",
+      "Učiniti ažuriranje uvjerenja jeftinijim od priče, tako što je zaustava već napisana",
+      "Čekati",
+      "Objaviti"
+    ],
+    "e": "Unaprijed obvezan papir mijenja cijenu dviju boli."
+  },
+  "ia-t19": {
+    "p": "Tijelo ne, datoteka da, vrijednost šuti. Nemoj:",
+    "c": [
+      "Napisati nedostajuću vrijednost poslije, na hladno",
+      "Zasad odlučiti po datoteci",
+      "Uzdići utrobu u kodeks koji nije zaslužila",
+      "Primijetiti da je kodeks bio nepotpun"
+    ],
+    "e": "Šutnja u kodeksu praznina je koju treba poslije ispuniti, ne dozvola da utroba zakonodaje."
+  },
+  "ia-t20": {
+    "p": "Uvježbavanje govora za večeru dok je pozicija još otvorena jest:",
+    "c": [
+      "Prognoza gotovine",
+      "Pravna prijava",
+      "Rad na modelu",
+      "Znak da upravlja obraz, ne karta"
+    ],
+    "e": "Ako poslužuješ publiku, ne poslužuješ knjigu."
+  },
+  "ia-t21": {
+    "p": "Obvezivanje radi samo ako:",
+    "c": [
+      "Papir postoji prije privrženosti, i kasnije cjenkanje tretiraš kao predviđeni pad, ne kao novi podatak",
+      "Prepišeš ga kad si pun nade",
+      "Držiš ga usmeno",
+      "Dodaš ga nekrologu"
+    ],
+    "e": "Predviđeni pad mora izgubiti. Ako cjenkanje vrijedi kao podatak, spona nikad nije svezala."
+  },
+  "ia-t22": {
+    "p": "Sat nakon zaustave loš je prozor za novu okladu jer:",
+    "c": [
+      "Mirniji si",
+      "Utroba još završava ego-događaj; nije novi model",
+      "Tržište je uvijek zatvoreno",
+      "Bilješke su zabranjene"
+    ],
+    "e": "Posljedica nije skup podataka. Pričekaj da unutarnje vrijeme prođe, pa čitaj svijet."
+  },
+  "ia-t23": {
+    "p": "Potvrđivanje kao sedativ zamjenjuje se:",
+    "c": [
+      "Još prijateljskih biltena",
+      "Novinarom",
+      "Popisom onoga što ubija, pretraženim tim redom",
+      "Šutnjom kao politikom"
+    ],
+    "e": "Lov u suprotnom smjeru, unaprijed zapisan. To je zamjena, ne raspoloženje opreza."
+  },
+  "ia-t24": {
+    "p": "„Ne mogu biti osoba koja je bila u krivu” tereti knjigu za:",
+    "c": [
+      "Alfu",
+      "Hedž",
+      "Regulaciju",
+      "Osiguranje identiteta"
+    ],
+    "e": "Obraz ima račun. Stavi ga u pravu evidenciju, pa ga odbij."
+  },
+  "ia-t25": {
+    "p": "Oznaka, pa pristranost, pa kontrafaktual. Preskočiti prvo čini drugo:",
+    "c": [
+      "Pričom koju ispričaš nakon što je utroba već izabrala",
+      "Točnijim",
+      "Nepotrebnim",
+      "Zaustavom"
+    ],
+    "e": "Neimenovano unutarnje vrijeme prvo troši. Imenovana pristranost onda postane ukras."
+  },
+  "ia-t26": {
+    "p": "Vrijednost zadržana na dan kad košta promaknuće jest:",
+    "c": [
+      "Sklonost",
+      "Pravi predmet — ograničila te kad je boljelo",
+      "Slogan",
+      "Raspoloženje"
+    ],
+    "e": "Bol je test koji odvaja vrijednost od ukusa."
+  },
+  "ia-t27": {
+    "p": "Ako ne bi kupio pri nula kapitala, „mala jezgra” jest:",
+    "c": [
+      "Upravljanje rizikom",
+      "Nova teza",
+      "Stara pozicija u kostimu",
+      "Diverzifikacija kao takva"
+    ],
+    "e": "Kostim ne mijenja kupca. Ponos i dalje plaća."
+  },
+  "ia-t28": {
+    "p": "Intrapersonalni rad je gotov kad:",
+    "c": [
+      "Duboko si osjetio",
+      "Vodio si dnevnik pred javnošću",
+      "Imaš raspoloženje",
+      "Sljedeći čin slijedi hladan papir, ne neimenovano stanje"
+    ],
+    "e": "Ispit je sljedeći čin. Osjećaj nije prolazna ocjena."
+  },
+  "ia-t29": {
+    "p": "Utroba može biti istinita kao izvještaj tijela i lažna kao izvještaj tržišta u isto vrijeme jer:",
+    "c": [
+      "Govore o različitim predmetima",
+      "Istina je samo jedna stvar",
+      "Tržišta su tijela",
+      "Osjećaji se nikad ne događaju"
+    ],
+    "e": "Dva predmeta, dva uvjeta istine. Stapanje je pogreška."
+  },
+  "ia-t30": {
+    "p": "Gardnerova disocijacija (testovi čitavi, životni izbor razoren) navodi se ovdje da pokaže:",
+    "c": [
+      "IQ je sve sebstvo",
+      "Sustav vrednovanja sebe može pasti dok testovi rasuđivanja i dalje prolaze",
+      "Inzula je sud",
+      "Zaustave su protuzakonite"
+    ],
+    "e": "Protokol postoji jer testovi nisu dovoljni. Izbor naspram ja i dalje može pasti."
+  }
+}

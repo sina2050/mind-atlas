@@ -1,0 +1,830 @@
+{
+  "overview": {
+    "title": "¿Cuántas inteligencias hay?",
+    "eyebrow": "El mapa",
+    "tagline": "La respuesta depende de la lente científica. La psicometría ve una jerarquía. La educación ve un conjunto de talentos. Este atlas sostiene las dos.",
+    "operations": [
+      "Distinguir el factor g, las inteligencias múltiples y los modelos triárquico y emocional",
+      "Leer una afirmación científica sin reducirla a un eslogan"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "No hay un recuento único y zanjado de las inteligencias humanas. El número que se obtiene depende del paradigma con el que se mire. Eso no es un fracaso de la ciencia. Es una señal de que «inteligencia» nombra más de una clase de cosa: un factor psicométrico, un potencial biopsicológico, una habilidad práctica y una competencia emocional."
+      },
+      {
+        "type": "p",
+        "text": "En la psicometría y la psicología cognitiva contemporáneas, el consenso no es que la mente se parta en motores del todo independientes. Es que las capacidades cognitivas forman una jerarquía. En la cima está un factor general —el g de Spearman—, formalizado hoy en el modelo de Cattell–Horn–Carroll (CHC). El CHC describe tres estratos: la inteligencia general (estrato III), unos 16 a 18 dominios amplios (estrato II) y más de 70 habilidades estrechas (estrato I)."
+      },
+      {
+        "type": "p",
+        "text": "Frente a ese cuadro unitario y jerárquico está el marco pluralista más influyente en la educación: la teoría de las inteligencias múltiples de Howard Gardner. Gardner define la inteligencia como un potencial biopsicológico para procesar un tipo concreto de información, que se activa en un entorno cultural para resolver problemas o crear productos que una cultura valora. En la actualidad reconoce ocho inteligencias y una novena candidata —la inteligencia existencial—, a la que ha llamado «media inteligencia» porque la evidencia neural es más débil."
+      },
+      {
+        "type": "h",
+        "text": "Otros dos mapas que conviene conservar"
+      },
+      {
+        "type": "p",
+        "text": "La teoría triárquica de la inteligencia exitosa de Robert Sternberg introduce otro corte: analítica, creativa y práctica. El modelo de habilidad de la inteligencia emocional de John Mayer y Peter Salovey añade un cuarto mapa, con cuatro ramas sucesivas: percibir, usar, comprender y gestionar la emoción."
+      },
+      {
+        "type": "callout",
+        "title": "Cómo está organizado este atlas",
+        "text": "Estudia primero los modelos científicos, recorre después las nueve modalidades de Gardner enteras, y luego Sternberg y la inteligencia emocional. El último capítulo es la evidencia: qué se sostiene, qué no, y por qué el entrenamiento sigue importando aunque g sea real."
+      },
+      {
+        "type": "h",
+        "text": "Qué puede significar, con honestidad, «entrenar la inteligencia»"
+      },
+      {
+        "type": "p",
+        "text": "Ningún programa serio puede prometer elevar de forma drástica y permanente una puntuación global de CI con un puñado de acertijos. Lo que sí se puede entrenar —con fiabilidad— son las operaciones dentro de un dominio: precisión sintáctica, descomposición espacial, temporización propioceptiva, oído armónico, toma de perspectiva, control metacognitivo. Esas operaciones son las piezas de trabajo de la inteligencia, ya se traten como habilidades estrechas del CHC o como modalidades gardnerianas."
+      },
+      {
+        "type": "p",
+        "text": "Esta aplicación está hecha como guía de campo, no como test clínico. Primero la teoría. Los recorridos de práctica vendrán después, una modalidad cada vez."
+      }
+    ]
+  },
+  "chc": {
+    "title": "El motor psicométrico",
+    "eyebrow": "Teoría CHC",
+    "tagline": "Un factor general arriba, dominios amplios en el medio, decenas de habilidades estrechas debajo.",
+    "operations": [
+      "Nombrar los tres estratos del CHC",
+      "Explicar la variedad positiva sin mística"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Si se pasa a un grupo de personas una batería de tests cognitivos variados —verbales, numéricos, espaciales, lógicos, de memoria—, aparece un patrón terco. Las puntuaciones correlacionan de forma positiva. Quien rinde bien en lógica tiende, en promedio, a rendir mejor que el azar también en vocabulario y en rotación mental. Spearman llamó a esto la variedad positiva. El análisis factorial extrae de ahí un factor general, g, que da cuenta de una parte grande de la varianza compartida."
+      },
+      {
+        "type": "p",
+        "text": "El modelo de Cattell–Horn–Carroll es la síntesis operativa de esa tradición. No niega los talentos especializados. Los anida."
+      },
+      {
+        "type": "h",
+        "text": "Tres estratos"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Estrato III — inteligencia general (g). El motor cognitivo común.",
+          "Estrato II — habilidades amplias: razonamiento fluido (Gf), conocimiento cristalizado (Gc), procesamiento visual (Gv), memoria de trabajo a corto plazo (Gsm / Gwm), velocidad de procesamiento (Gs), procesamiento auditivo (Ga), almacenamiento y recuperación a largo plazo (Glr), lectura y escritura (Grw), conocimiento cuantitativo (Gq) y varias más, en total unos 16–18 dominios, según la revisión.",
+          "Estrato I — más de 70 habilidades estrechas: razonamiento inductivo, conocimiento léxico, visualización, amplitud de memoria, y así sucesivamente."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "El razonamiento fluido es la capacidad de resolver problemas nuevos sin apoyarse en un contenido aprendido. El conocimiento cristalizado es el residuo de la educación y de la cultura: vocabulario, información general, comprensión verbal. El procesamiento visual cubre la rotación mental y la exploración espacial. Estos nombres te sonarán cuando llegues a Gardner. La tesis psicométrica es que son facetas correlacionadas de un solo sistema, no módulos sellados."
+      },
+      {
+        "type": "quote",
+        "text": "El CHC integra un factor general con capacidades cognitivas específicas sin partir de forma artificial la mente en partes autónomas."
+      },
+      {
+        "type": "h",
+        "text": "Por qué importa esto para el entrenamiento"
+      },
+      {
+        "type": "p",
+        "text": "Si g es real, cabe esperar transferencia: una práctica que de verdad grave la memoria de trabajo, el control de la atención y la estructura abstracta ayudará a menudo a las tareas vecinas. Si g es real, cabe esperar también límites: una semana de Sudoku no reconstruye el conocimiento cristalizado, y una lista de vocabulario no crea visualización espacial. El blanco honesto del entrenamiento es la habilidad estrecha, con una esperanza modesta de transferencia cercana, no la fantasía de cambiar el motor entero."
+      },
+      {
+        "type": "callout",
+        "title": "Guarda este capítulo en un bolsillo",
+        "text": "Cuando una página posterior hable de «inteligencia musical» o de «inteligencia corporal-cinestésica», léela como una agrupación de operaciones culturalmente útil. Después plantea la pregunta del CHC: ¿qué habilidades amplias y estrechas se están usando de verdad?"
+      }
+    ]
+  },
+  "gardner": {
+    "title": "Estructuras de la mente",
+    "eyebrow": "Gardner",
+    "tagline": "Ocho inteligencias reconocidas y una novena candidata, cada una un modo de procesar un tipo concreto de información.",
+    "operations": [
+      "Enunciar la definición de inteligencia de Gardner",
+      "Enumerar los criterios de inclusión de una inteligencia nueva"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "En Frames of Mind (1983), Howard Gardner propuso siete inteligencias. En 1995 añadió la inteligencia naturalista. Más tarde articuló la inteligencia existencial como novena dimensión candidata. El proyecto no era inventar un test de CI más amable. Era sostener que la tradición psicométrica había estrechado «inteligencia» hasta las destrezas que la escuela ya premia —lenguaje y lógica— y había ignorado capacidades igual de estructuradas que las culturas llevan milenios entrenando."
+      },
+      {
+        "type": "quote",
+        "text": "La inteligencia es un potencial biopsicológico para procesar información que puede activarse en un entorno cultural para resolver problemas o crear productos que tienen valor en una cultura.",
+        "cite": "Howard Gardner"
+      },
+      {
+        "type": "h",
+        "text": "Los criterios de inclusión"
+      },
+      {
+        "type": "p",
+        "text": "Gardner no añadía una inteligencia nueva porque sonara inspiradora. Cada candidata tenía que superar un conjunto exigente de pruebas: una trayectoria de desarrollo distintiva, una justificación evolutiva, operaciones nucleares identificables, la posibilidad de codificarse en un sistema simbólico y evidencia neuropsicológica, incluido el patrón de déficits tras un daño cerebral focal, que puede respetar una capacidad y lesionar otra."
+      },
+      {
+        "type": "h",
+        "text": "Las nueve de este atlas"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Lingüística — significado, sintaxis, sonido y uso de la lengua.",
+          "Lógico-matemática — deducción, inducción, número y estructura causal.",
+          "Visual-espacial — ver, rotar y orientarse entre formas en el espacio.",
+          "Corporal-cinestésica — control preciso del cuerpo y de los objetos.",
+          "Musical — altura, ritmo, timbre y estructura armónica.",
+          "Interpersonal — leer otras mentes y responder a ellas.",
+          "Intrapersonal — autoconocimiento ajustado y autorregulación.",
+          "Naturalista — clasificar formas vivas, terrenos y patrones en sistemas complejos.",
+          "Existencial (candidata) — plantear las preguntas últimas y permanecer en ellas."
+        ]
+      },
+      {
+        "type": "h",
+        "text": "Dos candidatos que dejó aparte"
+      },
+      {
+        "type": "p",
+        "text": "La inteligencia pedagógica —la capacidad de enseñar, de diagnosticar la comprensión actual de otra persona y de ordenar el conocimiento— se solapa tanto con la destreza interpersonal y la lingüística que Gardner se negó a separarla. La inteligencia moral la rechazó con más dureza. La inteligencia, en su uso, es una capacidad de procesar información. La moral es un juicio de valor sobre cómo se usan esas capacidades. Las culturas discrepan en lo segundo de un modo en que no discrepan en lo primero."
+      },
+      {
+        "type": "callout",
+        "title": "Léelo con generosidad y con escepticismo",
+        "text": "Los nueve capítulos siguientes toman cada modalidad en serio: operaciones, correlatos neurales, profesiones y un problema trabajado. El capítulo final de teoría vuelve con la crítica psicométrica. Hacen falta las dos mitades."
+      }
+    ]
+  },
+  "linguistic": {
+    "title": "Inteligencia lingüística",
+    "eyebrow": "Gardner I",
+    "tagline": "Sensibilidad al significado, al orden, al sonido y al uso: las cuatro piezas de trabajo de la lengua.",
+    "operations": [
+      "Semántica",
+      "Sintaxis",
+      "Fonología",
+      "Pragmática"
+    ],
+    "neural": [
+      "Corteza del lenguaje del hemisferio izquierdo",
+      "Área de Broca — articulación y sintaxis",
+      "Área de Wernicke — procesamiento semántico"
+    ],
+    "professions": [
+      "Escritor",
+      "Periodista",
+      "Abogado",
+      "Lingüista",
+      "Traductor",
+      "Editor"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia lingüística no es «ser hablador». Es una sensibilidad estructurada a cuatro capas de la lengua a la vez: qué significan las palabras (semántica), cómo se ordenan (sintaxis), cómo suenan y qué ritmo llevan (fonología) y para qué se usan en una situación (pragmática)."
+      },
+      {
+        "type": "p",
+        "text": "Quien maneja bien esta modalidad puede desmontar un párrafo denso, sostener interpretaciones en competencia y reconstruir la frase de modo que solo sobreviva una lectura. También puede hacer lo inverso: llevar un relato complejo sin soltar su hilo causal. La destreza es análisis y transmisión, no adorno."
+      },
+      {
+        "type": "h",
+        "text": "Qué está haciendo el sistema nervioso"
+      },
+      {
+        "type": "p",
+        "text": "El sustrato clásico está en el hemisferio izquierdo: la región de Broca para la articulación y la estructura sintáctica, la de Wernicke para el significado. Una lesión puede disociarlas —sinsentido fluido, o habla trabajosa pero con sentido—, y esa es una razón por la que Gardner trató el lenguaje como inteligencia candidata y no como un «CI verbal» genérico."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los ejercicios útiles no son fichas de vocabulario. Son operaciones sobre la ambigüedad, la compresión y el argumento: reescribir una norma de modo que no se pueda burlar; recuperar la premisa que falta en un artículo de opinión; quitarle el ritmo a un párrafo y devolverle el ritmo sin cambiar la afirmación. Los módulos de práctica que vienen se apoyarán en esas operaciones."
+      }
+    ],
+    "example": {
+      "title": "Ambigüedad lingüística y análisis retórico",
+      "prompt": "Analiza el enunciado: «El ministro declaró que el Gobierno dejaría de financiar el proyecto de infraestructuras solo cuando la revisión ambiental demostrara de forma inequívoca que resultaba perjudicial». Explica cómo la colocación sintáctica de «solo cuando» crea una ambigüedad operativa, y reescribe la frase para eliminar las lecturas múltiples.",
+      "answer": "La oración introducida por «solo cuando» deja sin aclarar la línea de base operativa por defecto. No se especifica si la financiación continúa hasta que aparezcan hallazgos perjudiciales, o si la financiación ya está suspendida y se detendrá de forma permanente al confirmarse. El inicio temporal del cese queda indefinido. Una revisión precisa: «El Gobierno mantendrá la financiación de la infraestructura durante todo el periodo de evaluación; no obstante, la financiación cesará de inmediato y de forma permanente si la revisión ambiental establece un daño ecológico inequívoco»."
+    }
+  },
+  "logical-mathematical": {
+    "title": "Inteligencia lógico-matemática",
+    "eyebrow": "Gardner II",
+    "tagline": "Deducción, inducción, número y causa: la capacidad de seguir una estructura hasta que se rompe o se sostiene.",
+    "operations": [
+      "Demostración deductiva",
+      "Patrón inductivo",
+      "Legalidad numérica",
+      "Análisis causal"
+    ],
+    "neural": [
+      "Redes parietofrontales bilaterales",
+      "Surco intraparietal — magnitud numérica",
+      "Corteza prefrontal dorsolateral — memoria de trabajo y evaluación de reglas"
+    ],
+    "professions": [
+      "Matemático",
+      "Ingeniero de software",
+      "Lógico",
+      "Científico",
+      "Actuario",
+      "Criptógrafo"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia lógico-matemática es la capacidad de formar hipótesis, conducir demostraciones formales, advertir regularidades numéricas y seguir una causa. Incluye tanto el trabajo lento de la deducción como el salto de la inducción: ver que un patrón local es un caso de una ley."
+      },
+      {
+        "type": "p",
+        "text": "La resolución algorítmica de problemas pertenece a este apartado: no la memorización de un truco, sino la capacidad de formular un invariante y mantenerlo verdadero en cada caso. El problema de las 100 bombillas, más abajo, es un clásico porque la aritmética es trivial y el invariante no."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La magnitud numérica depende en gran medida del surco intraparietal. Mantener una regla en mente mientras se ponen a prueba los casos es trabajo de la corteza prefrontal dorsolateral. Esas redes son bilaterales, lo que recuerda que la «lógica del hemisferio izquierdo» es un eslogan de revista, no un mapa."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "La práctica útil obliga a nombrar el principio antes de calcular. Demuestra el porqué y después cuenta. Los ejercicios que vienen mezclarán invariantes de teoría de números, satisfacción de restricciones y demostraciones cortas que fallan si una hipótesis oculta queda sin formular."
+      }
+    ],
+    "example": {
+      "title": "Lógica algorítmica y un invariante deductivo",
+      "prompt": "Tienes 100 bombillas, todas apagadas al principio, numeradas del 1 al 100. Haces 100 pasadas. En la pasada k conmutas cada bombilla k-ésima. Tras las 100 pasadas, ¿qué bombillas numeradas siguen encendidas, y qué principio matemático lo dicta?",
+      "answer": "Las bombillas que siguen encendidas son los cuadrados perfectos: 1, 4, 9, 16, 25, 36, 49, 64, 81 y 100. Una bombilla termina encendida si y solo si se conmuta un número impar de veces. El número de conmutaciones es igual al número de divisores positivos. Los divisores suelen venir en pares distintos, así que el recuento es par. Un cuadrado perfecto tiene un divisor emparejado consigo mismo (√n), así que el recuento es impar. Solo los cuadrados siguen encendidos."
+    }
+  },
+  "spatial": {
+    "title": "Inteligencia visual-espacial",
+    "eyebrow": "Gardner III",
+    "tagline": "Ver el mundo, rotarlo, cortarlo y encontrar un camino a través de él, sin mover el objeto.",
+    "operations": [
+      "Rotación mental",
+      "Proyección 3D a partir de 2D",
+      "Codificación visual",
+      "Navegación espacial"
+    ],
+    "neural": [
+      "Vía visual dorsal — la vía del «dónde»",
+      "Lóbulo parietal derecho",
+      "Corteza visual primaria en el lóbulo occipital",
+      "Cartografía hipocampal del espacio"
+    ],
+    "professions": [
+      "Arquitecto",
+      "Cartógrafo",
+      "Piloto",
+      "Cirujano",
+      "Diseñador industrial",
+      "Ingeniero gráfico"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia visual-espacial es la capacidad de percibir el mundo visual, manipular formas en la mente, rotarlas, sacar secciones y orientarse. Incluye traducir un dibujo plano a un sólido, y un sólido de nuevo a un plano."
+      },
+      {
+        "type": "p",
+        "text": "No es lo mismo que tener buen ojo para el color. Alguien puede tener un gusto afinado y, aun así, ser incapaz de sostener un octaedro regular en la mente el tiempo suficiente para saber cómo es un corte a media altura. La operación es una simulación."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La vía dorsal a través de la corteza parietal lleva la localización espacial y el movimiento. El hipocampo contribuye a los mapas cognitivos. Una lesión del parietal derecho puede devastar la construcción espacial y dejar el lenguaje casi intacto: otro de los argumentos de disociación de Gardner."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los ejercicios que vienen pedirán secciones, desarrollos de poliedros, inversiones especulares y compresión de rutas. El papel y el lápiz siguen sin rival. También cerrar los ojos y rotar el objeto hasta que una cara quede plana."
+      }
+    ],
+    "example": {
+      "title": "Descomposición 3D y una sección",
+      "prompt": "Un octaedro regular opaco descansa con una cara triangular a ras sobre una mesa. Un plano lo corta en paralelo a la mesa, exactamente a media distancia entre la cara de apoyo y el vértice superior paralelo más alto. ¿Cuál es la forma bidimensional exacta de la intersección?",
+      "answer": "Un hexágono regular. Un octaedro regular tiene ocho caras triangulares equiláteras en pares paralelos opuestos. Apoyarlo sobre una cara deja la cara opuesta paralela arriba. Un corte horizontal a media altura encuentra las seis caras laterales. La simetría rotacional de orden tres en torno al eje vertical, más la igual distancia a ambas bases, produce seis aristas iguales y ángulos interiores iguales: un hexágono regular."
+    }
+  },
+  "bodily-kinesthetic": {
+    "title": "Inteligencia corporal-cinestésica",
+    "eyebrow": "Gardner IV",
+    "tagline": "El cuerpo como instrumento: propiocepción, temporización y la corrección en bucle cerrado de un movimiento que ya está en el aire.",
+    "operations": [
+      "Control motor grueso y fino",
+      "Integración propioceptiva",
+      "Equilibrio",
+      "Temporización espaciotemporal"
+    ],
+    "neural": [
+      "Corteza motora primaria (circunvolución precentral)",
+      "Ganglios basales — secuenciación de patrones motores",
+      "Cerebelo — calibración de la fluidez y la precisión"
+    ],
+    "professions": [
+      "Deportista",
+      "Bailarín",
+      "Microcirujano",
+      "Restaurador",
+      "Artesano",
+      "Instrumentista"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia corporal-cinestésica es la capacidad de manipular objetos y de gobernar el propio cuerpo con precisión. Incluye los movimientos amplios del deporte y de la danza y los microscópicos de la cirugía y de la restauración. La mitad oculta es la propiocepción: saber dónde está una articulación sin mirar."
+      },
+      {
+        "type": "p",
+        "text": "Los críticos psicométricos suelen reclasificarla como un talento sensomotor y no como una «inteligencia de razonamiento». Para el entrenamiento, el rótulo importa menos que la operación. Una corrección de 100 milisegundos en un lanzamiento sigue siendo un proceso de información estructurado, esté o no en una batería de CI."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La corteza motora primaria emite la orden. Los ganglios basales secuencian el patrón. El cerebelo calibra sin pausa el tiempo y la fuerza. Los husos musculares y los órganos tendinosos de Golgi aportan el flujo aferente. Cuando ese bucle llega tarde, la carga la asumen los ligamentos."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los módulos que vienen no pueden ponerte una jabalina en la mano a través del teléfono. Sí pueden entrenar el lado analítico de la destreza: nombrar la compensación, secuenciar una respuesta en bucle cerrado y construir un modelo mental de la cadena cinética, de modo que la práctica física, cuando la hagas, tenga un blanco."
+      }
+    ],
+    "example": {
+      "title": "Temporización neuromuscular y compensación biomecánica",
+      "prompt": "Durante la fase de aceleración de un lanzamiento de jabalina por encima de la cabeza, el pie de apoyo delantero del atleta resbala lateralmente 5 centímetros al contactar con el suelo. Describe las compensaciones propioceptivas y mecánicas en bucle cerrado que el sistema neuromuscular debe ejecutar en 100 milisegundos para conservar la trayectoria del lanzamiento y proteger los ligamentos colaterales.",
+      "answer": "Los mecanorreceptores del tobillo y de la rodilla (órganos tendinosos de Golgi, husos musculares) envían una salva aferente rápida por el tracto espinocerebeloso. (1) Estabilización: el peroneus longus, el tibialis anterior y el cuádriceps se cocontraen, rigidizan la rodilla y la articulación subastragalina frente al par en valgo y descargan el ligamento colateral medial. (2) Redistribución: el gluteus medius contralateral y los oblicuos desplazan la pelvis hacia atrás y recentran la masa sobre la base de sustentación. (3) Cadena cinética: el hombro retrasa levemente la rotación interna del húmero y prolonga la contracción excéntrica del dorsal ancho, y sustituye con flexión del tronco la fuerza de reacción del suelo perdida, de modo que se conserva la velocidad de suelta."
+    }
+  },
+  "musical": {
+    "title": "Inteligencia musical",
+    "eyebrow": "Gardner V",
+    "tagline": "Altura, ritmo, timbre y armonía: oír la estructura en el tiempo y después cambiarla a propósito.",
+    "operations": [
+      "Discriminación de la altura",
+      "Compás y ritmo",
+      "Modulación armónica",
+      "Timbre"
+    ],
+    "neural": [
+      "Giro temporal superior derecho",
+      "Giro de Heschl — corteza auditiva primaria",
+      "Regiones premotoras del acoplamiento auditivo-motor"
+    ],
+    "professions": [
+      "Compositor",
+      "Director de orquesta",
+      "Instrumentista",
+      "Productor",
+      "Ingeniero de sonido",
+      "Acústico"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia musical es la capacidad de percibir, analizar, crear y transformar elementos musicales: altura, ritmo, tempo, armonía y timbre. Quien maneja bien esta modalidad oye un intervalo falso como un corrector ve una palabra que falta. También oye lo que una modulación va a costar a las voces internas."
+      },
+      {
+        "type": "p",
+        "text": "Como la destreza corporal, la capacidad musical suele archivarse entre los psicómetras como un talento especializado. La réplica de Gardner es evolutiva y neurológica: la música tiene operaciones nucleares, un sistema simbólico (la notación), una trayectoria de aprendizaje característica y una base neural en parte disociable."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La corteza auditiva primaria (giro de Heschl) y el giro temporal superior derecho llevan gran parte de la altura y del contorno. La corteza premotora acopla lo que se oye con lo que se puede tocar. Por ese acoplamiento, la lectura silenciosa de una partitura puede activar áreas motoras en un músico entrenado."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los ejercicios que vienen empezarán en el papel: conducción de voces a cuatro partes, detección de quintas paralelas, nombre de la función de una dominante secundaria y dictado rítmico. El entrenamiento del oído es la tarea larga; el análisis es la parte que un atlas puede empezar de inmediato."
+      }
+    ],
+    "example": {
+      "title": "Modulación tonal y conducción armónica de las voces",
+      "prompt": "En una escritura SATB a cuatro voces modulas de sol mayor a mi menor mediante una dominante secundaria (Si7). Si el soprano mantiene la sensible (re♯), explica las restricciones de conducción de voces para el tenor y el alto cuando el acorde resuelve en la tríada de tónica de mi menor, sin quintas paralelas ni cruces de voces.",
+      "answer": "Si7 (si–re♯–fa♯–la) hacia mi menor (mi–sol–si): (1) El re♯ del soprano resuelve ascendiendo un semitono a mi. (2) La séptima del acorde, la, en el alto, resuelve por grado conjunto descendente a sol, que aporta la tercera menor. (3) El tenor mantiene el fa♯. Para evitar quintas paralelas con un bajo que va de si a mi, el tenor debe bajar a mi o subir a si. Bajar a mi da una tónica triplicada con la tercera presente: acorde completo, sin quintas consecutivas y sin solapamiento."
+    }
+  },
+  "interpersonal": {
+    "title": "Inteligencia interpersonal",
+    "eyebrow": "Gardner VI",
+    "tagline": "Las otras mentes como sistemas legibles: intención, afecto, estatus y la frase que baja la temperatura sin bajar el criterio.",
+    "operations": [
+      "Teoría de la mente",
+      "Lectura no verbal",
+      "Empatía",
+      "Negociación y desescalada"
+    ],
+    "neural": [
+      "Sistema de neuronas espejo",
+      "Corteza prefrontal medial",
+      "Unión temporoparietal (TPJ)",
+      "Amígdala"
+    ],
+    "professions": [
+      "Diplomático",
+      "Mediador",
+      "Responsable de recursos humanos",
+      "Psicoterapeuta",
+      "Líder político",
+      "Profesor"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia interpersonal es la capacidad de reconocer, comprender y responder a los estados, las intenciones, los motivos y los sentimientos de otras personas. Incluye el dato menudo de la microexpresión, el tono y la postura, y el trabajo mayor del conflicto: nombrar la amenaza latente bajo la queja explícita."
+      },
+      {
+        "type": "p",
+        "text": "Esta modalidad correlaciona con la personalidad (amabilidad, extraversión) más que algunas otras entradas de Gardner. Aun así se puede entrenar como destreza. Los diplomáticos se hacen, en parte, ensayando."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La teoría de la mente —representar que otra persona tiene un modelo distinto del mundo— depende de la corteza prefrontal medial y de la unión temporoparietal. La amígdala marca la saliencia y la amenaza. Los sistemas de espejo sostienen una estimación rápida y corporal de lo que la otra persona está haciendo. Nada de esto es leer la mente. Es inferencia estructurada bajo presión de tiempo."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los escenarios que vienen no darán el «sentimiento correcto» y pedirán la frase siguiente: validar lo que está en juego de forma latente, mantener la rendición de cuentas y no picar el anzuelo del argumento de superficie. El ejemplo de abajo es la plantilla."
+      }
+    ],
+    "example": {
+      "title": "Desescalada de un interlocutor y motivo latente",
+      "prompt": "En una revisión operativa de urgencia, el arquitecto principal de producto dice: «La dirección está saboteando de forma activa al equipo de ingeniería al recortar los ciclos de control de calidad, y me niego a firmar esta versión». En lugar de discutir los calendarios de pruebas, identifica la amenaza latente y redacta una respuesta verbal inmediata que baje la hostilidad sin soltar la rendición de cuentas.",
+      "answer": "El estallido no es una disputa técnica. Es una defensa contra la responsabilidad personal. El arquitecto espera un fallo en producción y cree que se está colocando al equipo para que cargue con la culpa. No discutas la palabra «sabotaje». Habla de lo que está en juego: «Tu firma es tu reputación técnica, y no se te pedirá que avales una versión cuyos riesgos están ocultos. Pongamos las lagunas exactas de control de calidad que ves en un registro formal de riesgos. Si la dirección sigue adelante, la responsabilidad operativa se queda en el comité ejecutivo, no en los responsables técnicos. Muéstranos los tres recorridos de prueba que no se pueden saltar»."
+    }
+  },
+  "intrapersonal": {
+    "title": "Inteligencia intrapersonal",
+    "eyebrow": "Gardner VII",
+    "tagline": "Un modelo de trabajo de uno mismo: afecto, sesgo, límites y el protocolo que impide que el ego conduzca la decisión siguiente.",
+    "operations": [
+      "Metacognición",
+      "Diferenciación afectiva",
+      "Autorregulación",
+      "Elección alineada con los valores"
+    ],
+    "neural": [
+      "Corteza cingulada anterior — conflicto y error",
+      "Ínsula anterior — interocepción",
+      "Corteza prefrontal ventromedial — autovaloración"
+    ],
+    "professions": [
+      "Filósofo",
+      "Psicoanalista",
+      "Memorialista",
+      "Investigador",
+      "Planificador estratégico"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La inteligencia intrapersonal es una autoconciencia precisa: de la emoción, de los límites personales, de los valores, de la motivación y del sesgo cognitivo, más la capacidad de regular ese clima interior el tiempo suficiente para actuar conforme a la propia integridad."
+      },
+      {
+        "type": "p",
+        "text": "La operación nuclear es la metacognición: pensar sobre el propio pensamiento sin tratar el pensamiento como una orden. Una ola de ansiedad cuando una tesis se rompe es información sobre el cuerpo. No es información sobre el mercado."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La corteza cingulada anterior señala el conflicto y el error. La ínsula cartografía el estado interno del cuerpo. La corteza prefrontal ventromedial contribuye a cómo se valora el yo y a cómo se pesan las decisiones frente a ese yo. Un daño aquí puede dejar intactos los tests de razonamiento y destrozar la elección en la vida real: una disociación en la que Gardner se apoyó."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los módulos que vienen serán protocolos, no estados de ánimo: etiqueta la interocepción, nombra el sesgo, ejecuta un contrafactual que retire el coste hundido. El ejemplo de inversión de abajo es el patrón."
+      }
+    ],
+    "example": {
+      "title": "Sesgo metacognitivo y regulación emocional",
+      "prompt": "Una tesis de inversión que llevas seis meses construyendo queda rota por una regulación nueva. Sientes una ola física de ansiedad y el impulso de buscar datos marginales que demostrarían que el modelo aún puede funcionar. Formula un protocolo intrapersonal que separe la preservación del ego de la decisión financiera.",
+      "answer": "Tres fases. (1) Etiquetado interoceptivo: nombra las vísceras —ritmo cardiaco, estómago— sin tratarlas como una guía. «Esto es amenaza al ego y aversión a la pérdida, disparadas por el coste hundido y por el error público». (2) Desarticulación del sesgo: la búsqueda de datos marginales que confirmen es sesgo de confirmación que reduce la disonancia, no una búsqueda de la verdad. (3) Reinicio epistémico: «Si hoy tuviera cero capital en este activo, ¿lo compraría?». Si la respuesta honesta es no, activa el corte de pérdidas y escribe una autopsia del punto ciego regulatorio."
+    }
+  },
+  "naturalistic": {
+    "title": "Inteligencia naturalista",
+    "eyebrow": "Gardner VIII",
+    "tagline": "La mente que clasifica el mundo vivo y, en una ciudad, la mente que detecta la anomalía en un sistema complejo.",
+    "operations": [
+      "Clasificación taxonómica",
+      "Detección de patrones en ecosistemas",
+      "Discriminación morfológica",
+      "Detección de anomalías en sistemas complejos"
+    ],
+    "neural": [
+      "Corteza occipitotemporal ventral",
+      "Giro fusiforme — categorización visual experta",
+      "Regiones parietales que sostienen la clasificación espacial"
+    ],
+    "professions": [
+      "Biólogo",
+      "Ecólogo",
+      "Geólogo",
+      "Agrónomo",
+      "Veterinario",
+      "Botánico",
+      "Meteorólogo"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Añadida en 1995, la inteligencia naturalista es la pericia en reconocer, distinguir y clasificar plantas, animales, formas del relieve, tiempo atmosférico y patrones ecológicos. Gardner señaló más tarde la traducción urbana: el mismo motor taxonómico puede clasificar anomalías en datos complejos, porque la operación es discriminación bajo una jerarquía, no un apego a los bosques."
+      },
+      {
+        "type": "p",
+        "text": "La evolución convergente es una sonda perfecta de esta modalidad. Dos organismos pueden parecer hermanos y pertenecer a reinos de estrategia distintos. La inteligencia está en rechazar el primer parecido y preguntar qué está haciendo la savia."
+      },
+      {
+        "type": "h",
+        "text": "Correlatos neurales"
+      },
+      {
+        "type": "p",
+        "text": "La corteza occipitotemporal ventral, en especial el giro fusiforme, sostiene la categorización visual experta: caras, especies, coches, aves, según el entrenamiento. La destreza naturalista es en gran parte una taxonomía visual entrenada con un árbol conceptual detrás."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los ejercicios que vienen emparejarán parecidos, pedirán el rasgo diagnóstico y exigirán después el porqué evolutivo. El trabajo de campo es el verdadero maestro. El atlas puede construir el hábito de mirar dos veces."
+      }
+    ],
+    "example": {
+      "title": "Clasificación taxonómica y adaptación ecológica",
+      "prompt": "En un ecosistema árido que no conoces encuentras dos suculentas que parecen casi idénticas: tallos verdes gruesos, áfilos y acostillados, con grupos de espinas agudas. El ejemplar X, al pincharlo, segrega una savia mucilaginosa transparente. El ejemplar Y exuda un látex lechoso y tóxico. Nombra sus familias y explica por qué se parecen a pesar de la divergencia evolutiva.",
+      "answer": "X es Cactaceae (cactáceas verdaderas), sobre todo del Nuevo Mundo, con mucílago no tóxico y areolas de las que salen las espinas. Y es Euphorbiaceae (euforbias suculentas), en gran parte de zonas áridas del Viejo Mundo, con látex diterpénico tóxico como defensa química. El parecido es evolución convergente. Las mismas presiones —radiación, escasez de agua, herbivoría— produjeron de forma independiente la suculencia del tallo, la pérdida de hojas, la fotosíntesis CAM y las espinas para la defensa y como capa límite térmica."
+    }
+  },
+  "existential": {
+    "title": "Inteligencia existencial",
+    "eyebrow": "Gardner IX · candidata",
+    "tagline": "La capacidad de plantear las preguntas últimas —sentido, muerte, cosmos, conciencia— y de permanecer en ellas sin respuestas baratas.",
+    "operations": [
+      "Análisis ontológico",
+      "Razonamiento teleológico",
+      "Perspectiva desde el punto de vista cósmico",
+      "Compromiso irónico"
+    ],
+    "neural": [
+      "Redes corticales prefrontales y asociativas difusas: ningún «órgano» focal único de la filosofía"
+    ],
+    "professions": [
+      "Filósofo",
+      "Teólogo",
+      "Bioeticista",
+      "Cosmólogo teórico",
+      "Ensayista"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Gardner llamó a esto «media inteligencia». Cumple pruebas de desarrollo y fenomenológicas: los niños preguntan por qué hay algo en lugar de nada; las culturas construyen instituciones en torno a la muerte y al sentido; algunos adultos hacen de las preguntas una vida. Lo que le falta es una localización neural nítida. El pensamiento filosófico cabalga sobre redes prefrontales y asociativas distribuidas, no sobre un módulo que se pueda lesionar de forma aislada."
+      },
+      {
+        "type": "p",
+        "text": "Eso es una cautela científica, no un descarte. La operación es real: sostener a la vez una seriedad en primera persona acerca de los propios proyectos y una mirada en tercera persona desde la cual esos proyectos parecen arbitrarios, sin caer ni en el dogma ni en la resignación."
+      },
+      {
+        "type": "h",
+        "text": "Cómo se entrena"
+      },
+      {
+        "type": "p",
+        "text": "Los módulos que vienen serán problemas filosóficos cortos que exigen una postura práctica, no un eslogan. La absurdidad de Nagel, más abajo, es el prototipo: distingue la tesis del nihilismo y di después qué se supone que hay que hacer el lunes."
+      }
+    ],
+    "example": {
+      "title": "Paradoja ontológica y postura teleológica",
+      "prompt": "Thomas Nagel sostiene que la vida humana es absurda porque no podemos escapar de un choque entre la seriedad absoluta con la que vivimos y la posibilidad permanente de ver nuestros esfuerzos como arbitrarios. ¿En qué se diferencia esto del nihilismo, y qué postura práctica ante la acción se sigue de ello?",
+      "answer": "La absurdidad de Nagel no es nihilismo. El nihilismo dice que la vida carece de valor objetivo y que, por tanto, los propósitos no tienen sentido: un camino hacia la resignación. La absurdidad, para Nagel, es una colisión interna: podemos adoptar un punto de vista distanciado desde el cual el esfuerzo parece sin fundamento, y aun así no podemos dejar de esforzarnos. La postura que se sigue es la ironía existencial. Saber que las ambiciones carecen de fundamento cósmico libera a una persona del dogma, y aun así permite un compromiso pleno, sostenido con una humildad ligera acerca de su lugar en el universo."
+    }
+  },
+  "sternberg": {
+    "title": "Inteligencia exitosa",
+    "eyebrow": "Sternberg",
+    "tagline": "Analítica, creativa y práctica: tres componentes de una mente que no solo puntúa, sino que se desenvuelve.",
+    "operations": [
+      "Distinguir la inteligencia analítica, la creativa y la práctica",
+      "Nombrar el conocimiento tácito como núcleo del componente práctico"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Robert Sternberg (1985) sostuvo que la inteligencia que importa es la inteligencia exitosa: la capacidad de alcanzar los propios fines en un contexto sociocultural dado, adaptándose al entorno, dándole forma o eligiendo otro. Los tests que solo piden evaluar y comparar dejan fuera dos de las tres piezas de trabajo."
+      },
+      {
+        "type": "h",
+        "text": "Los tres componentes"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Analítica (componencial) — evaluar, comparar, criticar, juzgar. Lo más cercano a lo que los tests convencionales ya miden.",
+          "Creativa (experiencial) — generar soluciones originales en situaciones nuevas, y automatizar el procesamiento de modo que lo que antes era difícil se vuelva fluido.",
+          "Práctica (contextual) — aplicar conocimiento tácito: el saber no oficial de un puesto de trabajo, una calle, una familia, una crisis. Adaptarse, dar forma o irse."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "El Sternberg Triarchic Abilities Test (STAT) se construyó para muestrear las tres. El trabajo psicométrico posterior ha encontrado a menudo que el STAT sigue cargando con fuerza sobre g: un recordatorio de que una distinción teórica no es automáticamente estadística. La distinción sigue siendo útil como diseño de entrenamiento: alguien puede ser un crítico agudo de los planes ajenos y quedarse paralizado cuando el muelle desvía mal los paquetes un 40 % por encima de la línea de base."
+      },
+      {
+        "type": "h",
+        "text": "Un problema analítico trabajado"
+      },
+      {
+        "type": "p",
+        "text": "Dos políticas energéticas. La política A subvenciona en un 30 % la adopción de vehículos eléctricos por parte del consumidor. La política B impone un impuesto al carbono de capital total equivalente en el punto de extracción de combustible fósil de la refinería. ¿Cuál tiene menor pérdida de peso muerto administrativa y mayor eficiencia en la reducción de las emisiones agregadas?"
+      },
+      {
+        "type": "p",
+        "text": "La política B es el instrumento más eficiente. Un impuesto en el cuello de botella de la extracción usa un control regulatorio ya existente, necesita poca aplicación a escala del consumidor y encarece cada producto petrolífero, de modo que responden la conducción, la logística y la calefacción. La política A subvenciona la producción de vehículos sin poner precio a las emisiones de la red, añade sobrecoste de cumplimiento y tiende a pagar a compradores acomodados que habrían comprado de todos modos."
+      },
+      {
+        "type": "h",
+        "text": "Un problema creativo trabajado"
+      },
+      {
+        "type": "p",
+        "text": "Diseña un protocolo de almacenamiento de datos y de comunicación para una sonda del espacio profundo que cruza una nebulosa de alta radiación, donde la memoria magnética y la memoria flash de estado sólido se degradan en cuestión de horas."
+      },
+      {
+        "type": "p",
+        "text": "Una respuesta seria: abandonar la memoria basada en carga. Grabar datos binarios y de orden superior como pozos refractivos tridimensionales submicrométricos en obleas de zafiro sintético, con láseres de femtosegundo. El zafiro conserva la integridad de la red bajo calor y radiación ionizante. Para leer, se hace girar el disco a través de un láser de a bordo; los fotodetectores convierten los patrones de interferencia en señales eléctricas justo a tiempo para la transmisión, y los datos no se aparcan mucho tiempo en el silicio."
+      },
+      {
+        "type": "h",
+        "text": "Un problema práctico trabajado"
+      },
+      {
+        "type": "p",
+        "text": "Un centro de distribución regional registra un 40 % más de paquetes mal encaminados que sus centros hermanos. El último responsable probó con amonestaciones escritas y carteles instructivos. Los errores subieron. El diagnóstico práctico casi nunca es «pereza». El mal encaminamiento con mucho caudal suele ser fatiga perceptiva, poco contraste visual y latencia del escáner. Recolorea las dársenas del muelle con iluminación de destino de alto contraste, sustituye las pistolas con cable por escáneres de anillo portátiles que den retroalimentación háptica inmediata, y rota al personal en ciclos de 90 minutos de clasificación, escaneo y trabajo con carretilla. Quitas el error en el origen sin frenar el muelle."
+      }
+    ]
+  },
+  "emotional": {
+    "title": "Cuatro ramas del sentir",
+    "eyebrow": "Inteligencia emocional",
+    "tagline": "No es un estado de ánimo, ni un rasgo de personalidad. Una habilidad medible con una secuencia: percibir, usar, comprender, gestionar.",
+    "operations": [
+      "Recorrer en orden las cuatro ramas de Mayer–Salovey",
+      "Separar la IE como habilidad del «EQ» de la psicología popular"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Peter Salovey y John Mayer (1990) definieron la inteligencia emocional como una capacidad cognitiva, operacionalizada más tarde en el MSCEIT (Mayer–Salovey–Caruso Emotional Intelligence Test). La industria popular del «EQ» suele reducir esto a extraversión más simpatía. El modelo de habilidad es más estricto, y es secuencial:"
+      },
+      {
+        "type": "p",
+        "text": "Percepción de la emoción → uso de la emoción para facilitar el pensamiento → comprensión de la emoción → gestión de la emoción."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Percibir — lectura ajustada de las señales afectivas en el rostro, la voz y el cuerpo.",
+          "Facilitar — usar un estado sentido para dirigir la atención y mejorar una tarea cognitiva, en lugar de tratar la emoción como ruido.",
+          "Comprender — descomponer mezclas, progresiones y el estado siguiente probable (la decepción que se endurece en cinismo, por ejemplo).",
+          "Gestionar — regulación consciente en uno mismo y en los demás al servicio de un fin, no la supresión del sentimiento como tal."
+        ]
+      },
+      {
+        "type": "h",
+        "text": "Un caso trabajado"
+      },
+      {
+        "type": "p",
+        "text": "La cancelación de un producto hace caer a un equipo del entusiasmo al distanciamiento sarcástico. Un responsable emocionalmente inteligente no impone la alegría."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Percibir: el silencio, las preguntas que faltan y el humor sarcástico en las reuniones de pie son duelo y vulnerabilidad, no desafío.",
+          "Facilitar: el ánimo agudo e insatisfecho es útil. Dirígelo a una autopsia real de las vulnerabilidades del proyecto.",
+          "Comprender: el esfuerzo no reconocido se convierte en sentirse infravalorado, y eso se endurece en cinismo como coraza frente a la siguiente decepción.",
+          "Gestionar: una retrospectiva estructurada nombra la cancelación sin maquillaje corporativo y después da al equipo capacidad de decidir: ellos eligen el siguiente problema técnico de alto impacto. El resentimiento no se encubre; se redirige hacia un propósito común."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Dónde queda esto en el atlas",
+        "text": "La inteligencia emocional se solapa con las modalidades interpersonal e intrapersonal de Gardner, y correlaciona con dimensiones de la personalidad (en especial neuroticismo / estabilidad emocional). Trátala como un conjunto de destrezas entrenado, no como un segundo CI."
+      }
+    ]
+  },
+  "debate": {
+    "title": "Qué dice de verdad la evidencia",
+    "eyebrow": "El ajuste de cuentas",
+    "tagline": "Gardner es un mapa educativo potente. La psicometría no le concede inteligencias independientes. Los dos hechos pueden ser ciertos.",
+    "operations": [
+      "Explicar la variedad positiva como problema para una teoría fuerte de las IM",
+      "Separar talento, personalidad y capacidad cognitiva"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "La teoría de Gardner se hizo popular en las escuelas porque es humana: le dice a un niño que no es rápido en álgebra que la mente tiene otras habitaciones. Ese es un instinto moral decente. Por sí solo no es un modelo validado de la arquitectura cognitiva."
+      },
+      {
+        "type": "h",
+        "text": "La variedad positiva, otra vez"
+      },
+      {
+        "type": "p",
+        "text": "El problema empírico central para una lectura fuerte de las inteligencias múltiples es la variedad positiva. Tests cognitivos diversos covarían. En Beyond g: Putting Multiple Intelligences Theory to the Test (2006), Beth Visser, Michael Ashton y Philip Vernon pasaron tareas de ejecución pensadas para muestrear los dominios de Gardner. El análisis factorial confirmatorio mostró que las tareas lingüísticas, lógico-matemáticas, espaciales, naturalistas e interpersonales cargaban de forma sustancial en el mismo factor g."
+      },
+      {
+        "type": "h",
+        "text": "Capacidad, destreza y personalidad no son el mismo objeto"
+      },
+      {
+        "type": "p",
+        "text": "Lynn Waterhouse (2006) y otros sostienen que Gardner ascendió al rango de «inteligencia» varios dominios que la psicología ya clasifica de forma más estrecha:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Las capacidades corporal-cinestésica y musical se comportan como talentos sensomotores y destrezas muy entrenadas, no como un mecanismo general de razonamiento.",
+          "Las capacidades interpersonal e intrapersonal se solapan con las dimensiones de los Cinco Grandes —extraversión, amabilidad, neuroticismo— más de lo que se solapan con el razonamiento fluido.",
+          "Las traducciones al aula derivaron a menudo hacia la industria de los estilos de aprendizaje (VAK). Décadas de pruebas muestran que ajustar la enseñanza a un supuesto «aprendiz cinestésico» no mejora los resultados reales."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "La teoría CHC ya tiene un lugar para el procesamiento visual, el procesamiento auditivo, el conocimiento cristalizado y así sucesivamente. No necesita declararlos inteligencias separadas para tomarlos en serio."
+      },
+      {
+        "type": "h",
+        "text": "Qué sigue mereciendo entrenamiento"
+      },
+      {
+        "type": "p",
+        "text": "Una arquitectura científica y un mapa pedagógico son herramientas distintas. En términos psicométricos hay un motor cognitivo general, estructurado como una jerarquía de capacidades relacionadas. En la práctica, los modelos pluralistas siguen siendo un recordatorio útil de que el potencial humano se muestra como talentos, papeles y logros culturales distintos, y de que un currículo que solo machaca vocabulario y álgebra deja operaciones sin entrenar."
+      },
+      {
+        "type": "quote",
+        "text": "Entrena la operación que tienes delante. No esperes a que se descubra una inteligencia nueva, y no finjas que el viejo factor g ha desaparecido porque lo decía un póster del aula."
+      },
+      {
+        "type": "h",
+        "text": "Fuentes sobre las que está construido este atlas"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Teoría de las capacidades cognitivas de Cattell–Horn–Carroll.",
+          "Howard Gardner, Frames of Mind (1983) y reformulaciones posteriores de las inteligencias múltiples.",
+          "Robert Sternberg, inteligencia triárquica / inteligencia exitosa (1985–).",
+          "Mayer, Salovey y Caruso, modelo de habilidad de la inteligencia emocional y MSCEIT.",
+          "Visser, Ashton y Vernon (2006), Beyond g.",
+          "Waterhouse (2006) y críticas afines a las IM como arquitectura cognitiva."
+        ]
+      }
+    ]
+  }
+}

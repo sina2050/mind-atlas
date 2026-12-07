@@ -1,0 +1,16 @@
+node_modules
+.android-sdk
+.jdk-21
+.gradle
+.vercel
+android-www
+android/**/build
+android/.gradle
+dist-play
+store-assets
+screenshots
+public/play
+android-signing
+*.aab
+*.apk
+*.jks

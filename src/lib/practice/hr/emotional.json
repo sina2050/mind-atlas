@@ -1,0 +1,1802 @@
+{
+  "ee-d1": {
+    "p": "Opažanje, kao prva grana, je:",
+    "c": [
+      "Točno čitanje emocije na licu, u glasu i tijelu",
+      "Motivacijski govor",
+      "Crta osobnosti zvana ljubaznost",
+      "Potiskivanje onoga što osjećaš"
+    ],
+    "e": "Prihvat signala. Još nije postupak, korištenje ni putanja."
+  },
+  "ee-d2": {
+    "p": "Korištenje emocije za olakšavanje mišljenja znači:",
+    "c": [
+      "Skrivanje raspoloženja",
+      "Usmjeravanje doživljenog stanja na podudaran kognitivni zadatak",
+      "Slažanje sa svakim osjećajem",
+      "Visok rezultat na ekstraverziji"
+    ],
+    "e": "Stanje već bira vrstu pažnje. Toj pažnji daj stvaran predmet."
+  },
+  "ee-d3": {
+    "p": "Razumijevanje emocije je:",
+    "c": [
+      "Bodrenje ljudi",
+      "Ispunjavanje kadrovskih obrazaca",
+      "Raščlamba mješavina, tijekova i vjerojatnog sljedećeg stanja",
+      "Kviz osobnosti"
+    ],
+    "e": "Putanje i mješavine. Nije zagrljaj i nije dijagnoza karaktera."
+  },
+  "ee-d4": {
+    "p": "Upravljanje emocijama je:",
+    "c": [
+      "Nikad ništa ne osjećati",
+      "Biti najljubaznija osoba u prostoriji",
+      "Osobnost, ne vještina",
+      "Regulacija u sebi i drugima u službi cilja"
+    ],
+    "e": "Regulacija usmjerena na cilj. Potiskivanje kao moralna pobjeda nije ta grana."
+  },
+  "ee-d5": {
+    "p": "Prva među četirima granama je:",
+    "c": [
+      "Opažanje — točno pročitaj sadašnje stanje",
+      "Upravljanje — prvo odaberi postupak",
+      "Razumijevanje — prvo prognoziraj cinizam",
+      "Korištenje — usmjeri raspoloženje koje nisi pročitao"
+    ],
+    "e": "Ne možeš koristiti, mapirati ni regulirati stanje koje nisi pročitao."
+  },
+  "ee-d6": {
+    "p": "Druga grana (korištenje / olakšavanje) stoji:",
+    "c": [
+      "Nakon upravljanja",
+      "Nakon opažanja, prije razumijevanja",
+      "Prije ikakvog čitanja prostorije",
+      "Umjesto razumijevanja"
+    ],
+    "e": "Najprije čitaj. Zatim stanje može biti alat. Zatim mapiraš kamo ide."
+  },
+  "ee-d7": {
+    "p": "Nakon otkazivanja, rijedak znak žalosti često je:",
+    "c": [
+      "Pisana ostavka",
+      "Tablica plaća",
+      "Šutnja, izostanak pitanja, sarkastičan rub",
+      "Zahtjev za više ljudi"
+    ],
+    "e": "Ono što nedostaje (pitanja) i ono što je oštro (rub) jesu podaci."
+  },
+  "ee-d8": {
+    "p": "Tretirati sarkazam kao slučajan šum:",
+    "c": [
+      "Poboljšava opažanje",
+      "MSCEIT to zahtijeva",
+      "Ljubaznost je",
+      "Propušta mogući znak stanja koje još moraš provjeriti"
+    ],
+    "e": "Znakovi su vjerojatnosni. Provjeri; ne odbacuj i ne pretjeruj u čitanju."
+  },
+  "ee-d9": {
+    "p": "Lice, glas i držanje zajedno jesu sirovina:",
+    "c": [
+      "Opažanja",
+      "Propisa",
+      "g-faktora",
+      "Marke ljubaznosti"
+    ],
+    "e": "Prva grana je prihvat tih signala i onoga što zajedno znače."
+  },
+  "ee-d10": {
+    "p": "Mračno, nezadovoljno raspoloženje najkorisnije je kad:",
+    "c": [
+      "Ga zabraniš u prostoriji",
+      "Njegovo traženje grešaka usmjeriš na stvarni post-mortem",
+      "Ga prekriješ obaveznom zabavom",
+      "Ga tretiraš kao dokaz lošeg karaktera"
+    ],
+    "e": "Olakšavanje koristi smjer koji raspoloženje već ima."
+  },
+  "ee-d11": {
+    "p": "Ljutnja, iskorištena a ne potisnuta, može:",
+    "c": [
+      "Dokazati da si dubok",
+      "Zamijeniti rad",
+      "Revidirati — već bira traženje grešaka",
+      "Jamčiti pošten postupak"
+    ],
+    "e": "Uskladi stanje sa zadatkom. Ljutnja revidira; ne sudi automatski dobro."
+  },
+  "ee-d12": {
+    "p": "Tuga, iskorištena a ne prekrivena, može:",
+    "c": [
+      "Podići glasnoću",
+      "Dobiti raspravu",
+      "Mjeriti ekstraverziju",
+      "Napraviti inventuru — već usporava i sužava na ono što je izgubljeno"
+    ],
+    "e": "Stanje bira tempo. Tom tempu dodijeli dopušten predmet."
+  },
+  "ee-d13": {
+    "p": "Radost, rabljena kao alat, pristaje uz:",
+    "c": [
+      "Istraživanje i generativno traženje",
+      "Forenzičku reviziju neuspjeha",
+      "Imenovanje smrti",
+      "Zaustavljanje gubitka"
+    ],
+    "e": "Usklađenost. Radost otvara; loš je alat za post-mortem."
+  },
+  "ee-d14": {
+    "p": "Uobičajena putanja nakon zanemarenog ulaganja je:",
+    "c": [
+      "Trenutačna odanost",
+      "Podcijenjenost → cinizam kao preventivna obrana",
+      "Automatska povišica",
+      "Lakše raspoloženje"
+    ],
+    "e": "Ta je mapa razumijevanje. Još nije potez upravljanja."
+  },
+  "ee-d15": {
+    "p": "Mješavina ljutnje i žalosti u jednom glasu je:",
+    "c": [
+      "Jedno čisto stanje",
+      "Dokaz loše vjere",
+      "Nešto što razumijevanje mora raščlaniti, ne spljoštiti",
+      "Tip osobnosti"
+    ],
+    "e": "Mješavine su dopuštene. Spljoštiti ih promašaj je opažanja i razumijevanja."
+  },
+  "ee-d16": {
+    "p": "Ako nakon otkazivanja ne učiniš ništa, kućni stil riskira postati:",
+    "c": [
+      "Zahvalnost",
+      "Radoznalost",
+      "Smirenost",
+      "Cinizam — prognoza sljedećeg razočaranja, nošena unaprijed"
+    ],
+    "e": "Razumijevanje imenuje sljedeće stanje. Upravljanje je ono što zatim učiniš."
+  },
+  "ee-d17": {
+    "p": "Potez upravljanja koji čuva dostojanstvo imenuje:",
+    "c": [
+      "Gubitak jasnim riječima, zatim nudi stvaran sljedeći problem",
+      "Samo svijetlu stranu",
+      "Ništa, da zaštiti ljude",
+      "Rok za „prijeći preko toga”"
+    ],
+    "e": "Istina plus djelovanje. Kvota osmijeha nije standard."
+  },
+  "ee-d18": {
+    "p": "„Ostani pozitivan!” bez imenovanja gubitka je:",
+    "c": [
+      "Sposobnosni EI",
+      "EQ-kao-ljubaznost koja prekriva ranu",
+      "Dobro obavljeno opažanje",
+      "Mapirana putanja"
+    ],
+    "e": "Bodrenje kao prekrivanje. Model sposobnosti ne prekriva."
+  },
+  "ee-d19": {
+    "p": "Potiskivanje osjećaja kao moralna pobjeda je:",
+    "c": [
+      "Upravljanje kako ga ovaj niz koristi",
+      "Opažanje",
+      "Nije upravljanje — regulacija služi cilju, ne osobnosti stoicizma",
+      "Olakšavanje"
+    ],
+    "e": "Grana je regulacija usmjerena na cilj, uključujući imenovanje."
+  },
+  "ee-d20": {
+    "p": "Nuditi djelovanje nakon imenovanog gubitka izgleda kao:",
+    "c": [
+      "Motivacijski govor bez sljedećeg predmeta",
+      "Skrivanje otkazivanja",
+      "Javno sramoćenje",
+      "Oni biraju sljedeći problem visokog učinka"
+    ],
+    "e": "Dostojanstvo plus standard. Standard je kakvoća sljedećeg problema."
+  },
+  "ee-d21": {
+    "p": "Ekstraverzija (lako razgovaranje na zabavama) je:",
+    "c": [
+      "Osobnost, ne sposobnosni EI",
+      "Opažanje po definiciji",
+      "Maksimum MSCEIT-a",
+      "Četvrta grana"
+    ],
+    "e": "Model Velikih pet drugi je predmet. Operacije su ovaj niz."
+  },
+  "ee-d22": {
+    "p": "Sposobnosni EI bliži je:",
+    "c": [
+      "Tome koliko ljubaznim sebe prijavljuješ",
+      "Uvježbanom nizu operacija u kojem možeš pogriješiti",
+      "g pod drugim imenom",
+      "Raspoloženju"
+    ],
+    "e": "Mjerljiva sposobnost. Nije suparnički IQ, nije dojam."
+  },
+  "ee-d23": {
+    "p": "MSCEIT postoji da:",
+    "c": [
+      "Proda marku vodstva",
+      "Zamijeni CHC",
+      "EI tretira kao mjerljivu sposobnost, ne kao samoprocjenu ljubaznosti",
+      "Dokaže ekstraverziju"
+    ],
+    "e": "Model sposobnosti. Zato su grane operacije."
+  },
+  "ee-d24": {
+    "p": "Preskočiti opažanje i skočiti na upravljanje obično daje:",
+    "c": [
+      "Savršenu intervenciju",
+      "Mapiranu mješavinu",
+      "Korisno mračno raspoloženje",
+      "Bodrenje ili disciplinu primijenjenu na pogrešno pročitanu prostoriju"
+    ],
+    "e": "Redoslijed je nosiv. Tehnika na izmišljotini i dalje promašuje."
+  },
+  "ee-d25": {
+    "p": "Izostanak pitanja na stand-upu nakon loše vijesti, najprije, jest:",
+    "c": [
+      "Znak opažanja — moguće gašenje ili žalost",
+      "Dokaz da im nikad nije bilo stalo",
+      "Spor oko plaće",
+      "Razlog da se preskoči retrospektiva"
+    ],
+    "e": "Odsutnost je znak. Još nije postupak."
+  },
+  "ee-d26": {
+    "p": "Pretjerani rad kao da se ništa nije dogodilo, nakon što potpora propadne, jest:",
+    "c": [
+      "Čista predanost koju treba odmah pohvaliti",
+      "Moguće nijekanje koje već radi užareno — provjeri, još ga ne proglašavaj vrlinom",
+      "Sabotaža",
+      "Dokaz ekstraverzije"
+    ],
+    "e": "Oklop može izgledati kao vrlina. Opažanje i dalje mora gledati."
+  },
+  "ee-d27": {
+    "p": "Redoslijed je nosiv jer:",
+    "c": [
+      "Osjećaji su slučajni",
+      "IQ zabranjuje drugi redoslijed",
+      "Svaka grana uzima izlaz one prije",
+      "Upravljanje je neobavezno"
+    ],
+    "e": "Čitaj → koristi → mapiraj → reguliraj. Obrneš li ga, reguliraš nagađanje."
+  },
+  "ee-d28": {
+    "p": "Ljubaznost bez točnog opažanja je:",
+    "c": [
+      "Visok sposobnosni EI",
+      "Maksimum MSCEIT-a",
+      "Dokaz da je EI ekstraverzija",
+      "Ugodnost s nepoznatom ili niskom prvom granom"
+    ],
+    "e": "Toplina bez prihvata nije prva grana."
+  },
+  "ee-d29": {
+    "p": "Što je korištenje, a ne upravljanje?",
+    "c": [
+      "Usmjeravanje oštrine na pisani post-mortem onoga što je rad otkrio",
+      "Imenovanje gubitka na retrospektivi",
+      "Prognoza cinizma",
+      "Čitanje šutnje kao žalosti"
+    ],
+    "e": "Korištenje stanja. Upravljanje je kasniji potez regulacije."
+  },
+  "ee-d30": {
+    "p": "Što je upravljanje, a ne razumijevanje?",
+    "c": [
+      "Mapa od podcijenjenosti do cinizma",
+      "Retrospektiva koja imenuje gubitak i pretvara djelovanje u sljedeći odabrani problem",
+      "Šutnja kao znak",
+      "Usmjeravanje frustracije na ranjivosti"
+    ],
+    "e": "Razumijevanje predviđa. Upravljanje djeluje prema cilju."
+  },
+  "ee-t1": {
+    "p": "Točan prihvat lica, glasa i držanja — koja je to grana?",
+    "c": [
+      "Opažanje",
+      "Korištenje",
+      "Razumijevanje",
+      "Upravljanje"
+    ],
+    "e": "Čitanje sadašnjeg stanja. Nije alat, mapa ni postupak."
+  },
+  "ee-t2": {
+    "p": "Usmjeravanje nezadovoljnog raspoloženja na stvarni post-mortem je:",
+    "c": [
+      "Opažanje",
+      "Korištenje (olakšavanje)",
+      "Razumijevanje",
+      "Upravljanje"
+    ],
+    "e": "Raspoloženje je alat. Post-mortem je zadatak koji već želi."
+  },
+  "ee-t3": {
+    "p": "Raščlamba mješavine i imenovanje vjerojatnog sljedećeg stanja je:",
+    "c": [
+      "Samo opažanje",
+      "Kviz osobnosti",
+      "Razumijevanje",
+      "Potiskivanje"
+    ],
+    "e": "Putanje i mješavine žive ovdje."
+  },
+  "ee-t4": {
+    "p": "Imenovati otkazivanje bez uljepšavanja, pa pustiti tim da izabere sljedeći težak problem, jest:",
+    "c": [
+      "Opažanje",
+      "Samo korištenje",
+      "Crta ugodnosti",
+      "Upravljanje"
+    ],
+    "e": "Dostojanstvo plus standard. To je regulacija prema cilju."
+  },
+  "ee-t5": {
+    "p": "Prva grana koju preskočiš na vlastitu štetu je:",
+    "c": [
+      "Opažanje",
+      "Upravljanje",
+      "Korištenje",
+      "Razumijevanje"
+    ],
+    "e": "Tehnika na pogrešno pročitanoj prostoriji i dalje je promašaj."
+  },
+  "ee-t6": {
+    "p": "Popularni „EQ” najčešće sažima sposobnosni EI u:",
+    "c": [
+      "Niz od četiriju grana",
+      "Ekstraverziju plus ljubaznost",
+      "Stavke MSCEIT-a",
+      "Mapiranu putanju"
+    ],
+    "e": "Industrija prodaje mješavinu crta. Model je sposobnost."
+  },
+  "ee-t7": {
+    "p": "Šutnja nakon otkazivanja, kao prvo čitanje, jest:",
+    "c": [
+      "Dokaz lijenosti",
+      "Dovršen potez upravljanja",
+      "Moguća žalost pod oklopom — stavka opažanja",
+      "Nebitna"
+    ],
+    "e": "Oklop je čitanje, još nije postupak."
+  },
+  "ee-t8": {
+    "p": "„Ljutnja može revidirati” slogan je koje grane?",
+    "c": [
+      "Opažanja",
+      "Upravljanja",
+      "Osobnosti",
+      "Korištenja / olakšavanja"
+    ],
+    "e": "Uskladi odabir stanja s dopuštenim predmetom."
+  },
+  "ee-t9": {
+    "p": "Cinizam kao oklop protiv sljedećeg razočaranja je:",
+    "c": [
+      "Sljedeće stanje na mapi razumijevanja",
+      "Opažanje samo sadašnjeg lica",
+      "Alat olakšavanja",
+      "Povišica"
+    ],
+    "e": "Prognoza sljedećeg udarca, nošena unaprijed."
+  },
+  "ee-t10": {
+    "p": "„Prijeđi preko toga do petka” pada na upravljanju jer:",
+    "c": [
+      "Imenuje gubitak",
+      "Odbacuje dostojanstvo i ne daje sljedeći predmet",
+      "Nudi djelovanje",
+      "Čuva standard"
+    ],
+    "e": "Rok da se osjećaš bolje nije regulacija prema cilju."
+  },
+  "ee-t11": {
+    "p": "Govorljivost na zabavama mjeri:",
+    "c": [
+      "Opažanje na MSCEIT-u",
+      "Četvrtu granu",
+      "Osobnost (ekstraverziju), ne opažanje",
+      "g"
+    ],
+    "e": "Crta ≠ sposobnost."
+  },
+  "ee-t12": {
+    "p": "Tuga pristaje uz koji kognitivni zadatak?",
+    "c": [
+      "Oluju divljih opcija",
+      "Pobjednički krug",
+      "Borbu za status",
+      "Inventuru onoga što je izgubljeno"
+    ],
+    "e": "Stanje već usporava i sužava. To iskoristi."
+  },
+  "ee-t13": {
+    "p": "Radost je loš alat za:",
+    "c": [
+      "Forenzički post-mortem neuspjeha",
+      "Otvaranje traženja",
+      "Generativni rad",
+      "Istraživanje"
+    ],
+    "e": "Nepodudaranje stanja i zadatka pogreška je olakšavanja."
+  },
+  "ee-t14": {
+    "p": "Motivacijski govor bez imenovanog gubitka je:",
+    "c": [
+      "Opažanje",
+      "EQ-kao-ljubaznost",
+      "Razumijevanje",
+      "Sposobnosno upravljanje"
+    ],
+    "e": "Prekrivanje nije regulacija."
+  },
+  "ee-t15": {
+    "p": "Pogreška redoslijeda: korištenje prije opažanja. Što se događa?",
+    "c": [
+      "MSCEIT postaje lakši",
+      "Mapa se sama napiše",
+      "Usmjeravaš raspoloženje koje zapravo nisi pročitao",
+      "Dostojanstvo je automatsko"
+    ],
+    "e": "Alat bez prihvata predstava je."
+  },
+  "ee-t16": {
+    "p": "Rijetki znakovi uključuju:",
+    "c": [
+      "Paletu boja proračunskog softvera",
+      "Prošlogodišnji izlet",
+      "Slovni lik priopćenja za javnost",
+      "Tko je utihnuo, tko se šali, tko pretjerano radi"
+    ],
+    "e": "Ljudi propuštaju stanje. Dokumenti rijetko."
+  },
+  "ee-t17": {
+    "p": "Upravljanje u sebi i drugima u službi je:",
+    "c": [
+      "Cilja — uključujući istinu i sljedeći standard",
+      "Kvote osmijeha",
+      "Toga da budeš voljen",
+      "Toga da se nikad ne osjeća"
+    ],
+    "e": "Usmjereno na cilj. Nije osobnost smirenosti."
+  },
+  "ee-t18": {
+    "p": "Sposobnosni EI na ovom atlasu je:",
+    "c": [
+      "Drugi IQ za plakate",
+      "Uvježban niz — nije suparnički g, nije raspoloženje, nije ljubaznost",
+      "Zamjena za CHC",
+      "Neuvježbiv"
+    ],
+    "e": "Pošteno mjesto niza."
+  },
+  "ee-t19": {
+    "p": "Provjeriti sarkastičnu šalu umjesto otkaza ili ignoriranja jest:",
+    "c": [
+      "Dovršeno upravljanje",
+      "g",
+      "Opažanje tretirano kao vjerojatnosno",
+      "Crta"
+    ],
+    "e": "Znak, zatim provjera."
+  },
+  "ee-t20": {
+    "p": "Osjećaj podcijenjenosti sredina je koje mape?",
+    "c": [
+      "Radost → još radosti",
+      "Smirenost → san",
+      "Ciklus plaće → povišica",
+      "Nepriznati napor → podcijenjenost → cinizam"
+    ],
+    "e": "To je stavka razumijevanja u slučaju otkazivanja."
+  },
+  "ee-t21": {
+    "p": "Prekrivanje koje nakon otkazivanja preskoči imenovanje i djelovanje je:",
+    "c": [
+      "Nije upravljanje — zataškava gubitak",
+      "Mapirana putanja",
+      "Točno opažanje",
+      "Korištenje mračnog raspoloženja"
+    ],
+    "e": "Preusmjerena ogorčenost treba najprije imenovan gubitak."
+  },
+  "ee-t22": {
+    "p": "Čitanje prostorije koju ne vidiš (na daljinu, kamera isključena) i dalje počinje s:",
+    "c": [
+      "Organigramom",
+      "Onim rijetkim znakovima koji ostanu — latencija, tko govori, tko ne",
+      "Bodovima sprinta",
+      "Vrijednostima marke"
+    ],
+    "e": "Opažanje ne traži lice. Traži koji god signal postoji."
+  },
+  "ee-t23": {
+    "p": "Koji je par sposobnost naspram crte?",
+    "c": [
+      "Govorenje naspram još govorenja",
+      "IQ naspram g",
+      "Imenovanje mješavine u glasu naspram ugodnosti",
+      "Raspoloženje naspram vremena"
+    ],
+    "e": "Operacija naspram Velikih pet."
+  },
+  "ee-t24": {
+    "p": "Olakšavanje pada kad:",
+    "c": [
+      "Uskladiš ljutnju s revizijom",
+      "Usmjeriš frustraciju na ranjivosti",
+      "Pustiš tugu da napravi inventuru",
+      "Dodijeliš generativni zadatak prostoriji u žalosti"
+    ],
+    "e": "Nepodudaranje. Stanje neće obaviti zadatak koji ne bira."
+  },
+  "ee-t25": {
+    "p": "Razumijevanje bez opažanja je:",
+    "c": [
+      "Putanja obješena o nagađanje",
+      "Čvrsta mapa",
+      "Dobar postupak",
+      "Maksimum MSCEIT-a"
+    ],
+    "e": "Ne možeš prognozirati stanje koje nisi pročitao."
+  },
+  "ee-t26": {
+    "p": "Standard u potezu dostojanstvo-plus-standard je:",
+    "c": [
+      "Koliko brzo se ljudi opet nasmiješe",
+      "Kakvoća sljedećeg odabranog problema",
+      "Broj ljudi",
+      "Glasnoća retrospektive"
+    ],
+    "e": "Djelovanje bez letvice i dalje je prekrivanje."
+  },
+  "ee-t27": {
+    "p": "Potez Mayera i Saloveya 1990. bio je definirati EI kao:",
+    "c": [
+      "Sinonim ekstraverzije",
+      "Drugi g",
+      "Kognitivnu sposobnost, poslije testiranu (MSCEIT)",
+      "Nemjerljivu ljubaznost"
+    ],
+    "e": "Model sposobnosti, uzastopne grane."
+  },
+  "ee-t28": {
+    "p": "Preklapanje s Gardnerovim osobnim parom znači:",
+    "c": [
+      "EI je istovjetan interpersonalnom",
+      "EI zamjenjuje intrapersonalno",
+      "EI se ne može uvježbati",
+      "EI tretiraj kao uvježban skup vještina uz te modalitete, ne kao suparnički rezultat"
+    ],
+    "e": "Preklapanje nije identitet. Atlas drži oboje."
+  },
+  "ee-t29": {
+    "p": "Privatno, konkretno zaustavljanje pretjeranog radnika upravljanje je jer:",
+    "c": [
+      "Imenuje okvir, nudi sljedeći predmet, postavlja rok — prema cilju",
+      "Čita lice",
+      "Usmjerava raspoloženje na zadatak",
+      "Prognozira cinizam"
+    ],
+    "e": "Regulacija. Privatno, da dostojanstvo ostane."
+  },
+  "ee-t30": {
+    "p": "Četiri grane su uzastopne da:",
+    "c": [
+      "Upravljanje može zanemariti činjenice",
+      "Kasnije operacije naslijede točno sadašnje stanje",
+      "Korištenje može preskočiti čitanje",
+      "Razumijevanje može preskočiti oboje"
+    ],
+    "e": "Nosiv redoslijed."
+  },
+  "ef-d1": {
+    "p": "Četiri grane redom su:",
+    "c": [
+      "Upravljanje, zatim opažanje",
+      "Opažanje → korištenje (olakšavanje) → razumijevanje → upravljanje",
+      "Osobnost, zatim IQ",
+      "Bodrenje, zatim još bodrenja"
+    ],
+    "e": "Mayer–Salovey je niz. Preskočiš li opažanje, upravljaš izmišljotinom."
+  },
+  "ef-d2": {
+    "p": "Šutnja, nema pitanja, sarkastične šale nakon otkazivanja. Prvo čitanje (opažanje):",
+    "c": [
+      "Lijenost",
+      "Žalost i ranjivost pod oklopom",
+      "Samo spor oko plaće",
+      "Dokaz da im nikad nije bilo stalo"
+    ],
+    "e": "Oklop je opažaj, još nije postupak."
+  },
+  "ef-d3": {
+    "p": "Korištenje mračnog raspoloženja kao alata (olakšavanje) izgleda kao:",
+    "c": [
+      "Obavezna zabava",
+      "Usmjeravanje oštre, nezadovoljne pažnje na stvarni post-mortem",
+      "Zabrana osjećaja",
+      "Zabava uz pizzu kao cijeli odgovor"
+    ],
+    "e": "Raspoloženje već usmjerava um. Usmjeri ga na rad koji taj smjer treba."
+  },
+  "ef-d4": {
+    "p": "Razumijevanje, ovdje, znači:",
+    "c": [
+      "Terapiju za sve večeras",
+      "Vidjeti vjerojatno sljedeće stanje (podcijenjenost → cinizam) ako ne učiniš ništa",
+      "Kviz osobnosti",
+      "Slažanje sa svakim osjećajem"
+    ],
+    "e": "Putanje, mješavine, sljedeća stanja. Ne zagrljaj kao takav."
+  },
+  "ef-d5": {
+    "p": "Upravljanje, ovdje, je:",
+    "c": [
+      "Potiskivanje kao moralna pobjeda",
+      "Regulacija u sebi i drugima u službi cilja — uključujući imenovanje gubitka i nuđenje djelovanja",
+      "Samo motivacijski govor",
+      "Samo kadrovski obrasci"
+    ],
+    "e": "Regulacija usmjerena na cilj. Nije osobnost ljubaznosti."
+  },
+  "ef-d6": {
+    "p": "EQ-kao-ljubaznost izabrao bi koji odgovor na otkazani projekt?",
+    "c": [
+      "Strukturiranu retrospektivu plus stvaran sljedeći problem koji tim bira",
+      "„Ostani pozitivan!” bez imenovanja gubitka",
+      "Točno čitanje šutnje",
+      "Mapu od žalosti do cinizma"
+    ],
+    "e": "Bodrenje kao prekrivanje. Sposobnosni EI ne prekriva."
+  },
+  "ef-d7": {
+    "p": "Lice koje se smiješi dok je glas ravan. Opažanje treba:",
+    "c": [
+      "Vjerovati samo osmijehu",
+      "Zanemariti oboje",
+      "Zadržati oba znaka i nepodudaranje tretirati kao podatak",
+      "Nazvati to ekstraverzijom"
+    ],
+    "e": "Nepodudaranje je signal. Ne biraj prikladan kanal."
+  },
+  "ef-d8": {
+    "p": "Korištenje radosti za obdukciju neuspjeha pogreška je olakšavanja jer:",
+    "c": [
+      "Radost je zabranjena",
+      "Obdukcije su neobavezne",
+      "Radost je osobnost",
+      "Stanje bira otvaranje, ne forenzičko sužavanje"
+    ],
+    "e": "Uskladi stanje sa zadatkom. Pričekaj ili koristi drugo stanje."
+  },
+  "ef-d9": {
+    "p": "Razočaranje koje otvrdne u cinizam — predmet je koje vrste?",
+    "c": [
+      "Afektivna putanja — razumijevanje",
+      "Opažanje jednog lica",
+      "Skripta upravljanja",
+      "Rezultat Velikih pet"
+    ],
+    "e": "Tijek, ne snimka."
+  },
+  "ef-d10": {
+    "p": "Imenovati gubitak pa preskočiti svaki sljedeći problem:",
+    "c": [
+      "Čuva standard",
+      "Ostavlja dostojanstvo bez letvice — pola upravljanja",
+      "Je korištenje",
+      "Je opažanje"
+    ],
+    "e": "Djelovanje treba predmet. Sama istina nije cijeli potez."
+  },
+  "ef-d11": {
+    "p": "Samoprocjena „Dobar sam s ljudima” je:",
+    "c": [
+      "MSCEIT",
+      "Opažanje",
+      "Nije sposobnosni EI — tvrdnja je o ljubaznosti ili samopouzdanju",
+      "Prolazak kroz četiri grane"
+    ],
+    "e": "Test je građen protiv tog sažimanja."
+  },
+  "ef-d12": {
+    "p": "Neuroticizam / emocionalna stabilnost je:",
+    "c": [
+      "Druga grana",
+      "MSCEIT",
+      "Opažanje drugih",
+      "Dimenzija osobnosti koja korelira s EI-em i još nije ta sposobnost"
+    ],
+    "e": "Korelacija ≠ identitet. Uvježbaj operacije."
+  },
+  "ef-d13": {
+    "p": "Nakon loše vijesti pripravnik se preglasno nasmije. Vješto opažanje je:",
+    "c": [
+      "Moguća tjeskoba ili traženje pripadnosti — provjeri, ne kažnjavaj smijeh",
+      "Dokaz nepoštovanja",
+      "Dovršeno razumijevanje",
+      "Razlog da se preskoči upravljanje"
+    ],
+    "e": "Neobičan afekt je znak. Uzrok još nije poznat."
+  },
+  "ef-d14": {
+    "p": "Usmjeriti žar na pripravnika umjesto na sustav jest:",
+    "c": [
+      "Dobro olakšavanje",
+      "Pogreška korištenja: raspoloženje je usmjereno na nedopušten predmet",
+      "Zahtijeva ga redoslijed",
+      "Osobnost"
+    ],
+    "e": "Grana uključuje izbor dopuštenog predmeta za smjer stanja."
+  },
+  "ef-d15": {
+    "p": "„Više nikad neće pokušati” kao prognoza nakon zanemarenog napora je:",
+    "c": [
+      "Opažanje osmijeha",
+      "Korištenje radosti",
+      "Razumijevanje — predviđanje sljedećeg stanja",
+      "Upravljanje već obavljeno"
+    ],
+    "e": "Tvrdnja o tijeku. Zatim odlučuješ hoćeš li djelovati."
+  },
+  "ef-d16": {
+    "p": "Sakriti otkazivanje „da se ljudi zaštite”. Cijena za razumijevanje je:",
+    "c": [
+      "Nikakva",
+      "Veća odanost",
+      "Bolje opažanje",
+      "Potvrđuješ priču da napor neće biti imenovan"
+    ],
+    "e": "Zaštita koja laže i dalje piše putanju."
+  },
+  "ef-d17": {
+    "p": "Razgovor 1:1 s isključenom kamerom, duge stanke, jednorječni odgovori. Prva grana:",
+    "c": [
+      "Opažanje: moguće gašenje, strah ili ljutnja — još treba provjeriti",
+      "Upravljanje: otpustiti ih",
+      "Korištenje: oluja ideja",
+      "Crta: introverzija, gotovo"
+    ],
+    "e": "Rijetki znakovi na daljinu. Provjeri prije postupka."
+  },
+  "ef-d18": {
+    "p": "Koristan predmet olakšavanja za preostalu ljutnju na živom incidentu je:",
+    "c": [
+      "Oluja slogana",
+      "Vremenski omeđena rekonstrukcija onoga što se stvarno pokvarilo",
+      "Obavezna zabava",
+      "Kviz osobnosti"
+    ],
+    "e": "Ljutnja već želi uzroke. Daj joj uzroke koji su stvarni."
+  },
+  "ef-d19": {
+    "p": "Sram pomiješan s ljutnjom nakon javnog promašaja je:",
+    "c": [
+      "Jedno čisto stanje",
+      "Razlog za otkaz",
+      "Mješavina koju razumijevanje mora ostaviti cijelom",
+      "Ekstraverzija"
+    ],
+    "e": "Spljoštiti na „ljuti su” gubi sram, a to mijenja upravljanje."
+  },
+  "ef-d20": {
+    "p": "Dostojanstvo u upravljanju zabranjuje:",
+    "c": [
+      "Imenovanje promašaja",
+      "Sljedeći standard",
+      "Privatan okvir",
+      "Poniženje kao metodu regulacije"
+    ],
+    "e": "Cilj može biti strog. Metoda ne mora ponižavati."
+  },
+  "ef-d21": {
+    "p": "Krivi redoslijed: razumijevanje prije opažanja.",
+    "c": [
+      "Mapiraš putanju za stanje koje nisi pročitao",
+      "Ništa se ne lomi",
+      "MSCEIT se poboljšava",
+      "Radost je obavezna"
+    ],
+    "e": "Prognoze trebaju sadašnje vrijeme."
+  },
+  "ef-d22": {
+    "p": "Koji je odgovor sposobnosno upravljanje, ne ljubaznost?",
+    "c": [
+      "„Svi ste sjajni, zanemarite odbor.”",
+      "„Projekt je otkazan. Imenovat ćemo što smo izgubili, zatim vi birate sljedeći težak problem.”",
+      "„Ostani pozitivan!”",
+      "Šutnja dok ne počnu bodriti"
+    ],
+    "e": "Jasan gubitak, zatim djelovanje pod letvicom."
+  },
+  "ef-d23": {
+    "p": "Izostanak pitanja može značiti žalost, strah ili provjeren prijezir. Opažanje treba:",
+    "c": [
+      "Uvijek izabrati žalost",
+      "Uvijek izabrati prijezir",
+      "Tretirati znak kao dvosmislen i tražiti drugi znak",
+      "Zanemariti ga"
+    ],
+    "e": "Vjerojatnosno. Jedan znak nije zatvoren slučaj."
+  },
+  "ef-d24": {
+    "p": "Olakšavanje i dalje nije izlika da:",
+    "c": [
+      "Usmjeriš frustraciju na ranjivosti",
+      "Uskladiš tugu s inventurom",
+      "Uskladiš radost s traženjem",
+      "Žar prostorije iskoristiš da kazniš sigurnu metu"
+    ],
+    "e": "Dopušten predmet. Pripravnik nije taj predmet."
+  },
+  "ef-d25": {
+    "p": "Koji posao za nositelja obavlja cinizam nošen unaprijed?",
+    "c": [
+      "Preventivnu obranu od sljedećeg razočaranja",
+      "Povišicu",
+      "Opažanje tuđe radosti",
+      "g"
+    ],
+    "e": "Razumijevanje imenuje funkciju oklopa."
+  },
+  "ef-d26": {
+    "p": "Strukturirana retrospektiva koja otkazivanje vrti kao pobjedu:",
+    "c": [
+      "Čuva dostojanstvo",
+      "Potvrđuje laž — upravljanje pada iako je dnevni red uredan",
+      "Je korištenje",
+      "MSCEIT to zahtijeva"
+    ],
+    "e": "Uljepšavanje je prekrivanje sa zapisnikom."
+  },
+  "ef-d27": {
+    "p": "Ugodnost bez vještine regulacije predviđa:",
+    "c": [
+      "Visoko upravljanje nužno",
+      "Visoko opažanje nužno",
+      "Vjerojatnu toplinu, nepoznatu sposobnost da se provedu četiri operacije",
+      "Maksimum MSCEIT-a"
+    ],
+    "e": "Crta nije niz."
+  },
+  "ef-d28": {
+    "p": "Korištenje mračnog raspoloženja kao alata traži da najprije:",
+    "c": [
+      "Zabraniš to",
+      "Bodriš",
+      "Preskočiš razumijevanje",
+      "Stvarno opaziš da je raspoloženje mračno i na što cilja"
+    ],
+    "e": "Korištenje nasljeđuje opažanje."
+  },
+  "ef-d29": {
+    "p": "Redak opažanja u slučaju otkazivanja je:",
+    "c": [
+      "Šutnja i rub jesu žalost i ranjivost, ne prkos",
+      "Naredi veselje",
+      "Prognoziraj cinizam",
+      "Pusti ih da izaberu sljedeći problem"
+    ],
+    "e": "Čitanje sadašnjeg stanja."
+  },
+  "ef-d30": {
+    "p": "Redak upravljanja u slučaju otkazivanja je:",
+    "c": [
+      "Pročitaj šutnju kao žalost",
+      "Imenuj otkazivanje bez korporativnog uljepšavanja, zatim ponudi djelovanje na sljedećem problemu",
+      "Usmjeri oštrinu na post-mortem",
+      "Mapiraj podcijenjenost → cinizam"
+    ],
+    "e": "Regulacija prema cilju. Druge tri ranije su grane."
+  },
+  "ef-t1": {
+    "p": "Opažanje je najbliže:",
+    "c": [
+      "Točnom prihvatu lica, glasa, držanja i onoga što zajedno znače",
+      "Ekstraverziji",
+      "Lakom plakanju",
+      "Ugodnosti kao crti"
+    ],
+    "e": "Sposobnost. Crte su drugi predmet."
+  },
+  "ef-t2": {
+    "p": "Krivi redoslijed: upravljanje prije opažanja. Što se lomi?",
+    "c": [
+      "Ništa",
+      "Tehniku primjenjuješ na pogrešno pročitanu prostoriju — često bodrenje ili disciplina, oboje promašuje",
+      "MSCEIT postaje lakši",
+      "Vrijeme se obrće"
+    ],
+    "e": "Redoslijed je nosiv."
+  },
+  "ef-t3": {
+    "p": "Olakšavanje rabi emociju da:",
+    "c": [
+      "Zabavi",
+      "Usmjeri pažnju prema podudarnom kognitivnom zadatku",
+      "Dokaže da si dubok",
+      "Izbjegne rad"
+    ],
+    "e": "Ljutnja može revidirati. Tuga može napraviti inventuru. Radost može istraživati. Uskladi ih."
+  },
+  "ef-t4": {
+    "p": "Uobičajeno sljedeće stanje nepriznatog napora, ako se zanemari:",
+    "c": [
+      "Zahvalnost",
+      "Osjećaj podcijenjenosti, zatim cinizam kao oklop protiv sljedećeg udarca",
+      "Povišica",
+      "Amnezija"
+    ],
+    "e": "Ta je putanja stavka razumijevanja."
+  },
+  "ef-t5": {
+    "p": "Potez upravljanja koji čuva dostojanstvo i standard:",
+    "c": [
+      "„Prijeđi preko toga do petka.”",
+      "Imenuj otkazivanje bez uljepšavanja, zatim pusti ih da izaberu sljedeći problem visokog učinka",
+      "Sakrij otkazivanje",
+      "Iznenađenje-zabava"
+    ],
+    "e": "Istina + djelovanje. Standard je kakvoća sljedećeg problema, ne kvota osmijeha."
+  },
+  "ef-t6": {
+    "p": "Što je osobnost, a ne sposobnosni EI?",
+    "c": [
+      "Imenovanje mješavine ljutnje i žalosti u glasu",
+      "Govorljivost na zabavama",
+      "Predviđanje cinizma iz zanemarenog napora",
+      "Izbor poteza regulacije za cilj"
+    ],
+    "e": "Ekstraverzija je Velikih pet. Ostalo su operacije."
+  },
+  "ef-t7": {
+    "p": "Sarkazam kao znak koristan je kad ga tretiraš kao:",
+    "c": [
+      "Uvijek razlog za otkaz",
+      "Mogući znak stanja koji zatim provjeriš",
+      "Dokaz visokog g",
+      "Uvijek slučajan šum"
+    ],
+    "e": "Opažanje je vjerojatnosno. Zatim provjeravaš."
+  },
+  "ef-t8": {
+    "p": "MSCEIT je građen da EI tretira kao:",
+    "c": [
+      "Dojam",
+      "Mjerljivu sposobnost, ne samoprocjenu koliko si ljubazan",
+      "Marku vodstva",
+      "Prsten raspoloženja"
+    ],
+    "e": "Model sposobnosti. Zato ovaj niz stoji uz Gardnerov osobni par."
+  },
+  "ef-t9": {
+    "p": "Nepodudaranje svijetlog lica i ravnog glasa je:",
+    "c": [
+      "Podatak opažanja: dva kanala se ne slažu",
+      "Uvijek dokaz laži",
+      "Dokaz ekstraverzije",
+      "Skripta upravljanja"
+    ],
+    "e": "Zadrži oba. Ne odbacuj nezgodan kanal."
+  },
+  "ef-t10": {
+    "p": "Koji je zadatak nepodudaran za preostalu žalost?",
+    "c": [
+      "Inventura",
+      "Visokoenergetska oluja ideja o proizvodu još danas poslijepodne",
+      "Pisanje onoga što je izgubljeno",
+      "Spora, točna inventura"
+    ],
+    "e": "Nepodudaranje stanja i zadatka pogreška je korištenja."
+  },
+  "ef-t11": {
+    "p": "Sljedeće stanje ako se javni napor ismije:",
+    "c": [
+      "Trenutačna kreativnost",
+      "Povišica",
+      "Poniženje → povlačenje ili prijezir, ovisno o osobi",
+      "Amnezija"
+    ],
+    "e": "Razumijevanje je račva, ne jedan crtež."
+  },
+  "ef-t12": {
+    "p": "Što je potiskivanje-kao-moralna-pobjeda, a ne upravljanje?",
+    "c": [
+      "Imenuj promašaj privatno, postavi sljedeću letvicu",
+      "Ponudi sljedeći problem",
+      "Stavi rok na pretjerani rad",
+      "„Pravi profesionalci ovo ne osjećaju.”"
+    ],
+    "e": "Stoicizam kao vrlina preskače granu."
+  },
+  "ef-t13": {
+    "p": "Skale samoprocjene EQ-a često mjere:",
+    "c": [
+      "Samopouzdanje i ljubaznost, koji se mogu razići od sposobnosti",
+      "Grane MSCEIT-a",
+      "Točnost čitanja lica",
+      "Samo g"
+    ],
+    "e": "Zato model sposobnosti postoji."
+  },
+  "ef-t14": {
+    "p": "Na daljinu: svi pišu „izgleda dobro” i nitko ne postavlja pitanje. Rijedak znak:",
+    "c": [
+      "Potpuno pristajanje",
+      "Mogući strah ili gašenje — izostala pitanja jesu podatak",
+      "Visoka radost",
+      "Opažanje je gotovo"
+    ],
+    "e": "Opet odsutnost."
+  },
+  "ef-t15": {
+    "p": "Usmjeriti post-mortem na sustave, a ne na pripravnika, jest:",
+    "c": [
+      "Neobavezna uljudnost",
+      "Stavka Velikih pet",
+      "Ograničenje olakšavanja: dopušten predmet za žar",
+      "Preskakanje upravljanja"
+    ],
+    "e": "Korištenje uključuje kamo smjer smije pasti."
+  },
+  "ef-t16": {
+    "p": "Ako nakon imenovanog gubitka izaberu trivijalan sljedeći problem, upravljanje i dalje treba:",
+    "c": [
+      "Ništa dalje",
+      "Slogan prekrivanja",
+      "Predavanje o osobnosti",
+      "Standard — vrati ga dok problem ne bude visokog učinka"
+    ],
+    "e": "Djelovanje nije bjanko ček. Dostojanstvo plus letvica."
+  },
+  "ef-t17": {
+    "p": "Mješavine važne su za kasnije upravljanje jer:",
+    "c": [
+      "Sram-plus-ljutnja traži drukčiji potez od čiste ljutnje",
+      "Nisu",
+      "Kadrovska služba ih zabranjuje",
+      "MSCEIT ih ignorira"
+    ],
+    "e": "Kriva mješavina → kriva regulacija."
+  },
+  "ef-t18": {
+    "p": "Preskočiti retrospektivu „da se ljudi zaštite” najpouzdanije:",
+    "c": [
+      "Liječi ih",
+      "Piše priču o podcijenjenosti službenom tintom",
+      "Diže opažanje",
+      "Poboljšava g"
+    ],
+    "e": "Šutnja odozgo također je znak koji će pročitati."
+  },
+  "ef-t19": {
+    "p": "Redoslijed: opažanje → korištenje → razumijevanje → upravljanje. Zamjena korištenja i razumijevanja:",
+    "c": [
+      "Ništa se ne mijenja",
+      "MSCEIT to zahtijeva",
+      "Prognoziraš prije nego što si sadašnje stanje rabio kao alat — često preskočiš korisno raspoloženje",
+      "Osobnost se poboljšava"
+    ],
+    "e": "Redoslijed je sposobnost, ne slogan."
+  },
+  "ef-t20": {
+    "p": "Što je osobnost, a ne grana?",
+    "c": [
+      "Čitanje držanja",
+      "Mapiranje žalosti u cinizam",
+      "Izbor privatnog zaustavljanja",
+      "Koliko brzo povratiš ćud kao crta neuroticizma"
+    ],
+    "e": "Oporavak-kao-crta ≠ operacija upravljanja."
+  },
+  "ef-t21": {
+    "p": "Sarkastična šala na stand-upu je:",
+    "c": [
+      "Mogući znak žalosti, igre statusa ili obojega — provjeri",
+      "Uvijek prijezir",
+      "Uvijek dosjetka",
+      "Uvijek razlog za otkaz"
+    ],
+    "e": "Opažanje ostaje otvoreno."
+  },
+  "ef-t22": {
+    "p": "Olakšavanje mračnog raspoloženja nije:",
+    "c": [
+      "Stvarni post-mortem",
+      "Dopuštenje da se raspoloženje izlije na onoga tko je najbliži",
+      "Traženje grešaka usmjereno na rad",
+      "Ispitivanje ranjivosti"
+    ],
+    "e": "Alat, ne dozvola."
+  },
+  "ef-t23": {
+    "p": "Dostojanstvo plus standard, u jednom retku:",
+    "c": [
+      "Spusti letvicu da budeš ljubazan",
+      "Podigni poniženje da zadržiš letvicu",
+      "Imenuj istinu; zadrži letvicu; ne ponižavaj osobu",
+      "Ne reci ništa"
+    ],
+    "e": "Obje polovice. Sama jedna pada na grani."
+  },
+  "ef-t24": {
+    "p": "Službeni jezik otkazivanja često nema mjesto za žalost, pa:",
+    "c": [
+      "Žalost nestaje",
+      "MSCEIT postaje nevaljan",
+      "Upravljanje je zabranjeno",
+      "Curi kao tišina i rub — opažanje mora čitati neslužbene kanale"
+    ],
+    "e": "Curenje je znak."
+  },
+  "ef-t25": {
+    "p": "Dobro korištenje frustracije traži da:",
+    "c": [
+      "Njezinu odabiru (traženje grešaka) dodijeliš dopušten predmet",
+      "Uživaš u frustraciji",
+      "Zabraniš to",
+      "Nazoveš to radošću"
+    ],
+    "e": "Usklađenost. To je grana."
+  },
+  "ef-t26": {
+    "p": "Voditelj visok na ugodnosti koji ne umije pročitati gašenje:",
+    "c": [
+      "Ima visok sposobnosni EI",
+      "Ima crtu koja ne zamjenjuje prvu granu",
+      "Ima maksimum MSCEIT-a",
+      "Ima visoko opažanje"
+    ],
+    "e": "Toplina nije prihvat."
+  },
+  "ef-t27": {
+    "p": "Pretjerani rad nakon mrtve potpore, privatno:",
+    "c": [
+      "Odmah promakni",
+      "Dodaj opterećenje kao nagradu",
+      "Još ne hvali; provjeri vode li sati nijekanje",
+      "Javno reci da bi trebali popustiti"
+    ],
+    "e": "Oklop može izgledati kao vrlina."
+  },
+  "ef-t28": {
+    "p": "Predmet razumijevanja nije:",
+    "c": [
+      "Mješavine",
+      "Tijekovi",
+      "Vjerojatna sljedeća stanja",
+      "Jedna snimka jednog lica bez sljedećeg stanja"
+    ],
+    "e": "Snimka pripada opažanju. Ova grana je vrijeme."
+  },
+  "ef-t29": {
+    "p": "Korporativno uljepšavanje na retrospektivi pad upravljanja je jer:",
+    "c": [
+      "Uči da je imenovanje nesigurno, što hrani cinizam",
+      "Dugo je",
+      "Rabi slajdove",
+      "Previše je iskreno"
+    ],
+    "e": "Laž je i sama regulacija — krive vrste."
+  },
+  "ef-t30": {
+    "p": "Ovaj niz uvježbava:",
+    "c": [
+      "Drugi IQ",
+      "Četiri operacije redom, kao sposobnost",
+      "Raspoloženje",
+      "Ljubaznost"
+    ],
+    "e": "To je pošten predmet."
+  },
+  "ea-d1": {
+    "p": "Proizvod otkazan. Stand-up je tih, zatim oštar. Opažaj korijen kao:",
+    "c": [
+      "Prkos procesu",
+      "Žalost zbog uzaludnog napora, kojoj službeni jezik još nije dopušten",
+      "Zavjeru oko plaće",
+      "Nesposobnost"
+    ],
+    "e": "Službeni jezik nema mjesto za žalost, pa curi kao tišina i rub."
+  },
+  "ea-d2": {
+    "p": "Olakšavanje: ne smiješ:",
+    "c": [
+      "Rabiti kritičko raspoloženje da navedeš što je otkazani rad stvarno otkrio",
+      "Narediti vedrinu da se vrati „kultura”",
+      "Zadržati pisani post-mortem",
+      "Usmjeriti žar na sustave, ne na pripravnika"
+    ],
+    "e": "Bodrenje je loše upravljanje korisnim raspoloženjem."
+  },
+  "ea-d3": {
+    "p": "Razumij tijek:",
+    "c": [
+      "Radost → još radosti",
+      "Nepriznato ulaganje → podcijenjenost → cinizam kao preventivna obrana",
+      "Cinizam bez prošlosti",
+      "Ciklus plaće"
+    ],
+    "e": "Cinizam je ovdje prognoza sljedećeg razočaranja, nošena unaprijed."
+  },
+  "ea-d4": {
+    "p": "Upravljanje: retrospektiva mora:",
+    "c": [
+      "Vrtjeti otkazivanje kao pobjedu",
+      "Imenovati gubitak jasnim riječima, zatim pretvoriti djelovanje u sljedeći odabrani problem",
+      "Trajati četiri sata samo osjećaja",
+      "Biti preskočena da se „zaštite ljudi”"
+    ],
+    "e": "Preskočiš li je, potvrđuješ priču o podcijenjenosti. Uljepšaš li je, potvrđuješ laž."
+  },
+  "ea-d5": {
+    "p": "Potpora je otkazana (novi slučaj). Ista četiri poteza. Najprije opažaj iz:",
+    "c": [
+      "Proračunskog softvera",
+      "Tko je utihnuo, tko pravi šalu, tko pretjerano radi kao da se ništa nije dogodilo",
+      "Priopćenja za javnost",
+      "Prošlogodišnjeg izleta"
+    ],
+    "e": "Rijetki znakovi u ljudima. Softver ti neće reći stanje."
+  },
+  "ea-d6": {
+    "p": "Korištenje frustracije da se „ispite ranjivosti projekta” olakšavanje je jer:",
+    "c": [
+      "Frustracija je ljubazna",
+      "Afektivno stanje već bira traženje grešaka — taj odabir dodjeljuješ dopuštenom predmetu",
+      "To je zapravo upravljanje",
+      "To je osobnost"
+    ],
+    "e": "Uskladi stanje sa zadatkom. To je grana."
+  },
+  "ea-d7": {
+    "p": "Dvije osobe, isto otkazivanje: jedna je oštra, druga bezizražajna. Opažanje:",
+    "c": [
+      "Jedno stanje za prostoriju",
+      "Zanemari bezizražajnu",
+      "Dva sadašnja stanja — ne usrednjuj ih u jedno „raspoloženje tima”",
+      "Dokaz da im nikad nije bilo stalo"
+    ],
+    "e": "Prostorije nisu prosjek. Čitaj osobe."
+  },
+  "ea-d8": {
+    "p": "Danas trebaš post-mortem; pola prostorije još je u šoku. Olakšavanje:",
+    "c": [
+      "Prisili radost",
+      "Zabrani afekt",
+      "Preskoči opažanje",
+      "Razdvoji: kratko imenovanje sada, forenzički žar kad stanje stvarno bude biralo njega"
+    ],
+    "e": "Ne dodjeljuj zadatak koji stanje još ne može. Vrijeme je alat."
+  },
+  "ea-d9": {
+    "p": "Bezizražajan pretjerani radnik plus oštar šaljivac: vjerojatna račva ako se zanemari:",
+    "c": [
+      "Pretjerani radnik izgori ili eksplodira; cinizam šaljivca postaje kućni stil",
+      "Oboje bodre do petka",
+      "Oboje žele samo povišicu",
+      "Ništa"
+    ],
+    "e": "Dvije putanje. Razumij ih odvojeno."
+  },
+  "ea-d10": {
+    "p": "Upravljati oboma bez poniženja:",
+    "c": [
+      "Jedno javno razapinjanje",
+      "Privatno zaustavljanje za pretjeranog radnika; stvarni sistemski post-mortem za oštrinu; isti imenovani gubitak za oboje",
+      "Zanemari oboje",
+      "Obavezna zabava"
+    ],
+    "e": "Ista istina, različiti sljedeći predmeti. Dostojanstvo drži dvaput."
+  },
+  "ea-d11": {
+    "p": "Direktor želi bodrenje na općem sastanku. Sposobnosno upravljanje prema gore:",
+    "c": [
+      "Poslušaj bodrenje",
+      "Pusti žalost u tisak",
+      "Imenuj gubitak u prostoriji koju kontroliraš; odbij uljepšavanje; sljedeći problem ponudi kao vidljiv standard",
+      "Lažne suze"
+    ],
+    "e": "Reguliraš ono što možeš. Ne pereš laž."
+  },
+  "ea-d12": {
+    "p": "Rabiti ljutnju prostorije da guraš vlastiti zaglavljeni politički program jest:",
+    "c": [
+      "Vješto olakšavanje",
+      "Opažanje",
+      "Razumijevanje",
+      "Otmica smjera stanja — nije dopušten predmet"
+    ],
+    "e": "Usklađenost nije oportunizam. Predmet mora pripadati radu."
+  },
+  "ea-d13": {
+    "p": "Mikroizraz prijezira, zatim uljudna rečenica. Opažanje:",
+    "c": [
+      "Zadrži bljesak i masku; ne daj da uljudnost izbriše bljesak",
+      "Vjeruj samo rečenici",
+      "Otpusti na bljesak",
+      "Zanemari oboje"
+    ],
+    "e": "Dvoslojni signal. Provjeri; ne preteži nijedan sloj sam."
+  },
+  "ea-d14": {
+    "p": "Žalost koja je već postala prijezir neće olakšati generativno preoblikovanje jer:",
+    "c": [
+      "Prijezir je koristan za stvaranje",
+      "Prijezir bira odbacivanje, ne stvaranje; treba ti drugo stanje ili manji predmet",
+      "MSCEIT zabranjuje preoblikovanje",
+      "Upravljanje je gotovo"
+    ],
+    "e": "Nepodudaranje stanja i zadatka na dalekom kraju putanje."
+  },
+  "ea-d15": {
+    "p": "Sram nakon javnog promašaja, ako ostane neimenovan, često sljedeće postaje:",
+    "c": [
+      "Ponos",
+      "Radoznalost",
+      "Izbjegavanje svakog vidljivog rizika — ukočenost prodana kao oprez",
+      "Povišica"
+    ],
+    "e": "Razumij funkciju: sakrij se da te se ne vidi kako opet promašuješ."
+  },
+  "ea-d16": {
+    "p": "Upravljaj tim sramom bez javnog razgolićivanja:",
+    "c": [
+      "Javna obdukcija osobe",
+      "Primjedba o tankoj koži",
+      "Više reflektora kao terapija izlaganjem",
+      "Privatno: imenuj promašaj, odvoji vrijednost od leša, dodijeli vidljiv, ali omeđen sljedeći rizik"
+    ],
+    "e": "Dostojanstvo, zatim standard koji je stvaran rizik, ne poniženje."
+  },
+  "ea-d17": {
+    "p": "Miješan kanal: na Slacku su memovi, dokument je prazan. Rijetko čitanje:",
+    "c": [
+      "Moguće javno prikrivanje, ukočenost u predmetu rada — provjeri oboje",
+      "Visok moral",
+      "Opažanje gotovo preko memova",
+      "Preskoči retrospektivu"
+    ],
+    "e": "Gdje je rad prazan, znak je koji kanal memova ne može poništiti."
+  },
+  "ea-d18": {
+    "p": "Olakšavanje kad si i sam bijesan:",
+    "c": [
+      "Vodi obdukciju dok si vruć, bez provjere",
+      "Imenuj svoje stanje; odgodi poziv ako bi tvoj smjer pogodio ljude umjesto sustava; najprije napiši popis sustava",
+      "Glumi smirenost",
+      "Zauvijek otkaži post-mortem"
+    ],
+    "e": "Samoopažanje je prva grana primijenjena prema unutra. Koristi samo ako predmet ostane dopušten."
+  },
+  "ea-d19": {
+    "p": "Tim koji intelektualizira („dobro smo, to je samo proces”) nakon ukidanja:",
+    "c": [
+      "Nema afekta",
+      "Opažanje je gotovo",
+      "Moguća obrana — razumijevanje kao ponuda da se preskoči imenovanje; ne uzmi intelektualizaciju kao stanje",
+      "Upravljanje je već uspjelo"
+    ],
+    "e": "Prekrivanje može biti kognitivno. I dalje je prekrivanje."
+  },
+  "ea-d20": {
+    "p": "Pustiti ih da izaberu sljedeći problem, pa mehanički odobriti tašto prepisivanje:",
+    "c": [
+      "Čuva standard",
+      "Je opažanje",
+      "Je obavezno",
+      "Spušta letvicu — djelovanje bez kakvoće prekrivanje je"
+    ],
+    "e": "Vrati ga. Dostojanstvo uključuje da te se shvati dovoljno ozbiljno da se letvica dosegne."
+  },
+  "ea-d21": {
+    "p": "Cinizam star tri tjedna naspram šoka istog dana: razumijevanje kaže:",
+    "c": [
+      "Na različitim su točkama putanje; isti govor neće pogoditi oboje",
+      "Jedan govor uvijek radi",
+      "Oboje trebaju bodrenje",
+      "Oboje trebaju povišicu"
+    ],
+    "e": "Vrijeme od gubitka dio je mape."
+  },
+  "ea-d22": {
+    "p": "Preskočni nadređeni koji želi samo „sentiment zeleno”. Potez sposobnosti:",
+    "c": [
+      "Obojaj ga zeleno",
+      "Izvijesti stvarno stanje operativnim jezikom (gašenje, oštrina, pretjerani rad) plus plan upravljanja; ne peri",
+      "Odbij govoriti",
+      "Promijeni temu"
+    ],
+    "e": "Istina je prva polovica upravljanja i kad publika želi boju."
+  },
+  "ea-d23": {
+    "p": "Rabiti tugu za inventuru, pa nikad ne prijeći na upravljanje:",
+    "c": [
+      "Potpun EI",
+      "MSCEIT to zahtijeva",
+      "Zastoj — inventura nema sljedeći predmet ni letvicu",
+      "Opažanje"
+    ],
+    "e": "Četiri grane. Zaustaviti se na korištenju ili razumijevanju ostavlja cilj netaknut."
+  },
+  "ea-d24": {
+    "p": "Javno „opusti se” pretjeranom radniku pad je upravljanja jer:",
+    "c": [
+      "Je privatno",
+      "Imenuje okvir",
+      "Postavlja rok",
+      "Ponižava i oklop čita kao simpatičnu osobitost"
+    ],
+    "e": "Privatno, konkretno, uokvireno. Postojeći predložak ostaje."
+  },
+  "ea-d25": {
+    "p": "Neprijateljska prostorija: žele krivca. Najprije opažanje:",
+    "c": [
+      "Zahtjev za krivcem i sam je stanje (ljutnja koja traži predmet) — ne ponudi pripravnika",
+      "Izaberi pripravnika",
+      "Izaberi sebe kao predstavu",
+      "Zanemari ljutnju"
+    ],
+    "e": "Smjer stanja je podatak. I dalje biraš dopušten predmet."
+  },
+  "ea-d26": {
+    "p": "Kad je zahtjev za krivcem pročitan, olakšavanje:",
+    "c": [
+      "Nahrani ih imenom",
+      "Preusmjeri žar na vremensku crtu sustava s imenovanim odlukama, ne imenovanim žrtvenim jarcima",
+      "Zabrani govor",
+      "Naredi veselje"
+    ],
+    "e": "Isti žar, dopušten predmet."
+  },
+  "ea-d27": {
+    "p": "Ako se zahtjev za krivcem ne preusmjeri, razumijevanje predviđa:",
+    "c": [
+      "Povjerenje",
+      "Radoznalost",
+      "Kulturu čistke: sljedeći neuspjeh već ima mjesto za osobu",
+      "Povišicu"
+    ],
+    "e": "Putanja neobuzdane krivnje."
+  },
+  "ea-d28": {
+    "p": "Upravljanje u toj prostoriji je:",
+    "c": [
+      "Javno vješanje",
+      "Uljepšavanje",
+      "Šutnja",
+      "Nema krivca; dnevnik odluka; sljedeći problem s letvicom; ljudi odlaze netaknuti"
+    ],
+    "e": "Dostojanstvo plus standard pod pritiskom."
+  },
+  "ea-d29": {
+    "p": "EI kao suparnički g tvrdio bi:",
+    "c": [
+      "Drugu opću inteligenciju — model sposobnosti to ne tvrdi; tvrdi uvježban niz",
+      "Ništa o plakatima",
+      "Preklapanje s CHC-om kao identitet",
+      "Da je MSCEIT g"
+    ],
+    "e": "Zadrži upozorenje: nije suparnički rezultat."
+  },
+  "ea-d30": {
+    "p": "Napredna operacija na ovom nizu je:",
+    "c": [
+      "Osjećati više",
+      "Provesti sve četiri grane na živoj, miješanoj prostoriji bez prikrivanja, otmice ili poniženja",
+      "Biti voljen",
+      "Bodovati ekstraverziju"
+    ],
+    "e": "Neprijateljski, miješano, na vrijeme. To je test."
+  },
+  "ea-t1": {
+    "p": "Uskladi granu s potezom u slučaju otkazivanja: „šutnja je žalost.”",
+    "c": [
+      "Opažanje",
+      "Korištenje",
+      "Razumijevanje",
+      "Upravljanje"
+    ],
+    "e": "Čitanje sadašnjeg stanja. Još nije putanja ni postupak."
+  },
+  "ea-t2": {
+    "p": "„Pusti oštrinu da odradi stvarni post-mortem.” Grana:",
+    "c": [
+      "Opažanje",
+      "Korištenje",
+      "Razumijevanje",
+      "Upravljanje"
+    ],
+    "e": "Korištenje stanja kao kognitivnog alata."
+  },
+  "ea-t3": {
+    "p": "„Ako ovo preskočimo, cinizam postaje kućni stil.” Grana:",
+    "c": [
+      "Opažanje",
+      "Korištenje",
+      "Razumijevanje",
+      "Upravljanje"
+    ],
+    "e": "Predviđen tijek — razumijevanje."
+  },
+  "ea-t4": {
+    "p": "„Bez uljepšavanja, zatim oni biraju sljedeći težak problem.” Grana:",
+    "c": [
+      "Opažanje",
+      "Korištenje",
+      "Razumijevanje",
+      "Upravljanje"
+    ],
+    "e": "Potez regulacije prema cilju: dostojanstvo plus standard."
+  },
+  "ea-t5": {
+    "p": "Voditelj koji je osobno ugodan, ali ne umije pročitati prostoriju, ima:",
+    "c": [
+      "Nužno visok sposobnosni EI",
+      "Visoku ljubaznost, nepoznato ili nisko opažanje",
+      "Maksimum MSCEIT-a",
+      "Dokaz da je EI ekstraverzija"
+    ],
+    "e": "Ne miješaj crtu sa sposobnošću."
+  },
+  "ea-t6": {
+    "p": "Potpora otkazana. Netko pretjerano radi kao da se ništa nije dogodilo. Vješto opažanje je:",
+    "c": [
+      "„Predanost; zanemari.”",
+      "Moguće nijekanje / samoupravljanje koje već radi užareno — provjeri, još ne hvali",
+      "„Materijal za promaknuće, gotovo.”",
+      "„Sabotaža.”"
+    ],
+    "e": "Pretjerani rad može biti oklop. I dalje moraš gledati."
+  },
+  "ea-t7": {
+    "p": "Upravljaj tim pretjeranim radnikom bez poniženja:",
+    "c": [
+      "Javna šala „opusti se”",
+      "Privatno, konkretno zaustavljanje: „Potpore nema. Tvoja vrijednost nije leš. Pomozi izabrati sljedeći problem, zatim idi kući u ljudski sat.”",
+      "Više opterećenja kao nagrada",
+      "Šutnja"
+    ],
+    "e": "Imenuj okvir, ponudi stvaran sljedeći predmet, postavi rok. Privatno."
+  },
+  "ea-t8": {
+    "p": "Upozorenje modela sposobnosti za cijelu ovu aplikaciju je:",
+    "c": [
+      "EI je drugi IQ kojim se možeš hvaliti na plakatu",
+      "EI je uvježban niz operacija — nije suparnički g, nije raspoloženje, nije ljubaznost",
+      "EI zamjenjuje CHC",
+      "EI se ne može uvježbati"
+    ],
+    "e": "To je pošteno mjesto ovog niza na atlasu."
+  },
+  "ea-t9": {
+    "p": "Usrednjiti oštru osobu i bezizražajnu u jedno „raspoloženje tima”:",
+    "c": [
+      "Pogreška opažanja — izbrisao si stanje",
+      "Obavezno",
+      "Dobro upravljanje",
+      "Protokol MSCEIT-a"
+    ],
+    "e": "Ne usrednjuj prostoriju."
+  },
+  "ea-t10": {
+    "p": "Odgoditi forenzičku obdukciju dok šok ne dobije oštrinu jest:",
+    "c": [
+      "Kukavičluk",
+      "Olakšavanje: čekaš stanje koje će stvarno birati traženje grešaka",
+      "Preskakanje opažanja",
+      "Ljubaznost"
+    ],
+    "e": "Vrijeme kao usklađenost stanja i zadatka."
+  },
+  "ea-t11": {
+    "p": "Dvije putanje nakon jednog ukidanja (izgaranje naspram cinizma kao kućnog stila) jesu:",
+    "c": [
+      "Jedna mapa",
+      "Crta",
+      "Račva razumijevanja koju ne smiješ svesti",
+      "Povišica"
+    ],
+    "e": "Odvojena sljedeća stanja."
+  },
+  "ea-t12": {
+    "p": "Isti imenovani gubitak, različiti sljedeći predmeti za dvije osobe, jest:",
+    "c": [
+      "Nedosljedno",
+      "Uvijek favoriziranje",
+      "Promašaj opažanja",
+      "Upravljanje koje poštuje dva stanja i jedan standard"
+    ],
+    "e": "Istina je zajednička. Sljedeći predmet može se razlikovati."
+  },
+  "ea-t13": {
+    "p": "Uljepšavati na općem sastanku jer je direktor tražio bodrenje:",
+    "c": [
+      "Pad upravljanja koji je tvoj, i ako je zahtjev došao odozgo",
+      "Obavezna odanost",
+      "Opažanje",
+      "Korištenje"
+    ],
+    "e": "Možeš odbiti pranje. To je i dalje grana."
+  },
+  "ea-t14": {
+    "p": "Žar usmjeren na tvoj zaglavljeni program, ne na rad, jest:",
+    "c": [
+      "Vješto korištenje",
+      "Otmica — olakšavanje traži dopušten predmet",
+      "Razumijevanje",
+      "Osobnost"
+    ],
+    "e": "Oportunizam nije grana."
+  },
+  "ea-t15": {
+    "p": "Bljesak prijezira pod uljudnošću, ako zadržiš samo uljudnost:",
+    "c": [
+      "Točno opažanje",
+      "Dobro upravljanje",
+      "Ispustio si kanal — bljesak je bio podatak",
+      "To traži dostojanstvo"
+    ],
+    "e": "Dvoslojno. Drži oba."
+  },
+  "ea-t16": {
+    "p": "Prijezir kao daleko stanje žalosti neće obaviti koji posao?",
+    "c": [
+      "Odbacivanje",
+      "Sarkazam",
+      "Obranu statusa",
+      "Otvoreno generativno preoblikovanje"
+    ],
+    "e": "Krivo stanje za stvaranje. Imenuj ga; ne dodjeljuj zadatak."
+  },
+  "ea-t17": {
+    "p": "Tipično sljedeće stanje neimenovanog srama:",
+    "c": [
+      "Izbjegavanje prodano kao oprez",
+      "Uvijek glasnije preuzimanje rizika",
+      "Radost",
+      "Mapirana povišica"
+    ],
+    "e": "Sakrij se da te se ne vidi kako opet promašuješ."
+  },
+  "ea-t18": {
+    "p": "Privatno imenovanje plus omeđen sljedeći rizik za sram upravljanje je jer:",
+    "c": [
+      "Javno je",
+      "Regulira prema cilju bez poniženja kao metode",
+      "Preskače istinu",
+      "Crta je"
+    ],
+    "e": "Dostojanstvo, zatim stvarna letvica."
+  },
+  "ea-t19": {
+    "p": "Memovi na Slacku plus prazan dokument:",
+    "c": [
+      "Visok moral",
+      "Opažanje gotovo",
+      "Javno prikrivanje, privatna ukočenost — dva znaka, jedan predmet rada prazan",
+      "Preskoči imenovanje"
+    ],
+    "e": "Vjeruj praznom dokumentu više nego memu."
+  },
+  "ea-t20": {
+    "p": "Voditi obdukciju dok si bijesan na osobu:",
+    "c": [
+      "Idealno olakšavanje",
+      "Obavezna brzina",
+      "Hrabro",
+      "Najprije samoopažanje; odgodi ili piši samo o sustavima dok predmet ne bude dopušten"
+    ],
+    "e": "Prva grana prema unutra. Zatim korištenje."
+  },
+  "ea-t21": {
+    "p": "„Dobro smo, to je samo proces” nakon ukidanja često je:",
+    "c": [
+      "Kognitivno prikrivanje — ne uzmi to kao stanje",
+      "Dokaz visokog EI-a",
+      "Upravljanje dovršeno",
+      "Radost"
+    ],
+    "e": "Intelektualizacija je znak."
+  },
+  "ea-t22": {
+    "p": "Mehanički odobriti tašti sljedeći problem:",
+    "c": [
+      "Čuva standard",
+      "Spušta letvicu i zove to djelovanjem",
+      "Je opažanje",
+      "Je obavezno"
+    ],
+    "e": "Vrati ga. Biti shvaćen ozbiljno dio je dostojanstva."
+  },
+  "ea-t23": {
+    "p": "Isti govor šoku istog dana i cinizmu starom tri tjedna pada jer:",
+    "c": [
+      "Govori uvijek rade",
+      "EI je crta",
+      "Sjede na različitim točkama putanje",
+      "MSCEIT traži jedan govor"
+    ],
+    "e": "Vrijeme od gubitka podatak je razumijevanja."
+  },
+  "ea-t24": {
+    "p": "Izvještaj „sentiment zeleno” preskočnom nadređenom:",
+    "c": [
+      "Pošteno upravljanje",
+      "Opažanje",
+      "Korištenje",
+      "Pranje — izvijesti gašenje, oštrinu, pretjerani rad i plan"
+    ],
+    "e": "Operativni jezik, ne boja."
+  },
+  "ea-t25": {
+    "p": "Zaustaviti se nakon dobre inventure gubitka, bez sljedećeg predmeta:",
+    "c": [
+      "Zastoj na korištenju/razumijevanju — upravljanje nije ni počelo",
+      "Potpun EI",
+      "Maksimum MSCEIT-a",
+      "Obavezno"
+    ],
+    "e": "Četiri grane. Cilj i dalje treba potez."
+  },
+  "ea-t26": {
+    "p": "Javno „opusti se” oklopu pretjeranog rada:",
+    "c": [
+      "Ljubazno",
+      "Poniženje plus pogrešno čitanje — umjesto toga privatno, konkretno, uokvireno",
+      "Dobro upravljanje",
+      "Standard"
+    ],
+    "e": "Postojeći predložak ostaje."
+  },
+  "ea-t27": {
+    "p": "Zahtjev za krivcem, kao opažanje, jest:",
+    "c": [
+      "Mirna prostorija",
+      "Nema podataka",
+      "Ljutnja koja traži predmet — i dalje je tvoj posao odbiti nedopušten",
+      "Dokaz da je pripravnik propao"
+    ],
+    "e": "Pročitaj zahtjev. Ne pokoravaj mu se."
+  },
+  "ea-t28": {
+    "p": "Preusmjeriti žar koji traži krivca na dnevnik odluka jest:",
+    "c": [
+      "Samo opažanje",
+      "Samo razumijevanje",
+      "Ljubaznost",
+      "Olakšavanje: isti žar, dopušten predmet"
+    ],
+    "e": "Zatim upravljanje može odbiti čistku."
+  },
+  "ea-t29": {
+    "p": "Sljedeći kućni stil neobuzdane krivnje:",
+    "c": [
+      "Mjesto za osobu koje čeka sljedeći neuspjeh — kultura čistke",
+      "Povjerenje",
+      "Radoznalost",
+      "Viši g"
+    ],
+    "e": "To je upozorenje razumijevanja."
+  },
+  "ea-t30": {
+    "p": "Sposobnosni EI, napredni, nije:",
+    "c": [
+      "Četiri operacije na miješanoj prostoriji",
+      "Suparnički g, raspoloženje ili dopuštenje da se ponižava u ime standarda",
+      "Dostojanstvo plus letvica",
+      "Redoslijed pod pritiskom"
+    ],
+    "e": "Zadrži upozorenje atlasa do kraja."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "linguistic": [
+    "Sintaktička dvoznačnost — izdvoji svako dopušteno čitanje, pa napiši ono koje preživi.",
+    "Retoričko sažimanje — prepolovi odlomak a da tvrdnja ostane.",
+    "Oporavak premise — imenuj neizrečenu pretpostavku zbog koje argument prolazi.",
+    "Kontrola registra — isto činjenicu prepiši za zakon, brifing i dijete."
+  ],
+  "logical-mathematical": [
+    "Iskaži invarijantu prije računa.",
+    "Kratki dokazi koji padnu ako se zanemari skriveni slučaj.",
+    "Zagonetke s ograničenjima i izričitim argumentom jedinstvenosti.",
+    "Uzročni grafovi — koja intervencija stvarno miče ishod."
+  ],
+  "spatial": [
+    "Presjeci poliedra iz zadane orijentacije.",
+    "Mentalna rotacija pod vremenom.",
+    "Rasklapanja — koja mreža daje tijelo.",
+    "Sažimanje rute na rijetkoj karti."
+  ],
+  "bodily-kinesthetic": [
+    "Motoričke studije zatvorene petlje (prozor od 100 ms).",
+    "Slijed kinetičkog lanca od tla do sprave.",
+    "Dijagnoza greške: koji je zglob pustio silu.",
+    "Vođeni tjelesni protokoli koje možeš izvesti izvan ekrana."
+  ],
+  "musical": [
+    "Četveroglasno vođenje u novi tonalitet.",
+    "Uoči paralelne kvinte i križanja.",
+    "Ritmički diktat iz kratkog uzorka.",
+    "Uloga sporednih dominanti u kontekstu."
+  ],
+  "interpersonal": [
+    "Dijagnoza skrivenog uloga pod neprijateljskom rečenicom.",
+    "Rečenice deeskalacije koje drže odgovornost.",
+    "Status i obraz — što druga osoba ne smije izgubiti.",
+    "Medijacijski potezi kad se dvije službene priče ne slažu."
+  ],
+  "intrapersonal": [
+    "Interoceptivno imenovanje bez poslušnosti.",
+    "Imenuj pristranost u živoj odluci.",
+    "Kontrafaktuali nepovratnog troška.",
+    "Pravila zaustavljanja gubitka napisana prije gubitka."
+  ],
+  "naturalistic": [
+    "Parna razlikovanja vrsta i minerala.",
+    "Konvergentni naspram homolognog oblika.",
+    "Čitanje vremena i terena.",
+    "Lov na anomalije u nebiološkim sustavima."
+  ],
+  "existential": [
+    "Odvoji tvrdnju od najbližeg jeftinog susjeda (nihilizam, dogma, utjeha).",
+    "Napiši ponedjeljkovu radnju koju filozofski stav implicira.",
+    "Drži ozbiljnost prvog lica i mjerilo trećeg lica odjednom.",
+    "Kratka hermeneutička čitanja s praktičnim ostatkom."
+  ],
+  "sternberg-analytic": [
+    "Parovi politika s kriterijem mrtvog tereta.",
+    "Kritika nacrta studije na jednoj stranici.",
+    "Koja je varijabla stvarno usko grlo.",
+    "Odvoji moralnu preferenciju od tvrdnje o učinkovitosti."
+  ],
+  "sternberg-creative": [
+    "Izumi pod zabranom uobičajenog materijala.",
+    "Spoji dva daleka područja u jedan protokol.",
+    "Automatiziraj korak koji je bio težak; imenuj što je postalo tečno.",
+    "Izvorna rješenja ocjenjena prema izvedivosti, ne prema dojmu."
+  ],
+  "sternberg-practical": [
+    "Uska grla koja izgledaju kao ljudi, a zapravo su ergonomija.",
+    "Prilagodi, oblikuj ili odi — odaberi jedno i opravdaj cijenu.",
+    "Napiši nenapisano pravilo koje stvarno vodi pogon.",
+    "Popravi a da protok ne usporiš."
+  ],
+  "emotional": [
+    "Pročitaj prostor iz rijetkih znakova (šutnja, sarkazam, izostala pitanja).",
+    "Tamno raspoloženje kao kognitivni alat, ne kao nešto što treba ugušiti.",
+    "Mapiraj afektivnu putanju (tuga → podcijenjenost → cinizam).",
+    "Upravljački potez koji čuva dostojanstvo i standard."
+  ]
+}

@@ -1,0 +1,1802 @@
+{
+  "ae-d1": {
+    "p": "Analitička (komponencijska) inteligencija dio je koji:",
+    "c": [
+      "Vrednuje, uspoređuje, kritizira i sudi",
+      "Izmišlja novi protokol pod zabranjenim materijalom",
+      "Primjenjuje neslužbeno znanje s radnog poda",
+      "Bira prilagodbu, oblikovanje ili odlazak"
+    ],
+    "e": "Najbliže onome što konvencionalni testovi već mjere. Izum i prešutno znanje druge su dvije komponente."
+  },
+  "ae-d2": {
+    "p": "Pitanje jeftinijeg gubitka pita:",
+    "c": [
+      "Koji je plakat ljepši",
+      "Koja opcija doseže imenovani cilj s manje dodatnog rasipanja",
+      "Koja je opcija pravednija kao takva",
+      "Koja je opcija najnovija"
+    ],
+    "e": "Gubitak je rasipanje u odnosu na cilj. Pravednost je druga os."
+  },
+  "ae-d3": {
+    "p": "Mrtvi teret, kao dodatni društveni gubitak, je:",
+    "c": [
+      "Samo račun državnih plaća",
+      "Osjećaj žalosti",
+      "Dodatni društveni gubitak od klina između cijene i stvarnog troška — izgubljene ili pogrešno obavljene razmjene",
+      "Inflacija po definiciji"
+    ],
+    "e": "Izgubljene ili pogrešno obavljene razmjene. Ne fond plaća kao takav."
+  },
+  "ae-d4": {
+    "p": "Proxy (pokazatelj) se odlijepio kad:",
+    "c": [
+      "Spor je za izračun",
+      "Skup je za reviziju",
+      "Prikazan je na nadzornoj ploči",
+      "Broj se pomiče dok se stvarni ishod ne pomiče"
+    ],
+    "e": "Proxyji (pokazatelji) odlutaju. Analitička vještina je primijetiti odljepljenje."
+  },
+  "ae-d5": {
+    "p": "Selekcija prema ishodu znači da:",
+    "c": [
+      "Proučavaš samo slučajeve koji već pokazuju rezultat do kojeg ti je stalo",
+      "Randomiziraš tko dobiva tretman",
+      "Zaslijepiš ljude koji ocjenjuju ishod",
+      "Dodaš pravu kontrolnu skupinu"
+    ],
+    "e": "Nikad ne vidiš ljude kojima nije uspjelo. To nije kontrolna skupina."
+  },
+  "ae-d6": {
+    "p": "Pravednost naspram učinkovitosti, kao analitička higijena, je:",
+    "c": [
+      "Pomiješaj ih u jednoj rečenici da nitko ne može provjeriti nijedno",
+      "Drži osi odvojene, zatim odluči s obje na vidiku",
+      "Uvijek odbaci pravednost",
+      "Uvijek odbaci trošak"
+    ],
+    "e": "Dvije tvrdnje. Dva testa. Zatim izbor."
+  },
+  "ae-d7": {
+    "p": "Nazovi korak čija bi dodatna jedinica najviše promijenila ishod:",
+    "c": [
+      "Logotip",
+      "Najnoviji zaposlenik",
+      "Korak čija bi dodatna jedinica najviše promijenila ishod",
+      "Boja dvorane"
+    ],
+    "e": "Gdje malo truda kupuje najviše. Ne ondje gdje je sastanak."
+  },
+  "ae-d8": {
+    "p": "Ako A i B koreliraju, sljedeći analitički red je:",
+    "c": [
+      "A uzrokuje B, gotovo",
+      "Zabrani B",
+      "Tiskaj veći graf",
+      "Navedi zbunjujuće varijable i moguću intervenciju"
+    ],
+    "e": "Korelacija je trag. Intervencija je test."
+  },
+  "ae-d9": {
+    "p": "„U usporedbi s čime” potrebno je jer:",
+    "c": [
+      "Tvrdnja o učinkovitosti usporedba je na imenovanom gubitku",
+      "Sloganima treba krivac",
+      "Glasačima se ne sviđaju brojevi",
+      "Grafovi moraju biti trodimenzionalni"
+    ],
+    "e": "U usporedbi s čime. To je cijeli predmet."
+  },
+  "ae-d10": {
+    "p": "Incidencija poreza je:",
+    "c": [
+      "Ista činjenica kao mrtvi teret",
+      "Tko stvarno plaća nakon što se cijene prilagode — činjenica raspodjele",
+      "Nezakonito za raspravu",
+      "Slogan"
+    ],
+    "e": "Učinkovitost i incidencija se razdvajaju. Analitički rad imenuje obje."
+  },
+  "ae-d11": {
+    "p": "Inframarginalni primatelj subvencije je netko tko:",
+    "c": [
+      "Nikad nije čuo za proizvod",
+      "Siromašan je po definiciji",
+      "Ionako bi kupio — novac se premjestio, ponašanje nije",
+      "Dokazuje da je subvencija uzrokovala kupnju"
+    ],
+    "e": "Novac se premjestio. Ponašanje nije. To nije ekološka dobit."
+  },
+  "ae-d12": {
+    "p": "Tretirati prijatelje autora kao „podatke” skriva pretpostavku da:",
+    "c": [
+      "Prijatelji ne postoje",
+      "Podaci ne mogu lagati",
+      "Uzorci su neobavezni",
+      "Prijatelji su slučajni uzorak svijeta"
+    ],
+    "e": "Prigodnost nije nacrt. Pretpostavka je da jest."
+  },
+  "ae-d13": {
+    "p": "KPI je uporabljiv proxy (pokazatelj) samo dok:",
+    "c": [
+      "Još prati stvarni posao, ne izigrani ostatak",
+      "Lako ga je podići ovo tromjesečje",
+      "Jest na obojenoj nadzornoj ploči",
+      "Okrugao je broj"
+    ],
+    "e": "Lako podizivi ostaci način su na koji se proxyji (pokazatelji) odlijepe."
+  },
+  "ae-d14": {
+    "p": "Vrednovanje dviju politika počinje s:",
+    "c": [
+      "Biranjem plemena",
+      "Imenovanjem kriterija (emisije, trošak, incidencija) prije pobjednika",
+      "Pisanjem slogana",
+      "Napadom na osobu"
+    ],
+    "e": "Nema kriterija, nema usporedbe. Samo borba."
+  },
+  "ae-d15": {
+    "p": "Kad netko svoju omiljenu politiku nazove „učinkovitom” bez funkcije gubitka, čuješ:",
+    "c": [
+      "„Želim ovu raspodjelu, i evo njezina troška.”",
+      "„Evo dva broja.”",
+      "„Učinkovit izbor je onaj koji mi se već sviđao, i neću pokazati trošak.”",
+      "Tablicu vremena"
+    ],
+    "e": "Učinkovitost koja ne može pokazati funkciju gubitka sklonost je u laboratorijskoj kuti."
+  },
+  "ae-d16": {
+    "p": "A/B test s n=12, jednim ishodom, p malo ispod 0,05:",
+    "c": [
+      "Treba ga pustiti kao zakon",
+      "Dokazuje da je dvanaest uvijek dovoljno",
+      "Pokazuje da p-vrijednosti ne mogu biti male",
+      "Malen je n, jednokratan pokušaj — ne tretiraj to kao utvrđen uzrok"
+    ],
+    "e": "Kazalište značajnosti nije nacrt."
+  },
+  "ae-d17": {
+    "p": "Pristranost preživljavanja oblik je:",
+    "c": [
+      "Selekcije prema tome tko je izdržao",
+      "Slučajnog rasporeda",
+      "Previše eksperimentalne kontrole",
+      "Zasljepljivanja ocjenjivača"
+    ],
+    "e": "Oni koji završe odabrano su pleme. Šteta se skriva u onome što nedostaje."
+  },
+  "ae-d18": {
+    "p": "Administrativni mrtvi teret često je niži kad:",
+    "c": [
+      "Dodaš obrazac za svako kućanstvo",
+      "Cijeniš na jednom postojećem prolazu umjesto na tisuću šaltera za povrat",
+      "Tiskaš samo plakate",
+      "Osnivaš novo ministarstvo"
+    ],
+    "e": "Jedno usko grlo pobjeđuje tisuću obrazaca za povrat."
+  },
+  "ae-d19": {
+    "p": "Istinita tvrdnja o učinkovitosti mora preživjeti pitanje:",
+    "c": [
+      "„Je li plakat lijep?”",
+      "„Tko je vikao najglasnije?”",
+      "„U usporedbi s čime, na kojem gubitku, s kojim uračunatim popratnim učincima?”",
+      "„Tko je slavan?”"
+    ],
+    "e": "U usporedbi s čime. Imenovani gubitak. Uračunati popratni učinci."
+  },
+  "ae-d20": {
+    "p": "Miješanje „pravedno je” i „jeftino je” u jednoj rečenici:",
+    "c": [
+      "Čini obje lakšima za test",
+      "Obavezna je analitička metoda",
+      "Tako se pišu propisi",
+      "Čini nijednu tvrdnju provjerljivom"
+    ],
+    "e": "Dvije zbijene tvrdnje ne mogu se ocijeniti."
+  },
+  "ae-d21": {
+    "p": "Dodavanje kapaciteta izvan ograničenja obično:",
+    "c": [
+      "Ostavlja protok nepromijenjenim",
+      "Uvijek diže proizvodnju",
+      "Dokazuje da ograničenja nema",
+      "Definira usko grlo"
+    ],
+    "e": "Hrpa sjedi ondje gdje je ograničenje. Dodaš li drugdje, hrpa i dalje sjedi."
+  },
+  "ae-d22": {
+    "p": "Kritika, na ovom nizu, znači:",
+    "c": [
+      "Uvrijediti autora",
+      "Naći skrivenu pretpostavku i nedostajuću usporedbu",
+      "Obrisati podatke",
+      "Izabrati stranu prije čitanja"
+    ],
+    "e": "Presudni udarac je curenje u nacrtu, ne ton."
+  },
+  "ae-d23": {
+    "p": "Stopljeni indeks koji skriva kompromise:",
+    "c": [
+      "Razjašnjava spor odbora",
+      "Obavezan je kad god odbor želi jedan broj",
+      "Zakopava spor koji analitički rad treba staviti na stol",
+      "Dokazuje da postoji samo jedan broj"
+    ],
+    "e": "Stapanja zakopavaju spor. Pokaži dva broja i izbor."
+  },
+  "ae-d24": {
+    "p": "Vrt račvajućih putova znači:",
+    "c": [
+      "Planinarska metafora bez metodskog sadržaja",
+      "Više kontrola uvijek liječi slab nacrt",
+      "Sitni učinci uvijek su lažni",
+      "Specifikaciju uvijek možeš naći; to nije isto što i uzrok"
+    ],
+    "e": "Potraga za specifikacijom nije unaprijed registriran nacrt."
+  },
+  "ae-d25": {
+    "p": "Slučajni raspored alat je da:",
+    "c": [
+      "Prekine vezu između onoga tko želi tretman i onoga tko ga dobiva",
+      "Zajamči velik učinak",
+      "Zamijeni potrebu za kriterijem",
+      "Od prijatelja napravi nacionalni uzorak"
+    ],
+    "e": "Tko bi bio izabrao tretman uobičajena je zbunjujuća varijabla (konfounder). Randomizacija je reže."
+  },
+  "ae-d26": {
+    "p": "Status quo na analitičkoj bodovnoj listi je:",
+    "c": [
+      "Nije opcija usporedbe",
+      "Jedna od opcija koje moraš ocijeniti",
+      "Uvijek gori od nove politike",
+      "Uvijek bolji od nove politike"
+    ],
+    "e": "Dvije stvarne opcije, uključujući ne učiniti ništa. Imenovane metrike. Zatim pobjednik."
+  },
+  "ae-d27": {
+    "p": "Eksternalija se učinkovitije cijeni kad:",
+    "c": [
+      "Svako kućanstvo ispunjava obrazac za povrat",
+      "Slavna osoba podupire proizvod",
+      "Jedna uzvodna cijena pokriva mnoge nizvodne uporabe",
+      "Plakati objašnjavaju štetu"
+    ],
+    "e": "Širina cjenovnog signala. Ne propovijed."
+  },
+  "ae-d28": {
+    "p": "Nedostaje ti kontrolna skupina ako:",
+    "c": [
+      "Rabio si placebo",
+      "Randomizirao si tretman",
+      "Zaslijepio si ocjenjivače",
+      "Nikad ne vidiš ljude kojima nije uspjelo"
+    ],
+    "e": "Odabir prema uspjehu nije kontrola."
+  },
+  "ae-d29": {
+    "p": "Suditi, uspoređivati, vrednovati jesu:",
+    "c": [
+      "Analitičke operacije",
+      "Kreativne operacije",
+      "Praktične operacije",
+      "Fonološke operacije"
+    ],
+    "e": "To je operacijska jezgra komponencijske komponente."
+  },
+  "ae-d30": {
+    "p": "„Vođeno podacima” prazno je kad:",
+    "c": [
+      "Uzorak je velik i nacrt je bio unaprijed registriran",
+      "Uzorak je tko god je ušao, i nijedan nacrt nije imenovan",
+      "Ishod je definiran unaprijed",
+      "Zbunjujuće varijable su navedene"
+    ],
+    "e": "Sintagma nije metoda. Nacrt jest."
+  },
+  "ae-t1": {
+    "p": "Koji je zadatak analitički, a ne kreativan ili praktičan?",
+    "c": [
+      "Ocijeni dvije politike po mrtvom teretu i pokrivenosti",
+      "Izumi medij pohrane kakav uobičajeni čipovi ne mogu biti",
+      "Izvuci nepisano pravilo koje stvarno vodi dok",
+      "Rotiraj ekipu s iscrpljujućeg skeniranja"
+    ],
+    "e": "Vrednuj i usporedi. Izum i prešutni rad na podu druge su komponente."
+  },
+  "ae-t2": {
+    "p": "Jeftiniji gubitak pitanje je o:",
+    "c": [
+      "Koji se logotip sviđa glasačima",
+      "Dodatnom rasipanju po jedinici imenovanog cilja",
+      "Koja opcija djeluje pravedno",
+      "Koja je opcija novija"
+    ],
+    "e": "Imenuj cilj, zatim rasipanje. To je test jeftinijeg gubitka."
+  },
+  "ae-t3": {
+    "p": "Izgubljene razmjene koje su se trebale dogoditi, ili razmjene koje se nisu trebale, jesu:",
+    "c": [
+      "Stavka fonda plaća",
+      "Dojam",
+      "Gubitak mrtvog tereta (društveni gubitak)",
+      "Moralni aksiom"
+    ],
+    "e": "To je dodatni društveni gubitak od klina."
+  },
+  "ae-t4": {
+    "p": "Nadzorna ploča je zelena, a kupci i dalje čekaju. Pokazatelj je:",
+    "c": [
+      "Uzrok",
+      "Zakon fizike",
+      "Uvijek bolji od spore prave mjere",
+      "Proxy (pokazatelj) koji se odlijepio"
+    ],
+    "e": "Broj se pomaknuo. Posao nije."
+  },
+  "ae-t5": {
+    "p": "Razgovarati samo s ljudima koji su završili program jest:",
+    "c": [
+      "Selekcija prema ishodu",
+      "Slučajni raspored",
+      "Kontrolna skupina",
+      "Zasljepljivanje"
+    ],
+    "e": "Nikad ne vidiš one koji su odustali. Šteta može živjeti ondje."
+  },
+  "ae-t6": {
+    "p": "„Trebamo to učiniti jer je pravedno i jeftino” pada na analitičkoj higijeni jer:",
+    "c": [
+      "O pravednosti je nezakonito raspravljati",
+      "Dvije tvrdnje su zbijene pa se nijedna ne može provjeriti",
+      "Trošak je uvijek odlučujući",
+      "Pravednost je uvijek odlučujuća"
+    ],
+    "e": "Razdvoji osi. Ocijeni obje. Zatim biraj."
+  },
+  "ae-t7": {
+    "p": "Kašnjenja se skupljaju na pregledu, ne na sklapanju. Usko grlo je:",
+    "c": [
+      "Boja premaza",
+      "Kantina",
+      "Kapacitet pregleda / politika",
+      "Himna"
+    ],
+    "e": "Hrpa sjedi ondje gdje je ograničenje."
+  },
+  "ae-t8": {
+    "p": "Prodaja sladoleda i utapanja rastu zajedno. Sljedeći analitički red:",
+    "c": [
+      "Zabrani sladoled",
+      "Zabrani plivanje",
+      "Proglasi sladoled uzrokom",
+      "Imenuj vrućinu kao zbunjujuću varijablu (konfounder) i moguću intervenciju"
+    ],
+    "e": "Zajedničko kretanje je trag. Vrijeme je ovdje uobičajena treća varijabla."
+  },
+  "ae-t9": {
+    "p": "Prvi analitički potez kad te pitaju da usporediš dvije energetske politike:",
+    "c": [
+      "Imenuj kriterij prije pobjednika",
+      "Izaberi pleme",
+      "Napiši slogan",
+      "Napadni osobu"
+    ],
+    "e": "Nema kriterija, nema usporedbe."
+  },
+  "ae-t10": {
+    "p": "Tko plaća porez na ugljik nakon prilagodbe cijena pitanje je:",
+    "c": [
+      "Samo mrtvog tereta",
+      "Incidencije — činjenice raspodjele",
+      "Toga mogu li porezi postojati",
+      "Dizajna plakata"
+    ],
+    "e": "I dalje možeš htjeti porez i povrat. To su dva instrumenta."
+  },
+  "ae-t11": {
+    "p": "Subvencija čiji bi primatelji ionako kupili je:",
+    "c": [
+      "Dokazan rez emisija",
+      "Fizički zakon",
+      "Transfer, ne pobjeda u ponašanju",
+      "Nemoguće o njoj razmišljati"
+    ],
+    "e": "Novac se premjestio. Ponašanje nije."
+  },
+  "ae-t12": {
+    "p": "„Naši nas korisnici vole — evo četrdeset e-poruka s pet zvjezdica.” Curenje je:",
+    "c": [
+      "Zvjezdice su nezakonite",
+      "Četrdeset je nacionalni panel",
+      "E-pošta ne može sadržavati pristranost",
+      "Uzorkovao si zadovoljne. Gdje su oni koji su otišli?"
+    ],
+    "e": "Selekcija prema ljubavi. Ostatak populacije nije pisao."
+  },
+  "ae-t13": {
+    "p": "Zatvoreni tiketi rastu dok ponovna otvaranja rastu. Odlijepljeni proxy (pokazatelj) je:",
+    "c": [
+      "Zatvoreni tiketi",
+      "Vrijeme do stvarnog rješenja",
+      "Oba jednako uzročna",
+      "Logotip"
+    ],
+    "e": "Zatvoreno je lako izigrati. Stvarno rješenje je posao."
+  },
+  "ae-t14": {
+    "p": "Niži administrativni mrtvi teret vjerojatniji je od:",
+    "c": [
+      "Subvencije koja traži obrazac po kućanstvu",
+      "Uzvodnog poreza na jednom prolazu koji već ima osoblje",
+      "Samo plakatne kampanje",
+      "Novog ministarstva"
+    ],
+    "e": "Jedan prolaz, sve nizvodne uporabe dobiju novu cijenu."
+  },
+  "ae-t15": {
+    "p": "Tvrdnja o učinkovitosti koja ne može odgovoriti na „u usporedbi s čime?” je:",
+    "c": [
+      "Gotova usporedba",
+      "Tablica vremena",
+      "Još nije tvrdnja",
+      "Zakon fizike"
+    ],
+    "e": "Usporedba s praznim svemirom nije argument politike."
+  },
+  "ae-t16": {
+    "p": "n=12, jedan ishod, p malo ispod 0,05. Analitički oprez:",
+    "c": [
+      "Pusti kao zakon",
+      "Dvanaest je uvijek dovoljno",
+      "p-vrijednosti ne mogu biti male",
+      "Malen n, jedan pokušaj — nije utvrđen uzrok"
+    ],
+    "e": "Kazalište značajnosti nije nacrt."
+  },
+  "ae-t17": {
+    "p": "Bolnička studija koja zadržava samo pacijente koji su obavili svaki posjet riskira:",
+    "c": [
+      "Osipanje / preživljavanje — oni koji odustanu mogu biti oštećeni",
+      "Previše randomizacije",
+      "Prezasljepljivanje",
+      "Preveliku kontrolnu skupinu"
+    ],
+    "e": "Oni koji završe odabrano su pleme."
+  },
+  "ae-t18": {
+    "p": "Drži pravednost i trošak u odvojenim rečenicama da:",
+    "c": [
+      "Dopis bude dulji",
+      "Svaka tvrdnja može biti testirana, zatim izbor s obje na vidiku",
+      "Trošak uvijek pobjeđuje",
+      "Pravednost uvijek pobjeđuje"
+    ],
+    "e": "Higijena je odvojivost, ne pobjednik unaprijed."
+  },
+  "ae-t19": {
+    "p": "Dodaš kapacitet sklapanja; protok se ne mijenja. Dodaš pregled; pomakne se. Tada:",
+    "c": [
+      "Sklapanje je bilo ograničenje",
+      "Nijedno nije",
+      "Pregled je bio ograničenje",
+      "Bila je himna"
+    ],
+    "e": "Eksperiment je definicija uskog grla."
+  },
+  "ae-t20": {
+    "p": "Dopis kaže „vođeno podacima”, a uzorak su prijatelji autora. Skrivena pretpostavka:",
+    "c": [
+      "Prijatelji ne postoje",
+      "Podaci ne mogu lagati",
+      "Uzorci su neobavezni",
+      "Prijatelji su slučajni uzorak svijeta"
+    ],
+    "e": "Prigodnost nije nacrt."
+  },
+  "ae-t21": {
+    "p": "Vrednovati znači:",
+    "c": [
+      "Suditi opcije prema imenovanom kriteriju",
+      "Izumiti novi materijal",
+      "Hodati podom za prešutnim pravilima",
+      "Napisati slogan"
+    ],
+    "e": "Najprije imenovani kriterij. Pobjednik drugi."
+  },
+  "ae-t22": {
+    "p": "Porez na ugljik plus povrat dva su instrumenta jer:",
+    "c": [
+      "Porezi su nezakoniti",
+      "Učinkovitost (cijena) i incidencija (tko plaća) mogu se ciljati odvojeno",
+      "Povrati poništavaju sve učinke",
+      "Jedan instrument uvijek je dovoljan"
+    ],
+    "e": "Analitički rad imenuje oba posla."
+  },
+  "ae-t23": {
+    "p": "Ispitivanje lijeka koje izvještava samo o onima koji su završili curi kroz:",
+    "c": [
+      "Zasljepljivanje",
+      "Placebi",
+      "Osipanje",
+      "Previše randomizacije"
+    ],
+    "e": "Šteta se skriva u onome što nedostaje."
+  },
+  "ae-t24": {
+    "p": "Odboru koji traži jedan stopljeni broj treba odgovoriti:",
+    "c": [
+      "Izmisli stopljeni indeks koji skriva kompromise",
+      "Izaberi broj koji dobiva sastanak",
+      "Odgodi godinu",
+      "Odbij stapanje; pokaži dva broja i izbor"
+    ],
+    "e": "Stapanja zakopavaju spor."
+  },
+  "ae-t25": {
+    "p": "Regresija s trideset kontrola i sitnim učinkom. Analitička sumnja:",
+    "c": [
+      "Vrt račvajućih putova / potraga za specifikacijom",
+      "Više kontrola uvijek liječi nacrt",
+      "Sitni učinci uvijek su lažni",
+      "Trideset je magičan dokaz"
+    ],
+    "e": "Specifikaciju uvijek možeš naći. To nije uzrok."
+  },
+  "ae-t26": {
+    "p": "„U usporedbi s čime” za porez na naftnoj bušotini jest barem:",
+    "c": [
+      "Prazan svemir bez energije",
+      "Status quo i glavna realistična alternativa, na imenovanim metrikama",
+      "Pjesma",
+      "Prošlogodišnja moda"
+    ],
+    "e": "Dvije stvarne opcije. Imenovane metrike. Zatim pobjednik."
+  },
+  "ae-t27": {
+    "p": "Porez na plastiku pri proizvodnji smole naspram subvencije za metalne boce. Niži administrativni mrtvi teret vjerojatno je:",
+    "c": [
+      "Subvencija, jer darovi djeluju učinkovito",
+      "Nijedno, nikad",
+      "Uzvodni porez — jedan prolaz, sve nizvodne uporabe dobiju novu cijenu",
+      "Samo plakatna kampanja"
+    ],
+    "e": "Jedno usko grlo pobjeđuje tisuću obrazaca za povrat."
+  },
+  "ae-t28": {
+    "p": "Korelacija postaje jači kauzalni trag kad:",
+    "c": [
+      "Graf je trodimenzionalan",
+      "Sviđa se nekom slavnom",
+      "n je malen",
+      "Egzogeni potisak pomaknuo je navodni uzrok"
+    ],
+    "e": "Riječ je egzogenost. Ne slava."
+  },
+  "ae-t29": {
+    "p": "Odvajanje kriterija, pronalaženje ograničenja i zabrana morala-kao-učinkovitosti je:",
+    "c": [
+      "Odvajanje kriterija, pronalaženje stvarnog ograničenja i ne dopuštanje da moralni ukus nosi značku učinkovitosti",
+      "Dobivanje sastanka",
+      "Cinizam",
+      "Brzina bez kriterija"
+    ],
+    "e": "To je operacijska definicija komponente."
+  },
+  "ae-t30": {
+    "p": "Dodatno rasipanje EV čeka, u odnosu na porez na crpljenje, uključuje:",
+    "c": [
+      "Ništa; darovi su besplatni",
+      "Plaćanje inframarginalnih kupaca i promašene emisije mreže osim ako se posebno ne nacijene",
+      "Boju automobila",
+      "Riječ „električni”"
+    ],
+    "e": "Kupuješ automobile koji bi ionako bili kupljeni, a elektrone ne cijeniš."
+  },
+  "af-d1": {
+    "p": "Povrat na električne automobile naspram poreza na naftnoj bušotini. Pitanje učinkovitosti je:",
+    "c": [
+      "Koji je plakat ljepši",
+      "Koji instrument cijeni veći dio eksternalije uz manje dodatnog rasipanja",
+      "Koji se glasači smiješe",
+      "Koji je noviji"
+    ],
+    "e": "Analitički rad: pokrivenost i mrtvi teret, ne raspoloženje."
+  },
+  "af-d2": {
+    "p": "KPI koji se pomakne kad se ništa stvarno nije pomaknulo je:",
+    "c": [
+      "Uzrok",
+      "Proxy (pokazatelj) koji se odlijepio",
+      "Zakon fizike",
+      "Uvijek bolji od spore prave mjere"
+    ],
+    "e": "Proxyji (pokazatelji) odlutaju. Analitička vještina je primijetiti odljepljenje."
+  },
+  "af-d3": {
+    "p": "Studija koja razgovara samo s preživjelima tretmana riskira:",
+    "c": [
+      "Slučajni raspored",
+      "Selekciju prema ishodu",
+      "Previše kontrole",
+      "Zasljepljivanje"
+    ],
+    "e": "Nikad ne vidiš ljude kojima nije uspjelo. To nije kontrolna skupina."
+  },
+  "af-d4": {
+    "p": "„Trebamo to učiniti jer je pravedno” naspram „trebamo to učiniti jer je jeftino.” Analitička higijena je:",
+    "c": [
+      "Pomiješaj ih u jednoj rečenici da nitko ne može provjeriti nijedno",
+      "Drži osi odvojene, zatim odluči s obje na vidiku",
+      "Uvijek odbaci pravednost",
+      "Uvijek odbaci trošak"
+    ],
+    "e": "Dvije tvrdnje. Dva testa. Zatim izbor."
+  },
+  "af-d5": {
+    "p": "Usko grlo procesa je:",
+    "c": [
+      "Logotip",
+      "Korak čija bi dodatna jedinica najviše promijenila ishod",
+      "Najnoviji zaposlenik",
+      "Boja dvorane"
+    ],
+    "e": "Gdje malo truda kupuje najviše. Ne ondje gdje je sastanak."
+  },
+  "af-d6": {
+    "p": "Ako A i B koreliraju, jedan sljedeći analitički red je:",
+    "c": [
+      "A uzrokuje B, gotovo",
+      "Navedi zbunjujuće varijable i moguću intervenciju",
+      "Zabrani B",
+      "Tiskaj veći graf"
+    ],
+    "e": "Korelacija je trag. Intervencija je test."
+  },
+  "af-d7": {
+    "p": "Povrat plaćen kupcima koji su već namjeravali kupiti uglavnom je:",
+    "c": [
+      "Dokaz da je povrat uzrokovao kupnju",
+      "Fizički rez emisija po definiciji",
+      "Transfer — novac se premjestio; ponašanje nije",
+      "Dokaz da je proxy (pokazatelj) odlijepljen"
+    ],
+    "e": "Inframarginalni dolari nisu ekološka dobit."
+  },
+  "af-d8": {
+    "p": "Administrativni trošak obično je niži kad:",
+    "c": [
+      "Dodaš državni obrazac za svako kućanstvo",
+      "Podigneš novo ministarstvo",
+      "Otiskaš slogan na svakom autobusu",
+      "Cijeniš na jednom prolazu koji već imaš s osobljem"
+    ],
+    "e": "Prolaz već imaš. Iskoristi ga."
+  },
+  "af-d9": {
+    "p": "„Studija je našla učinak” bez usporedne skupine znači:",
+    "c": [
+      "Ne možeš razlikovati tretman od protjecanja vremena",
+      "Učinak je dokazan",
+      "Randomizacija se dogodila",
+      "Uzorak ne može biti pristran"
+    ],
+    "e": "Prije–poslije bez kontrafaktičkog ishoda nije nacrt, nego priča."
+  },
+  "af-d10": {
+    "p": "Ako se rad gomila na pregledu, zapošljavanje više sastavljača:",
+    "c": [
+      "Uklonit će hrpu",
+      "Ostavit će ograničenje nepomaknutim",
+      "Dokazat će da je sklapanje bilo usko grlo",
+      "Zamijenit će potrebu za kriterijem"
+    ],
+    "e": "Dodaš li kapacitet izvan ograničenja, hrpa i dalje sjedi."
+  },
+  "af-d11": {
+    "p": "Dopis s troškom čija je jedina rečenica „pravedno je” ima:",
+    "c": [
+      "Gotovu tvrdnju o učinkovitosti",
+      "Dvije provjerljive osi",
+      "Sklonost koja je preskočila svoj trošak",
+      "Test uskog grla"
+    ],
+    "e": "Pravednost može biti razlog. Nije dokaz učinkovitosti."
+  },
+  "af-d12": {
+    "p": "Vrijeme čekanja na nadzornoj ploči pada jer si promijenio kad sat počinje, ne red. To je:",
+    "c": [
+      "Stvarno poboljšanje",
+      "Zakon fizike",
+      "Slučajni raspored",
+      "Proxy (pokazatelj) koji se odlijepio"
+    ],
+    "e": "Pokazatelj se pomaknuo. Čekanje nije."
+  },
+  "af-d13": {
+    "p": "Selekcija prema ishodu u zapošljavanju izgleda kao:",
+    "c": [
+      "Razgovarati samo s ljudima koji su ostali pet godina, pa pitati zašto posao radi",
+      "Razgovarati s onima koji odlaze i onima koji ostaju",
+      "Randomizirati tko je zaposlen",
+      "Zaslijepiti panel"
+    ],
+    "e": "Nikad ne vidiš ljude kojima nije uspjelo."
+  },
+  "af-d14": {
+    "p": "Mrtvi teret naspram transfera:",
+    "c": [
+      "Isti su broj",
+      "Transfer je novac koji se premjestio; mrtvi teret je izostala ili pogrešno obavljena razmjena",
+      "Transfer je uvijek veći",
+      "Mrtvi teret je fond plaća"
+    ],
+    "e": "Imenuj što brojiš. Nisu zamjene."
+  },
+  "af-d15": {
+    "p": "Dvije politike i nijedna imenovana metrika znače da imaš:",
+    "c": [
+      "Usporedbu",
+      "Test uskog grla",
+      "Borbu, ne usporedbu",
+      "Prirodni eksperiment"
+    ],
+    "e": "Nema kriterija, nema pobjednika — samo natjecanje plemena."
+  },
+  "af-d16": {
+    "p": "A/B test koji korisnicima dopušta dobrovoljnu prijavu curi jer:",
+    "c": [
+      "Dobrovoljna prijava uvijek je nezakonita",
+      "n je automatski velik",
+      "p-vrijednosti ne mogu biti male",
+      "Tko se prijavi već se razlikuje od onoga tko se ne prijavi"
+    ],
+    "e": "Samoselekcija nije raspored."
+  },
+  "af-d17": {
+    "p": "Test uskog grla je:",
+    "c": [
+      "Dodaj kapacitet na koraku i vidi pomiče li se protok",
+      "Pitaj koji korak ima najljepšu prostoriju",
+      "Slijedi najnovijeg zaposlenika",
+      "Slijedi logotip"
+    ],
+    "e": "Eksperiment je definicija."
+  },
+  "af-d18": {
+    "p": "Učinkovitost koja ne može pokazati funkciju gubitka je:",
+    "c": [
+      "Gotova usporedba",
+      "Sklonost u laboratorijskoj kuti",
+      "Fizički zakon",
+      "Kontrolna skupina"
+    ],
+    "e": "Ako nećeš imenovati rasipanje, imenuješ ukus."
+  },
+  "af-d19": {
+    "p": "Prijatelji kao „tržište” padaju jer:",
+    "c": [
+      "Prijatelji ne kupuju stvari",
+      "Tržišta se ne mogu uzorkovati",
+      "Prigodnost nije nacrt uzorkovanja",
+      "Prijatelji nikad ne lažu"
+    ],
+    "e": "Skrivena pretpostavka je da predstavljaju svijet."
+  },
+  "af-d20": {
+    "p": "Incidencija i učinkovitost se razdvajaju, pa je porez na ugljik plus povrat:",
+    "c": [
+      "Proturječje",
+      "Nezakonit",
+      "Isto što i mrtvi teret",
+      "Dva instrumenta — nacijeni eksternaliju, zatim riješi tko plaća"
+    ],
+    "e": "Analitički rad imenuje oba posla umjesto da ih stapa."
+  },
+  "af-d21": {
+    "p": "Studija lijeka samo o onima koji su završili curi jer:",
+    "c": [
+      "Šteta se skriva u onome što nedostaje — oni koji odustanu mogu biti oštećeni",
+      "Placebi su nezakoniti",
+      "Zasljepljivanje uvijek pada",
+      "n je automatski velik"
+    ],
+    "e": "Osipanje je odabrano pleme."
+  },
+  "af-d22": {
+    "p": "Zatvoreni tiketi rastu; ponovna otvaranja rastu. Analitičko čitanje:",
+    "c": [
+      "Posao je gotov",
+      "Zatvoreno je odlijepljeni proxy (pokazatelj); stvarno rješenje je posao",
+      "Oba jednako uzročna",
+      "Logotip se promijenio"
+    ],
+    "e": "Lako izigrivi ostaci odlijepe se prvi."
+  },
+  "af-d23": {
+    "p": "Rangirajući četiri administrativna popravka, na prvo mjesto stavi:",
+    "c": [
+      "Novi državni obrazac",
+      "Novo ministarstvo",
+      "Pravilo na uskom grlu koje već imaš s osobljem",
+      "Slogan na svakom autobusu"
+    ],
+    "e": "Prolaz već imaš. Iskoristi ga."
+  },
+  "af-d24": {
+    "p": "Malen n, jedan pokušaj, p malo ispod 0,05:",
+    "c": [
+      "Zakon je",
+      "Uvijek je dovoljno",
+      "Ne može se dogoditi",
+      "Kazalište je značajnosti, ne utvrđen uzrok"
+    ],
+    "e": "Ne puštaj to kao politiku."
+  },
+  "af-d25": {
+    "p": "„U usporedbi s čime” uključuje barem:",
+    "c": [
+      "Status quo i glavnu realističnu alternativu, na imenovanim metrikama",
+      "Prazan svemir",
+      "Pjesmu",
+      "Prošlogodišnju modu"
+    ],
+    "e": "Dvije stvarne opcije. Zatim pobjednik."
+  },
+  "af-d26": {
+    "p": "Stopljena „ocjena učinka” za odbor:",
+    "c": [
+      "Razjašnjava svaki kompromis",
+      "Skriva kompromis koji odbor još mora napraviti",
+      "Zamjenjuje potrebu za kriterijem",
+      "Prirodni je eksperiment"
+    ],
+    "e": "Odbij stapanje. Pokaži dva broja i izbor."
+  },
+  "af-d27": {
+    "p": "Prirodni eksperiment jači je od sirove korelacije kad:",
+    "c": [
+      "Sviđa se nekom slavnom",
+      "Graf je trodimenzionalan",
+      "Egzogeni potisak pomaknuo je navodni uzrok, ne ljude koji su ishod već željeli",
+      "n je malen"
+    ],
+    "e": "Riječ je egzogenost. Ne slava."
+  },
+  "af-d28": {
+    "p": "Nakon „A i B koreliraju” ne stani na uzroku. Dalje:",
+    "c": [
+      "Zabrani B",
+      "Tiskaj veći graf",
+      "Proglasi pobjedu",
+      "Imenuj zbunjujuće varijable i intervenciju koja bi mogla prekinuti vezu"
+    ],
+    "e": "Intervencija je test. Korelacija je trag."
+  },
+  "af-d29": {
+    "p": "Drži „pravedno je” i „jeftino je” odvojivima da:",
+    "c": [
+      "Svako se može provjeriti, zatim izbor s oboma na vidiku",
+      "Dopis bude dulji",
+      "Trošak uvijek pobjeđuje",
+      "Pravednost uvijek pobjeđuje"
+    ],
+    "e": "Higijena su dva testa, zatim odluka."
+  },
+  "af-d30": {
+    "p": "Sljedeći analitički red nakon „nama je uspjelo”:",
+    "c": [
+      "Pusti to kao zakon",
+      "Pitaj tko je „mi” i tko nedostaje u uzorku",
+      "Zabrani alternativu",
+      "Stopi osi"
+    ],
+    "e": "Selekcija prema ljudima kojima je uspjelo. Gdje su ostali?"
+  },
+  "af-t1": {
+    "p": "Porez na plastiku pri proizvodnji smole naspram subvencije za metalne boce. Niži administrativni mrtvi teret vjerojatno je:",
+    "c": [
+      "Subvencija, jer darovi djeluju učinkovito",
+      "Uzvodni porez — jedan prolaz, sve nizvodne uporabe dobiju novu cijenu",
+      "Nijedno, nikad",
+      "Samo plakatna kampanja"
+    ],
+    "e": "Jedno usko grlo pobjeđuje tisuću obrazaca za povrat."
+  },
+  "af-t2": {
+    "p": "Dopis kaže „vođeno podacima”, ali uzorak su prijatelji autora. Skrivena pretpostavka je:",
+    "c": [
+      "Prijatelji su slučajni uzorak svijeta",
+      "Prijatelji ne postoje",
+      "Podaci ne mogu lagati",
+      "Uzorci su neobavezni"
+    ],
+    "e": "Prigodnost nije nacrt. Pretpostavka je da jest."
+  },
+  "af-t3": {
+    "p": "Koja je varijabla usko grlo ako se kašnjenja skupljaju na pregledu, ne na sklapanju?",
+    "c": [
+      "Boja premaza",
+      "Kapacitet pregleda / politika",
+      "Kantina",
+      "Himna"
+    ],
+    "e": "Hrpa sjedi ondje gdje je ograničenje. Dodaš li sklapanje, hrpa i dalje sjedi."
+  },
+  "af-t4": {
+    "p": "Rangirajući četiri popravka po administrativnom trošku, na prvo mjesto treba staviti:",
+    "c": [
+      "Novi državni obrazac za svako kućanstvo",
+      "Pravilo na uskom grlu koje već imaš s osobljem",
+      "Novo ministarstvo",
+      "Slogan na svakom autobusu"
+    ],
+    "e": "Prolaz već imaš. Iskoristi ga."
+  },
+  "af-t5": {
+    "p": "Moralna sklonost odjevena kao učinkovitost zvuči kao:",
+    "c": [
+      "„Želim ovu raspodjelu, i evo njezina troška.”",
+      "„Učinkovit izbor je onaj koji mi se već sviđao, i neću pokazati trošak.”",
+      "„Evo dva broja.”",
+      "Tablica vremena"
+    ],
+    "e": "Učinkovitost koja ne može pokazati funkciju gubitka sklonost je u laboratorijskoj kuti."
+  },
+  "af-t6": {
+    "p": "A/B test, n=12, p malo ispod 0,05, jedan ishod. Analitički oprez:",
+    "c": [
+      "Pusti kao zakon",
+      "Malen n, jedan pokušaj — ne tretiraj to kao utvrđen uzrok",
+      "p-vrijednosti ne mogu biti male",
+      "Dvanaest je uvijek dovoljno"
+    ],
+    "e": "Kazalište značajnosti nije nacrt."
+  },
+  "af-t7": {
+    "p": "Traže da usporediš dvije energetske politike. Prvi analitički potez:",
+    "c": [
+      "Izaberi pleme",
+      "Imenuj kriterij (emisije, trošak, incidencija) prije pobjednika",
+      "Napiši slogan",
+      "Napadni osobu"
+    ],
+    "e": "Nema kriterija, nema usporedbe. Samo borba."
+  },
+  "af-t8": {
+    "p": "Istinita tvrdnja o učinkovitosti mora preživjeti:",
+    "c": [
+      "Plakat",
+      "Pitanje „u usporedbi s čime, na kojem gubitku, s kojim uračunatim popratnim učincima?”",
+      "Dojam",
+      "Slavnu osobu"
+    ],
+    "e": "U usporedbi s čime. To je cijeli predmet."
+  },
+  "af-t9": {
+    "p": "Subvencija za EV naspram poreza na crpljenje: dodatno rasipanje subvencije uključuje:",
+    "c": [
+      "Plaćanje inframarginalnih kupaca i ostavljanje emisija mreže bez cijene osim ako se posebno ne oporezuju",
+      "Boju automobila",
+      "Riječ „električni”",
+      "Ništa; darovi su besplatni"
+    ],
+    "e": "Kupuješ automobile koji bi ionako bili kupljeni, a elektrone ne cijeniš."
+  },
+  "af-t10": {
+    "p": "Širina cjenovnog signala razlog je zašto uzvodni porez na fosilna goriva može pobijediti EV ček na:",
+    "c": [
+      "Čekovi su nemoralni",
+      "Porez odjednom nanovo cijeni vožnju, teretni prijevoz i grijanje; ček kupuje vozila i ostavlja druge uporabe podcijenjenima",
+      "EV-ovi nikad ne rade",
+      "Porezi nikad ne iskrivljuju"
+    ],
+    "e": "Širina cjenovnog signala. Ne propovijed."
+  },
+  "af-t11": {
+    "p": "Studija tretmana koja razgovara samo s preživjelima riskira:",
+    "c": [
+      "Slučajni raspored",
+      "Previše kontrole",
+      "Selekciju prema ishodu",
+      "Zasljepljivanje"
+    ],
+    "e": "Nikad ne vidiš ljude kojima nije uspjelo."
+  },
+  "af-t12": {
+    "p": "Ako zatvoreni tiketi rastu i ponovna otvaranja rastu, isporuči mjeru koja je još odlijepljena:",
+    "c": [
+      "Vrijeme do stvarnog rješenja",
+      "Logotip",
+      "Oba jednako",
+      "Zatvorene tikete kao posao"
+    ],
+    "e": "Zatvoreno je lako izigrati. Stvarno rješenje je posao."
+  },
+  "af-t13": {
+    "p": "Pravednost naspram jeftinoće u jednoj rečenici. Popravak:",
+    "c": [
+      "Razdvoji osi, ocijeni obje, zatim biraj",
+      "Uvijek odbaci pravednost",
+      "Uvijek odbaci trošak",
+      "Dodaj slogan"
+    ],
+    "e": "Dvije tvrdnje. Dva testa. Zatim izbor."
+  },
+  "af-t14": {
+    "p": "Korak čija bi dodatna jedinica najviše promijenila ishod je:",
+    "c": [
+      "Logotip",
+      "Usko grlo",
+      "Najnoviji zaposlenik",
+      "Boja dvorane"
+    ],
+    "e": "Gdje malo truda kupuje najviše."
+  },
+  "af-t15": {
+    "p": "Pokazatelj koji se pomiče, dok se stvarno čekanje ne pomiče, ima:",
+    "c": [
+      "Uzrok",
+      "Zakon fizike",
+      "Proxy (pokazatelj) koji se odlijepio",
+      "Uvijek bolji od spore prave mjere"
+    ],
+    "e": "Proxyji (pokazatelji) odlutaju. Primijeti odljepljenje."
+  },
+  "af-t16": {
+    "p": "Ako A i B koreliraju, ne zaključi uzrok. Učini:",
+    "c": [
+      "Zabrani B",
+      "Tiskaj veći graf",
+      "Proglasi pobjedu",
+      "Navedi zbunjujuće varijable i moguću intervenciju"
+    ],
+    "e": "Korelacija je trag. Intervencija je test."
+  },
+  "af-t17": {
+    "p": "Povrat za EV naspram poreza na naftnoj bušotini: pitanje učinkovitosti i dalje je:",
+    "c": [
+      "Koji instrument cijeni veći dio eksternalije uz manje dodatnog rasipanja",
+      "Koji je plakat ljepši",
+      "Koji se glasači smiješe",
+      "Koji je noviji"
+    ],
+    "e": "Pokrivenost i mrtvi teret, ne raspoloženje."
+  },
+  "af-t18": {
+    "p": "„Trebamo to učiniti jer je pravedno” naspram „jer je jeftino.” Higijena:",
+    "c": [
+      "Pomiješaj ih da nitko ne može provjeriti nijedno",
+      "Drži osi odvojene, zatim odluči s obje na vidiku",
+      "Uvijek odbaci pravednost",
+      "Uvijek odbaci trošak"
+    ],
+    "e": "Dvije tvrdnje. Dva testa. Zatim izbor."
+  },
+  "af-t19": {
+    "p": "„U usporedbi s čime, na kojem gubitku, s kojim uračunatim popratnim učincima?” filtar je tvrdnje o:",
+    "c": [
+      "Plakatu",
+      "Dojmu",
+      "Pitanju „u usporedbi s čime, na kojem gubitku, s kojim uračunatim popratnim učincima?”",
+      "Slavnoj osobi"
+    ],
+    "e": "U usporedbi s čime. To je cijeli predmet."
+  },
+  "af-t20": {
+    "p": "Rangirajući četiri popravka po administrativnom trošku, na prvo mjesto stavi:",
+    "c": [
+      "Novi državni obrazac za svako kućanstvo",
+      "Novo ministarstvo",
+      "Slogan na svakom autobusu",
+      "Pravilo na uskom grlu koje već imaš s osobljem"
+    ],
+    "e": "Prolaz već imaš. Iskoristi ga."
+  },
+  "af-t21": {
+    "p": "A/B test, n=12, p malo ispod 0,05, jedan ishod. Oprez:",
+    "c": [
+      "Malen n, jedan pokušaj — ne tretiraj to kao utvrđen uzrok",
+      "Pusti kao zakon",
+      "p-vrijednosti ne mogu biti male",
+      "Dvanaest je uvijek dovoljno"
+    ],
+    "e": "Kazalište značajnosti nije nacrt."
+  },
+  "af-t22": {
+    "p": "Uspoređuješ dvije energetske politike. Prvi analitički potez:",
+    "c": [
+      "Izaberi pleme",
+      "Imenuj kriterij prije pobjednika",
+      "Napiši slogan",
+      "Napadni osobu"
+    ],
+    "e": "Nema kriterija, nema usporedbe."
+  },
+  "af-t23": {
+    "p": "Koji je red moralni ukus u kuti učinkovitosti?",
+    "c": [
+      "„Želim ovu raspodjelu, i evo njezina troška.”",
+      "„Evo dva broja.”",
+      "„Učinkovit izbor je onaj koji mi se već sviđao, i neću pokazati trošak.”",
+      "Tablica vremena"
+    ],
+    "e": "Ako ne može pokazati funkciju gubitka, sklonost je u laboratorijskoj kuti."
+  },
+  "af-t24": {
+    "p": "Koja je varijabla usko grlo ako se kašnjenja skupljaju na pregledu, ne na sklapanju?",
+    "c": [
+      "Boja premaza",
+      "Kantina",
+      "Himna",
+      "Kapacitet pregleda / politika"
+    ],
+    "e": "Hrpa sjedi ondje gdje je ograničenje."
+  },
+  "af-t25": {
+    "p": "Dopis kaže „vođeno podacima”, ali uzorak su prijatelji autora. Skrivena pretpostavka:",
+    "c": [
+      "Prijatelji su slučajni uzorak svijeta",
+      "Prijatelji ne postoje",
+      "Podaci ne mogu lagati",
+      "Uzorci su neobavezni"
+    ],
+    "e": "Prigodnost nije nacrt."
+  },
+  "af-t26": {
+    "p": "Porez na plastiku na smolu naspram subvencije za metalne boce. Niži administrativni mrtvi teret vjerojatno je:",
+    "c": [
+      "Subvencija, jer darovi djeluju učinkovito",
+      "Uzvodni porez — jedan prolaz, sve nizvodne uporabe dobiju novu cijenu",
+      "Nijedno, nikad",
+      "Samo plakatna kampanja"
+    ],
+    "e": "Jedno usko grlo pobjeđuje tisuću obrazaca za povrat."
+  },
+  "af-t27": {
+    "p": "Koji je opis mrtvi teret, a ne fond plaća ili raspoloženje?",
+    "c": [
+      "Samo račun državnih plaća",
+      "Osjećaj žalosti",
+      "Dodatni društveni gubitak od klina između cijene i stvarnog troška",
+      "Inflacija po definiciji"
+    ],
+    "e": "Izgubljene ili pogrešno obavljene razmjene. Ne fond plaća kao takav."
+  },
+  "af-t28": {
+    "p": "Da su EV ionako kupili, ti dolari subvencije su:",
+    "c": [
+      "Uspjeh",
+      "Fizički zakon",
+      "Nemoguće o njima razmišljati",
+      "Transfer, ne rez emisija"
+    ],
+    "e": "Novac se premjestio. Ponašanje nije."
+  },
+  "af-t29": {
+    "p": "Tko plaća nakon što se porez na ugljik prelije pitanje je:",
+    "c": [
+      "Činjenice raspodjele — i dalje možeš htjeti porez i povrat, što su dva instrumenta",
+      "Činjenice učinkovitosti identične mrtvom teretu",
+      "Nezakonitog za raspravu",
+      "Istog što i slogan"
+    ],
+    "e": "Učinkovitost i incidencija se razdvajaju. Imenuj obje."
+  },
+  "af-t30": {
+    "p": "Zašto uzvodni porez može pobijediti potrošački ček:",
+    "c": [
+      "Čekovi su nemoralni",
+      "Porez odjednom nanovo cijeni mnoge uporabe; ček kupuje jedno dobro i ostavlja druge uporabe podcijenjenima",
+      "Dobro nikad ne radi",
+      "Porezi nikad ne iskrivljuju"
+    ],
+    "e": "Širina cjenovnog signala."
+  },
+  "aa-d1": {
+    "p": "Subvencija za EV naspram poreza na ugljik pri crpljenju. Dodatno rasipanje subvencije uključuje:",
+    "c": [
+      "Ništa; darovi su besplatni",
+      "Plaćanje inframarginalnih kupaca i promašene emisije mreže osim ako se posebno ne nacijene",
+      "Boju automobila",
+      "Riječ „električni”"
+    ],
+    "e": "Kupuješ automobile koji bi ionako bili kupljeni, a elektrone ne cijeniš."
+  },
+  "aa-d2": {
+    "p": "Bolnička studija lijeka koja rabi samo pacijente koji su obavili sve posjete. Curenje je:",
+    "c": [
+      "Zasljepljivanje",
+      "Osipanje / preživljavanje — oni koji odustanu mogu biti oštećeni",
+      "Previše randomizacije",
+      "Placebi"
+    ],
+    "e": "Oni koji završe odabrano su pleme. Šteta se skriva u onome što nedostaje."
+  },
+  "aa-d3": {
+    "p": "Dva KPI-ja: zatvoreni tiketi i vrijeme do stvarnog rješenja. Ako zatvoreni rastu dok ponovna otvaranja rastu, odlijepljeni proxy (pokazatelj) je:",
+    "c": [
+      "Vrijeme do stvarnog rješenja",
+      "Zatvoreni tiketi",
+      "Oba jednako uzročna",
+      "Logotip"
+    ],
+    "e": "Zatvoreno je lako izigrati. Stvarno rješenje je posao."
+  },
+  "aa-d4": {
+    "p": "Incidencija poreza na ugljik (tko plaća) je:",
+    "c": [
+      "Činjenica učinkovitosti identična mrtvom teretu",
+      "Činjenica raspodjele — i dalje možeš htjeti porez i povrat, što su dva instrumenta",
+      "Nezakonito za raspravu",
+      "Isto što i slogan"
+    ],
+    "e": "Učinkovitost i incidencija se razdvajaju. Analitički rad imenuje obje."
+  },
+  "aa-d5": {
+    "p": "Test uskog grla: dodaj kapacitet na A, protok se ne mijenja; dodaj na B, pomakne se. Tada:",
+    "c": [
+      "A je bio ograničenje",
+      "B je bio ograničenje",
+      "Nijedno",
+      "Bila je himna"
+    ],
+    "e": "Eksperiment je definicija."
+  },
+  "aa-d6": {
+    "p": "„Prirodni eksperiment” jači je od korelacije kad:",
+    "c": [
+      "Sviđa se nekom slavnom",
+      "Egzogeni potisak pomaknuo je navodni uzrok, ne ljude koji su ishod već željeli",
+      "Graf je trodimenzionalan",
+      "n je malen"
+    ],
+    "e": "Riječ je egzogenost. Ne slava."
+  },
+  "aa-d7": {
+    "p": "Unaprijed registriran primarni ishod plus dvadeset neregistriranih dodataka. Analitička težina ide na:",
+    "c": [
+      "Koji god dodatak bude značajan",
+      "Najveći dodatak",
+      "Unaprijed registriran ishod; dodatke tretiraj kao eksploratorne",
+      "Dodatke, jer su zanimljiviji"
+    ],
+    "e": "Račvajući putovi žive u neregistriranom popisu."
+  },
+  "aa-d8": {
+    "p": "Instrumentirati subvenciju indikatorom političkog ciklusa pada ako:",
+    "c": [
+      "Indikator je broj",
+      "n je velik",
+      "Indikator varira",
+      "Političari mijenjaju i drugu potrošnju koja pomiče isti ishod"
+    ],
+    "e": "Potisak mora pomaknuti uzrok, ne snop zbunjujućih varijabli (konfoundera)."
+  },
+  "aa-d9": {
+    "p": "Dva gubitka: tone CO₂ i ruralno siromaštvo goriva. Analitička higijena je:",
+    "c": [
+      "Pokaži oba, imenuj pondere ako stapaš i reci tko ih je izabrao",
+      "Usrednji ih u jedan indeks bez pondera",
+      "Izaberi onaj koji dobiva prostoriju",
+      "Tiho odbaci os siromaštva"
+    ],
+    "e": "Stapanje koje skriva pondere sklonost je."
+  },
+  "aa-d10": {
+    "p": "Bolnica javlja nižu smrtnost nakon nove kontrolne liste, rabeći samo pacijente koji su ostali zbog nje. Curenje je:",
+    "c": [
+      "Zasljepljivanje",
+      "Selekcija prema završetku — najbolesniji su možda otišli ili umrli prvi",
+      "Placebi",
+      "Previše randomizacije"
+    ],
+    "e": "Oni koji završe nisu populacija za koju je kontrolna lista bila."
+  },
+  "aa-d11": {
+    "p": "Mrtvi teret EV čeka koji promaši teretni prijevoz i grijanje je:",
+    "c": [
+      "Boja čeka",
+      "Riječ „električni”",
+      "Necijenjene uporabe koje i dalje emitiraju, plus inframarginalni automobili koje si ionako platio",
+      "Nula, jer su darovi besplatni"
+    ],
+    "e": "Uski instrumenti ostavljaju druge margine besposlenima."
+  },
+  "aa-d12": {
+    "p": "Proxy (pokazatelj) — odgovoreni pozivi — raste dok stopa ponovnih poziva raste. Odlijepljen znači:",
+    "c": [
+      "Odgovoreno je posao",
+      "Ponovni poziv je nezakonit",
+      "Nadzorne ploče ne mogu lagati",
+      "Odgovoreno se odlijepilo od rješenja"
+    ],
+    "e": "Laki broj se pomaknuo. Posao nije."
+  },
+  "aa-d13": {
+    "p": "Razlika u razlikama treba, među ostalim:",
+    "c": [
+      "Usporednu skupinu čiji bi trend odgovarao da tretmana nije bilo",
+      "Trodimenzionalni graf",
+      "Slavnu osobu",
+      "Stopljeni indeks"
+    ],
+    "e": "Paralelni trendovi su identifikacijska priča. Izreci je."
+  },
+  "aa-d14": {
+    "p": "Pravednost-kao-učinkovitost: „učinkovita politika je ono što sam već smatrao pravednim.” Presudni udarac:",
+    "c": [
+      "Pravednost je nezakonita",
+      "Imenuj funkciju gubitka koja je mogla otići u drugom smjeru",
+      "Učinkovitost je nezakonita",
+      "Grafovi su neobavezni"
+    ],
+    "e": "Ako gubitak ne može ne složiti se s tobom, nije gubitak."
+  },
+  "aa-d15": {
+    "p": "Identifikacija uskog grla sjenskom cijenom: ograničenje je korak na kojem:",
+    "c": [
+      "Prostorija je najljepša",
+      "Sjedi najnoviji stroj",
+      "Dodatni sat najviše bi promijenio proizvodnju — njegova sjenska cijena je najviša",
+      "Sastanak je"
+    ],
+    "e": "Sjenska cijena je test dodatne jedinice u jednom broju."
+  },
+  "aa-d16": {
+    "p": "p-hakiranje naspram malog poštenog učinka:",
+    "c": [
+      "Mali učinci ne mogu postojati",
+      "Zvjezdice uvijek znače uzrok",
+      "n=12 uvijek je dovoljno",
+      "Unaprijed zadani test s malim učinkom i dalje je mali učinak; zvjezdica pronađena pretragom nije isti predmet"
+    ],
+    "e": "Najprije nacrt. Zvjezdice poslije."
+  },
+  "aa-d17": {
+    "p": "Incidencija uzvodnog poreza može pasti na potrošače ako:",
+    "c": [
+      "Ponuda je elastična, a potražnja nije — cijene rastu nizvodno",
+      "Porezi se ne mogu preliti",
+      "Tvrtke nikad ne mijenjaju cijene",
+      "Incidencija je jednaka mrtvom teretu"
+    ],
+    "e": "Prelijevanje je činjenica elastičnosti, ne slogan."
+  },
+  "aa-d18": {
+    "p": "Prigodni panel korisnika aplikacije koji su ostali, rabljen kao „dokaz zadržavanja”:",
+    "c": [
+      "Nacionalni je slučajni uzorak",
+      "Selektira prema ishodu — oni koji su otišli nedostaju",
+      "Ne može sadržavati pristranost",
+      "Dokazuje da je proizvod voljen"
+    ],
+    "e": "Oni koji ostaju jesu zadovoljni ostatak."
+  },
+  "aa-d19": {
+    "p": "Dva instrumenta: cijena ugljika i paušalni povrat. Analitička tvrdnja je:",
+    "c": [
+      "Povrat poništava cijenu",
+      "Jedan instrument mora obaviti oba posla",
+      "Nacijeniti eksternaliju; povrat rješava incidenciju bez poništavanja granične cijene",
+      "Incidencija je identična mrtvom teretu"
+    ],
+    "e": "Granična cijena radi učinkovitost. Paušal radi raspodjelu."
+  },
+  "aa-d20": {
+    "p": "Usko grlo je na pregledu koda, ne na pisanju tiketa. Zapošljavanje više pisaca:",
+    "c": [
+      "Uklanja hrpu",
+      "Dokazuje da je pisanje bilo ograničenje",
+      "Zamjenjuje pregled",
+      "Ostavlja protok nepromijenjenim"
+    ],
+    "e": "Zapošljavanje izvan ograničenja rasipanje je radi dobrog osjećaja."
+  },
+  "aa-d21": {
+    "p": "Vanjska valjanost nakon čistog laboratorijskog A/B testa:",
+    "c": [
+      "I dalje treba argument da uzorak i okvir odgovaraju svijetu politike",
+      "Automatska je",
+      "Zajamčena je s p<0,05",
+      "Nezakonito je o njoj raspravljati"
+    ],
+    "e": "Unutarnja čistoća nije prenosivost."
+  },
+  "aa-d22": {
+    "p": "Ministarstvo javlja „uštede učinkovitosti” rezanjem stvarnog preventivnog troška koji poslije raznese trošak. Proxy (pokazatelj):",
+    "c": [
+      "Jest zakon fizike",
+      "Odlijepio se od stvarnog gubitka",
+      "Uvijek je sporiji od prave mjere",
+      "Ne može se odlijepiti"
+    ],
+    "e": "Ovogodišnji rez nije gubitak tijekom vijeka trajanja."
+  },
+  "aa-d23": {
+    "p": "Selekcija prema ishodu u post-mortemu startupa:",
+    "c": [
+      "Razgovarati s propalima i preživjelima",
+      "Randomizirati osnivanje",
+      "Razgovarati samo s tvrtkama koje su preživjele, pa njihove navike navesti kao uzroke",
+      "Zaslijepiti novinare"
+    ],
+    "e": "Mrtve tvrtke ne pišu priručnik. To je curenje."
+  },
+  "aa-d24": {
+    "p": "Jeftiniji administrativni gubitak, uz fiksiran rez emisija, preferira:",
+    "c": [
+      "Šalter za povrat na razini kućanstva u svakom gradu",
+      "Novi slogan",
+      "Novo ministarstvo čiji je posao obrasci",
+      "Pravilo na prolazu crpljenja ili uvoza koji već ima osoblje"
+    ],
+    "e": "Jedan prolaz. Mnoge uporabe dobiju novu cijenu."
+  },
+  "aa-d25": {
+    "p": "Višestruko testiranje četrdeset krajnjih točaka, jedna zvjezdica. Analitičko čitanje:",
+    "c": [
+      "Očekuj oko dvije lažne zvjezdice na 5 % ako se ništa ne događa — ne promoviraj onu koja ti se svidjela",
+      "Zvjezdica je uzrok",
+      "Četrdeset je magičan dokaz",
+      "Zvjezdice ne mogu biti lažne"
+    ],
+    "e": "Obitelj testova jest nacrt."
+  },
+  "aa-d26": {
+    "p": "„Prirodni eksperiment” u koji su ljudi sami ušli je:",
+    "c": [
+      "Egzogen po definiciji",
+      "Nije egzogen — izbor ih je ondje stavio",
+      "Jači od randomizacije",
+      "Uvijek čišći od laboratorija"
+    ],
+    "e": "Potisak mora doći izvan uobičajenih uzroka ishoda."
+  },
+  "aa-d27": {
+    "p": "Analitičko ocjenjivanje para politika počinje time da:",
+    "c": [
+      "Biraš pleme",
+      "Biraš pobjednika, pa gubitak koji pristaje",
+      "Pišeš gubitak, skup usporedbe i popratne učinke koji se broje",
+      "Stapaš dok ne ostane jedan broj"
+    ],
+    "e": "Ta tri reda su tvrdnja. Pobjednik je posljedica."
+  },
+  "aa-d28": {
+    "p": "Kad metrika nadzorne ploče postane cilj, Goodhart kaže:",
+    "c": [
+      "Metrika se ne može promijeniti",
+      "Postaje zakon fizike",
+      "Zamjenjuje potrebu za testom uskog grla",
+      "Teži se odlijepiti od cilja koji je nekad pratila"
+    ],
+    "e": "Ciljevi pojedu proxyje (pokazatelje). Pazi na odljepljenje."
+  },
+  "aa-d29": {
+    "p": "Ograničenje pravednosti (bez skoka cijena na selu) plus instrument učinkovitosti (uzvodni porez) rješava se:",
+    "c": [
+      "Imenovanjem obaju, zatim dodavanjem kompenzacijskog instrumenta, umjesto pretvaranja da jedan regulator radi dva posla",
+      "Tihim odbacivanjem poreza",
+      "Tihim odbacivanjem ograničenja",
+      "Usrednjavanjem u dojam"
+    ],
+    "e": "Dva posla, dva regulatora. To je higijena."
+  },
+  "aa-d30": {
+    "p": "Stvarno ograničenje je korak na kojem:",
+    "c": [
+      "Sjedi logotip",
+      "Popuštanje na njemu pomaknulo bi ishod, a popuštanje na drugima ne bi",
+      "Sjedi najnoviji zaposlenik",
+      "Sastanak je"
+    ],
+    "e": "To je definicija dodatne jedinice. Sve ostalo je namještaj."
+  },
+  "aa-t1": {
+    "p": "Zašto uzvodni porez na fosilna goriva može pobijediti EV ček po emisijama na javni dolar:",
+    "c": [
+      "Čekovi su nemoralni",
+      "Porez odjednom nanovo cijeni vožnju, teretni prijevoz i grijanje; ček kupuje vozila i ostavlja druge uporabe podcijenjenima",
+      "EV-ovi nikad ne rade",
+      "Porezi nikad ne iskrivljuju"
+    ],
+    "e": "Širina cjenovnog signala. Ne propovijed."
+  },
+  "aa-t2": {
+    "p": "Kritika u jednom udarcu: „Korisnici naše aplikacije vole nas — evo 40 e-poruka s pet zvjezdica.” Presudni udarac je:",
+    "c": [
+      "Zvjezdice su nezakonite",
+      "Uzorkovao si zadovoljne. Gdje su oni koji su otišli?",
+      "Četrdeset je velik slučajni nacionalni panel",
+      "E-pošta ne može sadržavati pristranost"
+    ],
+    "e": "Selekcija prema ljubavi. Ostatak populacije nije pisao."
+  },
+  "aa-t3": {
+    "p": "Ako bi primatelji subvencije ionako kupili, inframarginalni udio je:",
+    "c": [
+      "Uspjeh",
+      "Transfer, ne rez emisija",
+      "Fizički zakon",
+      "Nemoguće o njemu razmišljati"
+    ],
+    "e": "Novac se premjestio. Ponašanje nije. To nije ekološka dobit."
+  },
+  "aa-t4": {
+    "p": "Gubitak mrtvog tereta (društveni gubitak) najbliži je:",
+    "c": [
+      "Dodatnom društvenom gubitku od klina između cijene i stvarnog troška — izgubljenim razmjenama koje su se trebale dogoditi, ili razmjenama koje se nisu trebale",
+      "Samo računu državnih plaća",
+      "Osjećaju žalosti",
+      "Inflaciji po definiciji"
+    ],
+    "e": "Izgubljene ili pogrešno obavljene razmjene. Ne fond plaća kao takav."
+  },
+  "aa-t5": {
+    "p": "Odbor želi jedan broj. Trebaš:",
+    "c": [
+      "Izmisli stopljeni indeks koji skriva kompromise",
+      "Odbij stapanje, pokaži dva broja (npr. emisije i incidenciju) i izbor",
+      "Izaberi broj koji dobiva sastanak",
+      "Odgodi godinu"
+    ],
+    "e": "Stapanja zakopavaju spor. Analitički rad stavlja spor na stol."
+  },
+  "aa-t6": {
+    "p": "Regresija s 30 kontrola i sitnim učinkom. Analitička sumnja:",
+    "c": [
+      "Više kontrola uvijek liječi nacrt",
+      "Vrt račvajućih putova / potraga za specifikacijom — nacrt nije bio unaprijed registriran u stvarnosti",
+      "Sitni učinci uvijek su lažni",
+      "Trideset je magičan dokaz"
+    ],
+    "e": "Specifikaciju uvijek možeš naći. To nije isto što i uzrok."
+  },
+  "aa-t7": {
+    "p": "„U usporedbi s čime” za porez na naftnoj bušotini jest barem:",
+    "c": [
+      "Prazan svemir bez energije",
+      "Status quo i glavna realistična alternativa (povrat), na imenovanim metrikama",
+      "Pjesma",
+      "Prošlogodišnja moda"
+    ],
+    "e": "Dvije stvarne opcije. Imenovane metrike. Zatim pobjednik."
+  },
+  "aa-t8": {
+    "p": "Analitička vrlina na ovom nizu je:",
+    "c": [
+      "Pobjeđivanje",
+      "Odvajanje kriterija, pronalaženje stvarnog ograničenja i ne dopuštanje da moralni ukus nosi značku učinkovitosti",
+      "Cinizam",
+      "Brzina bez kriterija"
+    ],
+    "e": "To je operacijska definicija komponente."
+  },
+  "aa-t9": {
+    "p": "Zašto plaćanje inframarginalnih kupaca EV-a nije rez emisija:",
+    "c": [
+      "Kupnja bi se ionako dogodila; premjestio si novac, ne ponašanje",
+      "Darovi su besplatni",
+      "EV-ovi nikad ne emitiraju",
+      "Porezi nikad ne iskrivljuju"
+    ],
+    "e": "Transfer ≠ rez. Broj dodatne automobile, ne dodatne čekove."
+  },
+  "aa-t10": {
+    "p": "Presudni udarac za „četrdeset e-poruka s pet zvjezdica dokazuje proizvod”:",
+    "c": [
+      "Zvjezdice su nezakonite",
+      "Uzorkovao si zadovoljne. Gdje su oni koji su otišli?",
+      "Četrdeset je nacionalni panel",
+      "E-pošta ne može sadržavati pristranost"
+    ],
+    "e": "Selekcija prema ljubavi."
+  },
+  "aa-t11": {
+    "p": "Incidencija poreza na ugljik je:",
+    "c": [
+      "Identična mrtvom teretu",
+      "Nezakonito za raspravu",
+      "Činjenica raspodjele — i dalje možeš htjeti porez i povrat",
+      "Slogan"
+    ],
+    "e": "Učinkovitost i incidencija se razdvajaju."
+  },
+  "aa-t12": {
+    "p": "Vrt račvajućih putova u regresiji s 30 kontrola i sitnim učinkom:",
+    "c": [
+      "Više kontrola uvijek liječi nacrt",
+      "Sitni učinci uvijek su lažni",
+      "Trideset je magičan dokaz",
+      "Potraga za specifikacijom — nacrt nije bio zaključan"
+    ],
+    "e": "Specifikaciju uvijek možeš naći. To nije uzrok."
+  },
+  "aa-t13": {
+    "p": "Skup usporedbe za porez na crpljenje mora uključivati barem:",
+    "c": [
+      "Status quo i glavnu realističnu alternativu (povrat), na imenovanim metrikama",
+      "Prazan svemir bez energije",
+      "Pjesmu",
+      "Prošlogodišnju modu"
+    ],
+    "e": "Dvije stvarne opcije. Imenovane metrike. Zatim pobjednik."
+  },
+  "aa-t14": {
+    "p": "Analitička vrlina ovog niza, ponovljena, je:",
+    "c": [
+      "Pobjeđivanje",
+      "Odvajanje kriterija, pronalaženje stvarnog ograničenja i ne dopuštanje da moralni ukus nosi značku učinkovitosti",
+      "Cinizam",
+      "Brzina bez kriterija"
+    ],
+    "e": "To je operacijska definicija komponente."
+  },
+  "aa-t15": {
+    "p": "Test uskog grla: dodaj na A, protok se ne mijenja; dodaj na B, pomakne se. Tada:",
+    "c": [
+      "A je bio ograničenje",
+      "Nijedno",
+      "B je bio ograničenje",
+      "Bila je himna"
+    ],
+    "e": "Eksperiment je definicija."
+  },
+  "aa-t16": {
+    "p": "Egzogeni potisak, a ne samoselektirana skupina, jest ono što prirodni eksperiment čini:",
+    "c": [
+      "Sviđa se nekom slavnom",
+      "Graf je trodimenzionalan",
+      "n je malen",
+      "Egzogeni potisak pomaknuo je navodni uzrok, ne ljude koji su ishod već željeli"
+    ],
+    "e": "Riječ je egzogenost. Ne slava."
+  },
+  "aa-t17": {
+    "p": "Dodatno rasipanje subvencije za EV uključuje:",
+    "c": [
+      "Plaćanje inframarginalnih kupaca i promašene emisije mreže osim ako se posebno ne nacijene",
+      "Ništa; darovi su besplatni",
+      "Boju automobila",
+      "Riječ „električni”"
+    ],
+    "e": "Kupuješ automobile koji bi ionako bili kupljeni, a elektrone ne cijeniš."
+  },
+  "aa-t18": {
+    "p": "Bolnička studija koja rabi samo pacijente koji su obavili sve posjete. Curenje je:",
+    "c": [
+      "Zasljepljivanje",
+      "Osipanje / preživljavanje — oni koji odustanu mogu biti oštećeni",
+      "Previše randomizacije",
+      "Placebi"
+    ],
+    "e": "Oni koji završe odabrano su pleme."
+  },
+  "aa-t19": {
+    "p": "Dva KPI-ja: zatvoreni tiketi i vrijeme do stvarnog rješenja. Zatvoreni rastu, ponovna otvaranja rastu. Odlijepljeni proxy (pokazatelj):",
+    "c": [
+      "Vrijeme do stvarnog rješenja",
+      "Oba jednako uzročna",
+      "Zatvoreni tiketi",
+      "Logotip"
+    ],
+    "e": "Zatvoreno je lako izigrati. Stvarno rješenje je posao."
+  },
+  "aa-t20": {
+    "p": "Odbij stapanje u jedan broj jer ono:",
+    "c": [
+      "Izmisli stopljeni indeks koji skriva kompromise",
+      "Izaberi broj koji dobiva sastanak",
+      "Odgodi godinu",
+      "Odbij stapanje, pokaži dva broja i izbor"
+    ],
+    "e": "Stapanja zakopavaju spor. Analitički rad stavlja spor na stol."
+  },
+  "aa-t21": {
+    "p": "Po javnom dolaru srezanih emisija porez na crpljenje može pobijediti ček za vozilo jer:",
+    "c": [
+      "Porez odjednom nanovo cijeni vožnju, teretni prijevoz i grijanje; ček kupuje vozila i ostavlja druge uporabe podcijenjenima",
+      "Čekovi su nemoralni",
+      "EV-ovi nikad ne rade",
+      "Porezi nikad ne iskrivljuju"
+    ],
+    "e": "Širina cjenovnog signala."
+  },
+  "aa-t22": {
+    "p": "Izgubljene ili pogrešno obavljene razmjene od klina cijena–trošak definicija su:",
+    "c": [
+      "Samo računa državnih plaća",
+      "Dodatnog društvenog gubitka od klina između cijene i stvarnog troška — izgubljenih razmjena koje su se trebale dogoditi, ili razmjena koje se nisu trebale",
+      "Osjećaja žalosti",
+      "Inflacije po definiciji"
+    ],
+    "e": "Izgubljene ili pogrešno obavljene razmjene. Ne fond plaća kao takav."
+  },
+  "aa-t23": {
+    "p": "Inframarginalni udio subvencije nije dobit u emisijama; on je:",
+    "c": [
+      "Uspjeh",
+      "Fizički zakon",
+      "Transfer, ne rez emisija",
+      "Nemoguće o njemu razmišljati"
+    ],
+    "e": "Novac se premjestio. Ponašanje nije."
+  },
+  "aa-t24": {
+    "p": "Porez sada, povrat poslije, dva su instrumenta jer je incidencija:",
+    "c": [
+      "Činjenica učinkovitosti identična mrtvom teretu",
+      "Nezakonito za raspravu",
+      "Isto što i slogan",
+      "Činjenica raspodjele — i dalje možeš htjeti porez i povrat, što su dva instrumenta"
+    ],
+    "e": "Učinkovitost i incidencija se razdvajaju. Analitički rad imenuje obje."
+  },
+  "aa-t25": {
+    "p": "Goodhart o ciljanom KPI-ju:",
+    "c": [
+      "Kad mjera postane cilj, teži se odlijepiti od cilja",
+      "Ciljevi čine proxyje (pokazatelje) istinitijima",
+      "Nadzorne ploče ne mogu odlutati",
+      "Jedan broj uvijek je dovoljan"
+    ],
+    "e": "Pazi na odljepljenje. To je vještina."
+  },
+  "aa-t26": {
+    "p": "Više krajnjih točaka, jedna zvjezdica, bez unaprijedne registracije. Čitanje:",
+    "c": [
+      "Zvjezdica je uzrok",
+      "Očekuj lažne zvjezdice u velikoj obitelji testova; ne promoviraj onu koja ti se svidjela",
+      "Četrdeset krajnjih točaka liječi nacrt",
+      "Zvjezdice ne mogu biti lažne"
+    ],
+    "e": "Obitelj testova jest nacrt."
+  },
+  "aa-t27": {
+    "p": "Prelijevanje uzvodnog poreza na potrošače je:",
+    "c": [
+      "Nemoguće",
+      "Identično mrtvom teretu",
+      "Činjenica elastičnosti ponude i potražnje, ne moralni slogan",
+      "Dokaz da je porez propao"
+    ],
+    "e": "Incidencija je tko plaća nakon što se cijene pomaknu."
+  },
+  "aa-t28": {
+    "p": "Navike startupa navedene samo iz tvrtki koje su preživjele:",
+    "c": [
+      "Slučajni su uzorak osnivanja",
+      "Ne mogu biti pristrane",
+      "Dokazuju da je svaka navedena navika uzrok",
+      "Selekcija prema ishodu — smrti nedostaju"
+    ],
+    "e": "Mrtve tvrtke ne pišu priručnik."
+  },
+  "aa-t29": {
+    "p": "Dva posla — srezati emisije, zadržati ruralne cijene — trebaju:",
+    "c": [
+      "Dva imenovana instrumenta; ne jedan regulator zamoljen da laže o oboma",
+      "Jedan stopljeni dojam",
+      "Šutnju o siromaštvu",
+      "Šutnju o ugljiku"
+    ],
+    "e": "Dva posla, dva regulatora."
+  },
+  "aa-t30": {
+    "p": "Ograničenje je korak čija je sjenska cijena najviša, što znači:",
+    "c": [
+      "Najljepšu prostoriju",
+      "Popuštanje na njemu najviše bi pomaknulo proizvodnju",
+      "Najnoviji stroj",
+      "Mjesto sastanka"
+    ],
+    "e": "Dodatna jedinica, dodatni ishod. To je usko grlo."
+  }
+}

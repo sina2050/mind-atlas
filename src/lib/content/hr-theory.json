@@ -1,0 +1,830 @@
+{
+  "overview": {
+    "title": "Koliko inteligencija ima?",
+    "eyebrow": "Karta",
+    "tagline": "Odgovor ovisi o znanstvenoj leći. Psihometrija vidi hijerarhiju. Obrazovanje vidi skup nadarenosti. Ovaj atlas drži oboje.",
+    "operations": [
+      "Razlikovati g-faktor, višestruke inteligencije te trijarhijski i emocionalni model",
+      "Pročitati znanstvenu tvrdnju a da se ne sruši u slogan"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Nema jedinstvenog, zaključenog broja ljudskih inteligencija. Broj koji dobiješ ovisi o paradigmi kojom gledaš. To nije neuspjeh znanosti. To je znak da „inteligencija“ imenuje više od jedne vrste stvari: psihometrijski faktor, biopsihološki potencijal, praktičnu vještinu i emocionalnu kompetenciju."
+      },
+      {
+        "type": "p",
+        "text": "U suvremenoj psihometriji i kognitivnoj psihologiji konsenzus nije da se um cijepa na potpuno neovisne motore. Konsenzus je da kognitivne sposobnosti tvore hijerarhiju. Na vrhu sjedi opći faktor — Spearmanov g — danas formaliziran u modelu Cattell–Horn–Carroll (CHC). CHC opisuje tri sloja: opću inteligenciju (sloj III), otprilike 16 do 18 širokih domena (sloj II) i više od 70 uskih sposobnosti (sloj I)."
+      },
+      {
+        "type": "p",
+        "text": "Nasuprot toj jedinstveno-hijerarhijskoj slici stoji najutjecajniji pluralistički okvir u obrazovanju: Gardnerova teorija višestrukih inteligencija. Gardner definira inteligenciju kao biopsihološki potencijal za obradu određene vrste informacija, koji se aktivira u kulturnoj sredini da bi se rješavali problemi ili stvarali proizvodi koje kultura cijeni. Trenutačno priznaje osam inteligencija i devetog kandidata — egzistencijalnu inteligenciju — koju je nazvao „pola inteligencije“ jer je neuralni dokaz tanji."
+      },
+      {
+        "type": "h",
+        "text": "Još dvije karte koje vrijedi zadržati"
+      },
+      {
+        "type": "p",
+        "text": "Sternbergova trijarhijska teorija uspješne inteligencije uvodi drugačiji rez: analitičku, kreativnu i praktičnu. Model sposobnosti emocionalne inteligencije Johna Mayera i Petera Saloveya dodaje četvrtu kartu, s četiri uzastopne grane — opažanje, korištenje, razumijevanje i upravljanje emocijom."
+      },
+      {
+        "type": "callout",
+        "title": "Kako je ovaj atlas složen",
+        "text": "Najprije prouči znanstvene modele, zatim prođi Gardnerovih devet modaliteta u cijelosti, pa Sternberga i emocionalnu inteligenciju. Zadnje je poglavlje dokaz: što stoji, što ne stoji, i zašto vježba i dalje ima težinu čak i ako je g stvaran."
+      },
+      {
+        "type": "h",
+        "text": "Što „vježbanje inteligencije“ može pošteno značiti"
+      },
+      {
+        "type": "p",
+        "text": "Nijedan ugledan program ne može obećati da će šačicom zagonetki dramatično i trajno podići globalni IQ. Pouzdano možeš vježbati operacije unutar domene: sintaktičku preciznost, prostorno razlaganje, proprioceptivno tempiranje, harmoničko slušanje, zauzimanje perspektive, metakognitivnu kontrolu. To su radni dijelovi inteligencije, bilo da ih držiš uskim CHC sposobnostima ili gardnerovskim modalitetima."
+      },
+      {
+        "type": "p",
+        "text": "Ova je aplikacija građena kao terenski vodič, ne kao klinički test. Najprije teorija. Staze vježbe slijede, modalitet po modalitet."
+      }
+    ]
+  },
+  "chc": {
+    "title": "Psihometrijski motor",
+    "eyebrow": "Teorija CHC",
+    "tagline": "Jedan opći faktor na vrhu, široke domene u sredini, deseci uskih sposobnosti ispod.",
+    "operations": [
+      "Imenovati tri sloja CHC-a",
+      "Objasniti pozitivnu mnogostrukost bez mistike"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Zadaj ljudima bateriju raznolikih kognitivnih testova — verbalnih, numeričkih, prostornih, logičkih, pamćenjskih — i pojavi se tvrdoglav obrazac. Rezultati koreliraju pozitivno. Tko je dobar u logici, u prosjeku je bolji od razine slučaja i na vokabularu i na mentalnoj rotaciji. Spearman je to nazvao pozitivnom mnogostrukošću. Faktorska analiza iz toga vadi opći faktor, g, koji objašnjava velik dio zajedničke varijance."
+      },
+      {
+        "type": "p",
+        "text": "Model Cattell–Horn–Carroll radna je sinteza te tradicije. Ne poriče specijalizirane nadarenosti. Gnijezdi ih."
+      },
+      {
+        "type": "h",
+        "text": "Tri sloja"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Sloj III — opća inteligencija (g). Zajednički kognitivni motor.",
+          "Sloj II — široke sposobnosti: fluidno rasuđivanje (Gf), kristalizirano znanje (Gc), vidna obrada (Gv), kratkoročno radno pamćenje (Gsm / Gwm), brzina obrade (Gs), slušna obrada (Ga), dugoročna pohrana i dohvaćanje (Glr), čitanje i pisanje (Grw), kvantitativno znanje (Gq) i još nekoliko, ukupno otprilike 16–18 domena, ovisno o reviziji.",
+          "Sloj I — više od 70 uskih sposobnosti: induktivno rasuđivanje, leksičko znanje, vizualizacija, raspon pamćenja i tako dalje."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Fluidno je rasuđivanje sposobnost rješavanja novih problema bez oslanjanja na naučeni sadržaj. Kristalizirano je znanje talog obrazovanja i kulture — vokabular, opće informacije, verbalno razumijevanje. Vidna obrada pokriva mentalnu rotaciju i prostorno skeniranje. Ta će ti imena zvučati poznato kad dođeš do Gardnera. Psihometrijska je tvrdnja da su to korelirane fasete jednog sustava, ne zapečaćeni moduli."
+      },
+      {
+        "type": "quote",
+        "text": "CHC povezuje opći faktor s posebnim kognitivnim sposobnostima a da um umjetno ne cijepa na autonomne dijelove."
+      },
+      {
+        "type": "h",
+        "text": "Zašto je to važno za vježbu"
+      },
+      {
+        "type": "p",
+        "text": "Ako je g stvaran, očekuj transfer: vježba koja doista opterećuje radno pamćenje, kontrolu pažnje i apstraktnu strukturu često pomaže i susjednim zadacima. Ako je g stvaran, očekuj i granice: tjedan Sudokua neće iznova sagraditi kristalizirano znanje, a popis riječi neće stvoriti prostornu vizualizaciju. Poštena meta vježbe jest uska sposobnost, sa skromnom nadom u bliski transfer, ne fantazija o zamjeni cijelog motora."
+      },
+      {
+        "type": "callout",
+        "title": "Ovo poglavlje drži u jednom džepu",
+        "text": "Kad kasnija stranica kaže „glazbena inteligencija“ ili „tjelesno-kinestetička inteligencija“, čitaj to kao kulturno koristan grozd operacija. Onda postavi CHC pitanje: koje se široke i uske sposobnosti zapravo rabe?"
+      }
+    ]
+  },
+  "gardner": {
+    "title": "Okviri uma",
+    "eyebrow": "Gardner",
+    "tagline": "Osam priznatih inteligencija i deveti kandidat, svaki način obrade posebne vrste informacija.",
+    "operations": [
+      "Navesti Gardnerovu definiciju inteligencije",
+      "Nabrojiti kriterije uključivanja nove inteligencije"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "U Frames of Mind (1983.) Howard Gardner predložio je sedam inteligencija. Godine 1995. dodao je naturalističku inteligenciju. Kasnije je egzistencijalnu inteligenciju artikulirao kao kandidatsku devetu dimenziju. Projekt nije bio izmisliti ljepši test IQ-a. Bio je tvrdnja da je psihometrijska tradicija suzila „inteligenciju“ na vještine koje škole već nagrađuju — jezik i logiku — i zanemarila jednako strukturirane sposobnosti koje kulture uvježbavaju tisućljećima."
+      },
+      {
+        "type": "quote",
+        "text": "Inteligencija je biopsihološki potencijal za obradu informacija koji se može aktivirati u kulturnoj sredini kako bi se rješavali problemi ili stvarali proizvodi koji u nekoj kulturi imaju vrijednost.",
+        "cite": "Howard Gardner"
+      },
+      {
+        "type": "h",
+        "text": "Kriteriji uključivanja"
+      },
+      {
+        "type": "p",
+        "text": "Gardner nije dodavao novu inteligenciju zato što je zvučala nadahnjujuće. Svaki je kandidat morao proći zahtjevan skup provjera: osobitu razvojnu putanju, evolucijsko obrazloženje, prepoznatljive temeljne operacije, podložnost kodiranju u simboličkom sustavu i dokaze iz neuropsihologije — uključujući obrazac deficita nakon žarišnog oštećenja mozga, koje može pošteđeti jednu sposobnost, a ozlijediti drugu."
+      },
+      {
+        "type": "h",
+        "text": "Devet na ovom atlasu"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Jezična — značenje, sintaksa, zvuk i uporaba jezika.",
+          "Logičko-matematička — dedukcija, indukcija, broj i uzročna struktura.",
+          "Vidno-prostorna — viđenje, rotiranje i snalaženje oblika u prostoru.",
+          "Tjelesno-kinestetička — precizna kontrola tijela i predmeta.",
+          "Glazbena — visina, ritam, tembar i harmonička struktura.",
+          "Interpersonalna — čitanje tuđih umova i odgovor na njih.",
+          "Intrapersonalna — točno samospoznanje i samoregulacija.",
+          "Naturalistička — razvrstavanje živih oblika, terena i obrazaca u složenim sustavima.",
+          "Egzistencijalna (kandidat) — postavljanje krajnjih pitanja i ostajanje uz njih."
+        ]
+      },
+      {
+        "type": "h",
+        "text": "Dva kandidata koja je ostavio po strani"
+      },
+      {
+        "type": "p",
+        "text": "Pedagoška inteligencija — sposobnost poučavanja, dijagnoze tuđeg trenutačnog razumijevanja i nizanja znanja — toliko se preklapa s interpersonalnom i jezičnom vještinom da ju je Gardner odbio izdvojiti. Moralnu je inteligenciju odbio oštrije. Inteligencija je, u njegovoj uporabi, sposobnost obrade informacija. Moralnost je vrijednosni sud o tome kako se te sposobnosti rabe. Kulture se oko drugoga razilaze onako kako se oko prvoga ne razilaze."
+      },
+      {
+        "type": "callout",
+        "title": "Čitaj ga darežljivo i skeptično",
+        "text": "Sljedećih devet poglavlja svaki modalitet uzima ozbiljno: operacije, neuralni korelati, zanimanja i razrađen problem. Završno teorijsko poglavlje vraća se s psihometrijskom kritikom. Trebaju ti obje polovice."
+      }
+    ]
+  },
+  "linguistic": {
+    "title": "Jezična inteligencija",
+    "eyebrow": "Gardner I",
+    "tagline": "Osjetljivost na značenje, red, zvuk i uporabu — četiri radna dijela jezika.",
+    "operations": [
+      "Semantika",
+      "Sintaksa",
+      "Fonologija",
+      "Pragmatika"
+    ],
+    "neural": [
+      "Jezični korteks lijeve hemisfere",
+      "Brocaovo područje — artikulacija i sintaksa",
+      "Wernickeovo područje — semantička obrada"
+    ],
+    "professions": [
+      "Pisac",
+      "Novinar",
+      "Odvjetnik",
+      "Lingvist",
+      "Prevoditelj",
+      "Urednik"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Jezična inteligencija nije „biti pričljiv“. To je strukturirana osjetljivost na četiri sloja jezika odjednom: što riječi znače (semantika), kako su poredane (sintaksa), kako zvuče i kako im teče ritam (fonologija) i čemu u situaciji služe (pragmatika)."
+      },
+      {
+        "type": "p",
+        "text": "Ljudi koji ovaj modalitet dobro vode mogu rastaviti gust odlomak, držati suprotstavljena tumačenja i ponovno složiti rečenicu tako da preživi samo jedno čitanje. Mogu i obrnuto: nositi složen narativ a da ne ispuste njegovu kauzalnu nit. Vještina je analiza i prijenos, ne ukras."
+      },
+      {
+        "type": "h",
+        "text": "Što radi živčani sustav"
+      },
+      {
+        "type": "p",
+        "text": "Klasični supstrat leži u lijevoj hemisferi: Brocaova regija za artikulaciju i sintaktičku strukturu, Wernickeova za značenje. Ozljeda ih može disocirati — tečan besmisao, ili mukotrpan ali smislen govor — što je jedan razlog zašto je Gardner jezik tretirao kao kandidatsku inteligenciju, a ne kao generički „verbalni IQ“."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Korisne vježbe nisu kartice s riječima. To su operacije nad dvoznačnošću, sažimanjem i argumentom: prepisati propis tako da ga se ne može izigrati; izvući nedostajuću premisu iz kolumne; odlomku skinuti ritam i vratiti ritam a da se tvrdnja ne promijeni. Nadolazeći moduli vježbe živjet će na tim operacijama."
+      }
+    ],
+    "example": {
+      "title": "Jezična dvoznačnost i retorička analiza",
+      "prompt": "Analiziraj iskaz: „Ministar je izjavio da će vlada prestati financirati infrastrukturni projekt samo onda kad pregled okoliša nedvojbeno dokaže štetnost.“ Objasni kako sintaktički položaj izraza „samo onda kad“ stvara operacijsku dvoznačnost i prepiši rečenicu tako da ukloniš višestruka tumačenja.",
+      "answer": "Zavisna rečenica uvedena izrazom „samo onda kad“ ostavlja nejasnim zadano operacijsko polazište. Nije određeno nastavlja li se financiranje dok se ne pojave štetni nalazi, ili je financiranje već obustavljeno i bit će trajno zaustavljeno nakon potvrde. Vremenski nastup prestanka nije definiran. Precizna inačica: „Vlada će održavati financiranje infrastrukture tijekom cijelog razdoblja procjene; međutim, financiranje će se odmah i trajno prekinuti ako pregled okoliša utvrdi nedvojbenu ekološku štetu.“"
+    }
+  },
+  "logical-mathematical": {
+    "title": "Logičko-matematička inteligencija",
+    "eyebrow": "Gardner II",
+    "tagline": "Dedukcija, indukcija, broj i uzrok — sposobnost slijediti strukturu dok ne pukne ili ne izdrži.",
+    "operations": [
+      "Deduktivni dokaz",
+      "Induktivni obrazac",
+      "Numerička zakonitost",
+      "Uzročna analiza"
+    ],
+    "neural": [
+      "Bilateralne parijetofrontalne mreže",
+      "Intraparijetalni sulkus — numerička magnituda",
+      "Dorzolateralni prefrontalni korteks — radno pamćenje i procjena pravila"
+    ],
+    "professions": [
+      "Matematičar",
+      "Softverski inženjer",
+      "Logičar",
+      "Znanstvenik",
+      "Aktuar",
+      "Kriptograf"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Logičko-matematička inteligencija jest sposobnost oblikovati hipoteze, voditi formalne dokaze, uočavati numeričke pravilnosti i pratiti uzrok. Obuhvaća i polagani rad dedukcije i skok indukcije — vidjeti da je lokalni obrazac primjer zakona."
+      },
+      {
+        "type": "p",
+        "text": "Algoritamsko rješavanje problema pripada ovamo: ne pamćenje trika, nego sposobnost iskazati invarijantu i održati je istinitom kroz svaki slučaj. Zadatak sa 100 žarulja, dolje, klasičan je jer je aritmetika trivijalna, a invarijanta nije."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Numerička magnituda uvelike ovisi o intraparijetalnom sulkusu. Držati pravilo na umu dok se ispituju slučajevi posao je dorzolateralnog prefrontalnog korteksa. Te su mreže bilateralne, što podsjeća da je „logika lijeve hemisfere“ slogan iz časopisa, a ne karta."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Korisna te vježba tjera da imenuješ načelo prije nego što računaš. Dokaži zašto, pa tek onda broji. Nadolazeće vježbe miješat će invarijante teorije brojeva, zadovoljavanje ograničenja i kratke dokaze koji padnu ako skrivena pretpostavka ostane neizrečena."
+      }
+    ],
+    "example": {
+      "title": "Algoritamska logika i deduktivna invarijanta",
+      "prompt": "Imaš 100 žarulja, u početku sve ugašene, numeriranih od 1 do 100. Napraviš 100 prolaza. U prolazu k promijeniš stanje svake k-te žarulje. Nakon svih 100 prolaza, koje numerirane žarulje ostaju upaljene i koje matematičko načelo to nalaže?",
+      "answer": "Upaljene ostaju potpuni kvadrati: 1, 4, 9, 16, 25, 36, 49, 64, 81 i 100. Žarulja završava upaljena ako i samo ako joj je stanje promijenjeno neparan broj puta. Broj promjena jednak je broju pozitivnih djelitelja. Djelitelji uglavnom dolaze u različitim parovima, pa je broj paran. Potpuni kvadrat ima jednog djelitelja uparenog sa samim sobom (√n), pa je broj neparan. Upaljeni ostaju samo kvadrati."
+    }
+  },
+  "spatial": {
+    "title": "Vidno-prostorna inteligencija",
+    "eyebrow": "Gardner III",
+    "tagline": "Vidjeti svijet, rotirati ga, rezati ga i naći put kroz njega — a da se predmet ne pomakne.",
+    "operations": [
+      "Mentalna rotacija",
+      "3D projekcija iz 2D",
+      "Vidno kodiranje",
+      "Prostorna navigacija"
+    ],
+    "neural": [
+      "Dorzalni vidni tok — put „gdje“",
+      "Desni parijetalni režanj",
+      "Primarni vidni korteks u okcipitalnom režnju",
+      "Hipokampalno kartiranje prostora"
+    ],
+    "professions": [
+      "Arhitekt",
+      "Kartograf",
+      "Pilot",
+      "Kirurg",
+      "Industrijski dizajner",
+      "Grafički inženjer"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Vidno-prostorna inteligencija jest sposobnost opažati vidni svijet, manipulirati oblicima u umu, rotirati ih, praviti presjeke i snalaziti se. Uključuje prevođenje ravnog crteža u geometrijsko tijelo i tijela natrag u nacrt."
+      },
+      {
+        "type": "p",
+        "text": "To nije isto što i imati dobro oko za boju. Netko može imati istančan ukus, a da ipak ne može držati pravilni oktaedar na umu dovoljno dugo da zna kako izgleda rez na polovici visine. Operacija je simulacija."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Dorzalni tok kroz parijetalni korteks nosi prostorni položaj i gibanje. Hipokampus pridonosi kognitivnim kartama. Ozljeda desnog parijetalnog režnja može opustošiti prostornu konstrukciju, a jezik ostaviti gotovo netaknut — još jedan od Gardnerovih argumenata iz disocijacije."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeće vježbe tražit će presjeke, rasklapanje poliedara, zrcalne obrate i sažimanje rute. Papir i olovka ostaju nepobijeđeni alati. Jednako i to da zatvoriš oči i rotiraš predmet dok mu ploha ne legne ravno."
+      }
+    ],
+    "example": {
+      "title": "3D razlaganje i presjek",
+      "prompt": "Neproziran pravilni oktaedar leži tako da mu je jedna trokutna ploha priljubljena uz stol. Ravnina ga siječe usporedno sa stolom, točno na polovici između naležuće plohe i najvišeg usporednog gornjeg vrha. Koji je točan dvodimenzionalni oblik presjeka?",
+      "answer": "Pravilni šesterokut. Pravilni oktaedar ima osam jednakostraničnih trokutnih ploha u nasuprotnim usporednim parovima. Nalijeganje na jednu plohu stavlja suprotnu plohu usporedno na vrh. Vodoravni rez na polovici visine siječe šest bočnih ploha. Trostruka rotacijska simetrija oko okomite osi, uz jednaku udaljenost od obiju baza, daje šest jednakih bridova i jednake unutarnje kutove — pravilni šesterokut."
+    }
+  },
+  "bodily-kinesthetic": {
+    "title": "Tjelesno-kinestetička inteligencija",
+    "eyebrow": "Gardner IV",
+    "tagline": "Tijelo kao instrument: propriocepcija, tempiranje i korekcija u zatvorenoj petlji pokreta koji je već u letu.",
+    "operations": [
+      "Gruba i fina motorička kontrola",
+      "Proprioceptivna integracija",
+      "Ravnoteža",
+      "Prostorno-vremensko tempiranje"
+    ],
+    "neural": [
+      "Primarni motorički korteks (precentralni girus)",
+      "Bazalni gangliji — nizanje motoričkih obrazaca",
+      "Mali mozak — kalibracija tečnosti i preciznosti"
+    ],
+    "professions": [
+      "Sportaš",
+      "Plesač",
+      "Mikrokirurg",
+      "Restaurator",
+      "Obrtnik",
+      "Instrumentalist"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Tjelesno-kinestetička inteligencija jest sposobnost manipulirati predmetima i upravljati vlastitim tijelom s preciznošću. Obuhvaća velike pokrete sporta i plesa i mikroskopske pokrete kirurgije i restauracije. Skrivena je polovica propriocepcija: znati gdje je zglob a da se ne gleda."
+      },
+      {
+        "type": "p",
+        "text": "Psihometrijski je kritičari često prerazvrstavaju u senzomotoričku nadarenost, ne u „inteligenciju rasuđivanja“. Za vježbu natpis manje znači od operacije. Korekcija od 100 milisekundi u bacanju i dalje je strukturiran informacijski proces, bila ona na bateriji IQ-a ili ne."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Primarni motorički korteks izdaje naredbu. Bazalni gangliji nižu obrazac. Mali mozak neprekidno kalibrira vrijeme i silu. Mišićna vretena i Golgi tetivni organi opskrbljuju aferentni tok. Kad ta petlja zakasni, opterećenje preuzimaju ligamenti."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeći moduli ne mogu ti kroz telefon staviti koplje u ruku. Mogu vježbati analitičku stranu vještine: imenovati kompenzaciju, složiti odgovor zatvorene petlje i sagraditi mentalni model kinetičkog lanca tako da tjelesna vježba, kad je radiš, ima metu."
+      }
+    ],
+    "example": {
+      "title": "Neuromišićno tempiranje i biomehanička kompenzacija",
+      "prompt": "Tijekom faze ubrzanja u bacanju koplja iznad glave vodeće stopalo sportaša, ono koje se usađuje, pri kontaktu s tlom bočno sklizne 5 centimetara. Opiši proprioceptivne i mehaničke kompenzacije u zatvorenoj petlji koje neuromišićni sustav mora izvesti unutar 100 milisekundi da sačuva putanju bacanja i zaštiti kolateralne ligamente.",
+      "answer": "Mehanoreceptori u gležnju i koljenu (Golgi tetivni organi, mišićna vretena) šalju brzu aferentnu salvu spinocerebelarnim traktom. (1) Stabilizacija: peroneus longus, tibialis anterior i kvadriceps ulaze u kokontrakciju, ukrućuju koljeno i subtalarni zglob protiv valgusnog momenta i rasterećuju medijalni kolateralni ligament. (2) Preraspodjela: kontralateralni gluteus medius i kosi trbušni mišići pomiču zdjelicu natrag i ponovno centriraju masu nad bazom oslonca. (3) Kinetički lanac: rame blago odgađa unutarnju rotaciju humerusa i produljuje ekscentričnu kontrakciju latissimusa, zamjenjujući izgubljenu silu reakcije podloge fleksijom trupa, tako da se brzina ispuštanja sačuva."
+    }
+  },
+  "musical": {
+    "title": "Glazbena inteligencija",
+    "eyebrow": "Gardner V",
+    "tagline": "Visina, ritam, tembar i harmonija — čuti strukturu u vremenu, pa je namjerno promijeniti.",
+    "operations": [
+      "Razlikovanje visine tona",
+      "Metrum i ritam",
+      "Harmonička modulacija",
+      "Tembar"
+    ],
+    "neural": [
+      "Desni gornji temporalni girus",
+      "Heschlov girus — primarni slušni korteks",
+      "Premotorna područja za slušno-motoričko sprezanje"
+    ],
+    "professions": [
+      "Skladatelj",
+      "Dirigent",
+      "Instrumentalist",
+      "Producent",
+      "Inženjer zvuka",
+      "Akustičar"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Glazbena inteligencija jest sposobnost opažati, analizirati, stvarati i preobražavati glazbene elemente: visinu, ritam, tempo, harmoniju i tembar. Tko ovaj modalitet dobro vodi čuje krivi interval onako kako lektor vidi izostalu riječ. Čuje i koliko će modulacija koštati unutarnje glasove."
+      },
+      {
+        "type": "p",
+        "text": "Kao i tjelesna vještina, glazbenu sposobnost psihometričari često svrstavaju u specijaliziranu nadarenost. Gardnerov je odgovor razvojni i neurološki: glazba ima temeljne operacije, simbolički sustav (notaciju), svojstvenu putanju učenja i djelomično disocijabilnu neuralnu osnovu."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Primarni slušni korteks (Heschlov girus) i desni gornji temporalni girus nose velik dio visine i konture. Premotorni korteks veže ono što se čuje uz ono što se može odsvirati. Zbog tog sprezanja tiho čitanje partiture i dalje može aktivirati motorna područja u uvježbanog glazbenika."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeće vježbe počet će na papiru: četveroglasno vođenje glasova, uočavanje paralelnih kvinti, imenovanje uloge sporedne dominante i ritmički diktat. Vježba sluha dug je posao; analiza je dio koji atlas može početi odmah."
+      }
+    ],
+    "example": {
+      "title": "Tonalna modulacija i harmoničko vođenje glasova",
+      "prompt": "U četveroglasnom SATB zapisu moduliraš iz G-dura u e-mol pomoću sporedne dominante (H7). Ako sopran drži vodilicu (dis), objasni ograničenja vođenja glasova za tenor i alt dok se akord razrješava u tonički trozvuk e-mola, bez paralelnih kvinti i križanja glasova.",
+      "answer": "H7 (H–dis–fis–A) u e-mol (E–G–H): (1) Sopran dis razrješava se za polustepen naviše u E. (2) Septima akorda, A, u altu, razrješava se za stupanj naniže u G, čime daje malu tercu. (3) Tenor drži fis. Da se izbjegnu paralelne kvinte s basom koji ide H → E, tenor treba sići u E ili se popeti u H. Silazak u E daje utrostručenu toniku uz prisutnu tercu — potpun trozvuk, bez uzastopnih kvinti i bez preklapanja."
+    }
+  },
+  "interpersonal": {
+    "title": "Interpersonalna inteligencija",
+    "eyebrow": "Gardner VI",
+    "tagline": "Tuđi umovi kao čitljivi sustavi: nakana, afekt, status i rečenica koja spušta temperaturu a ne spušta mjerilo.",
+    "operations": [
+      "Teorija uma",
+      "Neverbalno čitanje",
+      "Empatija",
+      "Pregovaranje i deeskalacija"
+    ],
+    "neural": [
+      "Sustav zrcalnih neurona",
+      "Medijalni prefrontalni korteks",
+      "Temporoparijetalni spoj (TPJ)",
+      "Amigdala"
+    ],
+    "professions": [
+      "Diplomat",
+      "Medijator",
+      "Voditelj kadrovske službe",
+      "Psihoterapeut",
+      "Politički vođa",
+      "Nastavnik"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Interpersonalna inteligencija jest sposobnost prepoznati, razumjeti i odgovoriti na stanja, nakane, motive i osjećaje drugih ljudi. Uključuje male podatke mikroekspresije, tona i držanja, i veliki posao sukoba: imenovati skrivenu prijetnju ispod izrečene pritužbe."
+      },
+      {
+        "type": "p",
+        "text": "Ovaj se modalitet s ličnošću (ugodnost, ekstraverzija) korelira više nego neke druge Gardnerove stavke. Ipak se da vježbati kao vještina. Diplomati se, dijelom, stvaraju uvježbavanjem."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Teorija uma — predstavljanje toga da druga osoba ima drukčiji model svijeta — ovisi o medijalnom prefrontalnom korteksu i temporoparijetalnom spoju. Amigdala označuje salijentnost i prijetnju. Zrcalni sustavi podupiru brzu, tjelesnu procjenu onoga što druga osoba radi. Ništa od toga nije čitanje misli. To je strukturirano zaključivanje pod vremenskim pritiskom."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeći scenariji uskratit će „pravi osjećaj“ i tražiti sljedeću rečenicu: potvrdi skriveni ulog, zadrži odgovornost, odbij mamac površinskog argumenta. Primjer dolje predložak je."
+      }
+    ],
+    "example": {
+      "title": "Deeskalacija dionika i skriveni motiv",
+      "prompt": "Na hitnom operativnom pregledu vodeći arhitekt proizvoda kaže: „Uprava aktivno sabotira inženjerski tim skraćivanjem ciklusa osiguranja kvalitete i odbijam potpisati ovo izdanje.“ Umjesto da se sporeš o rasporedima testiranja, prepoznaj skrivenu prijetnju i sastavi trenutačan usmeni odgovor koji deeskalira neprijateljstvo, a čuva odgovornost.",
+      "answer": "Izljev nije tehnički spor. To je obrana od osobne odgovornosti. Arhitekt očekuje neuspjeh u produkciji i vjeruje da se tim postavlja da ponese krivnju. Ne pobijaj riječ „sabotaža“. Govori o ulogu: „Tvoj je potpis tvoj tehnički ugled i neće se od tebe tražiti da podupreš izdanje čiji su rizici skriveni. Stavimo točne praznine u osiguranju kvalitete koje vidiš u formalni registar rizika. Ako uprava nastavi, operativna odgovornost ostaje na izvršnom odboru, ne na tehničkim voditeljima. Pokaži nam tri ispitna puta koja se ne smiju preskočiti.“"
+    }
+  },
+  "intrapersonal": {
+    "title": "Intrapersonalna inteligencija",
+    "eyebrow": "Gardner VII",
+    "tagline": "Radni model samoga sebe: afekt, pristranost, granice i protokol koji ne da egu da vozi sljedeću odluku.",
+    "operations": [
+      "Metakognicija",
+      "Afektivna diferencijacija",
+      "Samoregulacija",
+      "Izbor usklađen s vrijednostima"
+    ],
+    "neural": [
+      "Prednji cingularni korteks — sukob i pogreška",
+      "Prednja insula — interocepcija",
+      "Ventromedijalni prefrontalni korteks — samovrednovanje"
+    ],
+    "professions": [
+      "Filozof",
+      "Psihoanalitičar",
+      "Memoarist",
+      "Istraživač",
+      "Strateški planer"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Intrapersonalna inteligencija jest točna samosvijest: o emociji, o osobnim granicama, o vrijednostima, o motivaciji i o kognitivnoj pristranosti — plus sposobnost regulirati to unutarnje vrijeme dovoljno dugo da se djeluje u skladu s vlastitim integritetom."
+      },
+      {
+        "type": "p",
+        "text": "Temeljna je operacija metakognicija: misliti o vlastitom mišljenju a da se misao ne tretira kao naredba. Val tjeskobe nakon što teza pukne informacija je o tijelu. Nije informacija o tržištu."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Prednji cingulat označuje sukob i pogrešku. Insula kartira unutarnje tjelesno stanje. Ventromedijalni prefrontalni korteks pridonosi tome kako se sebstvo vrednuje i kako se odluke važu spram tog sebstva. Oštećenje ovdje može ostaviti testove rasuđivanja netaknute, a uništiti izbor u stvarnom životu — disocijacija na koju se Gardner oslanjao."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeći moduli bit će protokoli, ne raspoloženja: imenuj interocepciju, imenuj pristranost, provedi kontrafaktual koji skida nepovratni trošak. Investicijski primjer dolje jest obrazac."
+      }
+    ],
+    "example": {
+      "title": "Metakognitivna pristranost i emocionalna regulacija",
+      "prompt": "Investicijsku tezu koju si gradio šest mjeseci lomi nova regulativa. Osjećaš tjelesni val tjeskobe i nagon da loviš rubne podatke koji bi dokazali da model još može raditi. Sroči intrapersonalni protokol koji odvaja očuvanje ega od financijske odluke.",
+      "answer": "Tri faze. (1) Interoceptivno imenovanje: imenuj utrobu — ritam srca, želudac — a da je ne tretiraš kao smjernicu. „Ovo je prijetnja egu i averzija prema gubitku, potaknuta nepovratnim troškom i javnom pogreškom.“ (2) Dezartikulacija pristranosti: lov na potvrdne rubne podatke jest pristranost potvrde koja smanjuje disonancu, a ne traženje istine. (3) Epistemički reset: „Da danas u ovoj imovini držim nula kapitala, bih li kupio?“ Ako je iskren odgovor ne, aktiviraj zaustavljanje gubitka i napiši obdukciju regulatorne slijepe točke."
+    }
+  },
+  "naturalistic": {
+    "title": "Naturalistička inteligencija",
+    "eyebrow": "Gardner VIII",
+    "tagline": "Um koji razvrstava živi svijet — i, u gradu, um koji uoči anomaliju u složenom sustavu.",
+    "operations": [
+      "Taksonomska klasifikacija",
+      "Otkrivanje obrazaca u ekosustavima",
+      "Morfološko razlikovanje",
+      "Uočavanje anomalija u složenim sustavima"
+    ],
+    "neural": [
+      "Ventralni okcipitotemporalni korteks",
+      "Fuziformni girus — stručna vidna kategorizacija",
+      "Parijetalna područja koja nose prostorno razvrstavanje"
+    ],
+    "professions": [
+      "Biolog",
+      "Ekolog",
+      "Geolog",
+      "Agronom",
+      "Veterinar",
+      "Botaničar",
+      "Meteorolog"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Dodana 1995., naturalistička je inteligencija stručnost u prepoznavanju, razlikovanju i razvrstavanju biljaka, životinja, oblika reljefa, vremenskih prilika i ekoloških obrazaca. Gardner je kasnije zabilježio urbani prijevod: isti taksonomski motor može razvrstavati anomalije u složenim podacima, jer je operacija razlikovanje pod hijerarhijom, a ne sklonost šumama."
+      },
+      {
+        "type": "p",
+        "text": "Konvergentna evolucija savršena je proba ovog modaliteta. Dva organizma mogu izgledati kao braća, a pripadati različitim kraljevstvima strategije. Inteligencija je u tome da se odbije prva sličnost i upita što sok radi."
+      },
+      {
+        "type": "h",
+        "text": "Neuralni korelati"
+      },
+      {
+        "type": "p",
+        "text": "Ventralni okcipitotemporalni korteks, osobito fuziformni girus, podupire stručnu vidnu kategorizaciju — lica, vrste, aute, ptice, ovisno o uvježbanosti. Naturalistička je vještina velikim dijelom uvježbana vidna taksonomija s pojmovnim stablom iza nje."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeće vježbe sparivat će dvojnike, tražiti dijagnostičko svojstvo, pa zatim zahtijevati evolucijsko zašto. Terenski je rad pravi učitelj. Atlas može izgraditi naviku da se pogleda dvaput."
+      }
+    ],
+    "example": {
+      "title": "Taksonomska klasifikacija i ekološka prilagodba",
+      "prompt": "U nepoznatom sušnom ekosustavu nalaziš dva sukulenta koji izgledaju gotovo identično: debele, bezlisne, rebraste zelene stabljike s oštrim nakupinama bodlji. Uzorak X pri ubodu izlučuje bistar sluzav sok. Uzorak Y ispušta mliječan, otrovan lateks. Imenuj njihove porodice i objasni zašto izgledaju jednako unatoč evolucijskoj divergenciji.",
+      "answer": "X jest Cactaceae (pravi kaktusi), uglavnom Novi svijet, s netoksičnom mucilagijom i areolama iz kojih izlaze bodlje. Y jest Euphorbiaceae (sukulentne mlječike), uglavnom sušne zone Starog svijeta, s otrovnim diterpenskim lateksom kao kemijskom obranom. Sličnost je konvergentna evolucija. Isti pritisci — zračenje, oskudica vode, herbivorija — neovisno su proizveli sukulentnost stabljike, gubitak listova, CAM fotosintezu i bodlje za obranu i toplinski granični sloj."
+    }
+  },
+  "existential": {
+    "title": "Egzistencijalna inteligencija",
+    "eyebrow": "Gardner IX · kandidat",
+    "tagline": "Sposobnost postavljati krajnja pitanja — smisao, smrt, kozmos, svijest — i ostati uz njih bez jeftinih odgovora.",
+    "operations": [
+      "Ontološka analiza",
+      "Teleološko rasuđivanje",
+      "Perspektiva s kozmičkog motrišta",
+      "Ironična predanost"
+    ],
+    "neural": [
+      "Difuzne prefrontalne i asocijativne kortikalne mreže — nema jednog žarišnog „organa“ filozofije"
+    ],
+    "professions": [
+      "Filozof",
+      "Teolog",
+      "Bioetičar",
+      "Teorijski kozmolog",
+      "Esejist"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Gardner je ovo nazvao „pola inteligencije“. Zadovoljava razvojne i fenomenološke provjere: djeca pitaju zašto postoji nešto, a ne ništa; kulture grade ustanove oko smrti i smisla; neki odrasli od pitanja načine život. Nedostaje joj čista neuralna adresa. Filozofska misao jaše na raspodijeljenim prefrontalnim i asocijativnim mrežama, a ne na modulu koji se lezijom može izolirati."
+      },
+      {
+        "type": "p",
+        "text": "To je znanstveni oprez, ne odbacivanje. Operacija je stvarna: istodobno držati ozbiljnost prvog lica prema vlastitim projektima i pogled trećeg lica s kojeg ti projekti izgledaju proizvoljni — a da se ne sruši ni u dogmu ni u rezignaciju."
+      },
+      {
+        "type": "h",
+        "text": "Kako se vježba"
+      },
+      {
+        "type": "p",
+        "text": "Nadolazeći moduli bit će kratki filozofski problemi koji traže praktičan stav, ne slogan. Nagelova apsurdnost, dolje, prototip je: razlikovati tvrdnju od nihilizma, pa reći što čovjek treba učiniti u ponedjeljak."
+      }
+    ],
+    "example": {
+      "title": "Ontološki paradoks i teleološki stav",
+      "prompt": "Thomas Nagel tvrdi da je ljudski život apsurdan jer ne možemo izbjeći sukob između apsolutne ozbiljnosti s kojom živimo i trajne mogućnosti da vlastite napore vidimo kao proizvoljne. Kako se to razlikuje od nihilizma i koji praktični stav prema djelovanju iz toga slijedi?",
+      "answer": "Nagelova apsurdnost nije nihilizam. Nihilizam kaže da život nema objektivnu vrijednost pa su težnje besmislene — put u rezignaciju. Apsurdnost je, za Nagela, unutarnji sudar: možemo zauzeti distancirano motrište s kojeg težnja izgleda neutemeljena, a ipak ne možemo prestati težiti. Stav koji iz toga slijedi jest egzistencijalna ironija. Spoznaja da su ambicije kozmički neutemeljene oslobađa čovjeka dogme, a ipak dopušta punu predanost, držanu s lakom poniznošću prema njihovu mjestu u svemiru."
+    }
+  },
+  "sternberg": {
+    "title": "Uspješna inteligencija",
+    "eyebrow": "Sternberg",
+    "tagline": "Analitička, kreativna i praktična — tri sastavnice uma koji ne samo da boduje, nego se i snalazi.",
+    "operations": [
+      "Razlikovati analitičku, kreativnu i praktičnu inteligenciju",
+      "Imenovati prešutno znanje kao jezgru praktične sastavnice"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Robert Sternberg (1985.) tvrdio je da je inteligencija koja ima težinu uspješna inteligencija: sposobnost ostvariti vlastite ciljeve u danom sociokulturnom kontekstu prilagodbom okruženju, njegovim oblikovanjem ili odabirom novog. Testovi koji traže samo da procjenjuješ i uspoređuješ promašuju dva od tri radna dijela."
+      },
+      {
+        "type": "h",
+        "text": "Tri sastavnice"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Analitička (komponencijalna) — procjenjivati, uspoređivati, kritizirati, suditi. Najbliže onome što konvencionalni testovi već mjere.",
+          "Kreativna (iskustvena) — rađati izvorna rješenja u novim situacijama i automatizirati obradu tako da ono što je nekoć bilo teško postane tečno.",
+          "Praktična (kontekstualna) — primjenjivati prešutno znanje: neslužbeno umijeće radnog mjesta, ulice, obitelji, krize. Prilagodi se, oblikuj ili odi."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sternbergov test trijarhijskih sposobnosti (STAT) građen je da uzorkuje sve tri. Kasniji psihometrijski rad često nalazi da STAT i dalje nosi visoko opterećenje na g — podsjetnik da teorijska razlika nije automatski i statistička. Razlika ipak ostaje korisna kao nacrt vježbe: netko može biti oštar kritičar tuđih planova, a ipak se slediti kad rampa krivo usmjerava pakete 40 posto iznad polazne razine."
+      },
+      {
+        "type": "h",
+        "text": "Razrađen analitički problem"
+      },
+      {
+        "type": "p",
+        "text": "Dvije energetske politike. Politika A subvencionira potrošačko prihvaćanje električnih vozila s 30 posto. Politika B uvodi, na mjestu rafinerijske ekstrakcije fosilnog goriva, porez na ugljik ekvivalentan po ukupnom kapitalu. Koja ima manji administrativni mrtvi teret i veću učinkovitost u smanjenju agregatnih emisija?"
+      },
+      {
+        "type": "p",
+        "text": "Politika B učinkovitiji je instrument. Porez na uskom grlu ekstrakcije koristi postojeća regulatorna vrata, traži malo provedbe na razini potrošača i diže cijenu svakog naftnog proizvoda, pa odgovaraju i vožnja, i logistika, i grijanje. Politika A subvencionira proizvodnju vozila a da ne stavi cijenu na emisije mreže, dodaje trošak usklađivanja i sklona je plaćati imućne kupce koji bi ionako kupili."
+      },
+      {
+        "type": "h",
+        "text": "Razrađen kreativni problem"
+      },
+      {
+        "type": "p",
+        "text": "Osmisli protokol pohrane podataka i komunikacije za sondu dubokog svemira koja prelazi maglicu jakog zračenja, gdje se magnetsko pamćenje i flash u čvrstom stanju razgrade unutar nekoliko sati."
+      },
+      {
+        "type": "p",
+        "text": "Jedan ozbiljan odgovor: prestati rabiti memoriju zasnovanu na naboju. Ugravirati binarne podatke i podatke višeg reda kao trodimenzionalne submikronske refrakcijske jamice u pločice od sintetičkog safira, femtosekundnim laserima. Safir čuva cjelovitost rešetke pod toplinom i ionizirajućim zračenjem. Za čitanje, disk se zavrti kroz ugrađeni laser; fotodetektori pretvaraju interferencijske obrasce u električne signale točno na vrijeme za odašiljanje, a podaci se nikad dugo ne parkiraju u siliciju."
+      },
+      {
+        "type": "h",
+        "text": "Razrađen praktični problem"
+      },
+      {
+        "type": "p",
+        "text": "Regionalni distribucijski centar bilježi 40 posto više krivo usmjerenih paketa od sestrinskih. Posljednji je voditelj pokušao s ukorima i poučnim plakatima. Pogreške su porasle. Praktična dijagnoza gotovo nikad nije „lijenost“. Krivo usmjeravanje pri visokom protoku obično je perceptivni umor, slab vidni kontrast i latencija skenera. Oboj bokseve na rampi visokokontrastnom rasvjetom odredišta, zamijeni pištolje na kabelu nosivim prstenastim skenerima koji daju trenutačnu haptiku i rotiraj radnike kroz 90-minutne cikluse razvrstavanja, skeniranja i rada na viličaru. Pogrešku skidaš na izvoru, a protok rampe ne usporavaš."
+      }
+    ]
+  },
+  "emotional": {
+    "title": "Četiri grane osjećaja",
+    "eyebrow": "Emocionalna inteligencija",
+    "tagline": "Nije raspoloženje i nije crta ličnosti. Mjerljiva sposobnost s redom: opaziti, koristiti, razumjeti, upravljati.",
+    "operations": [
+      "Proći redom četiri Mayer–Saloveyeve grane",
+      "Odvojiti EI kao sposobnost od popularnopsihološkog „EQ-a“"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Peter Salovey i John Mayer (1990.) definirali su emocionalnu inteligenciju kao kognitivnu sposobnost, kasnije operacionaliziranu u MSCEIT-u (Mayer–Salovey–Caruso test emocionalne inteligencije). Popularna industrija „EQ-a“ to često svede na ekstraverziju plus ljubaznost. Model sposobnosti stroži je, i slijedan:"
+      },
+      {
+        "type": "p",
+        "text": "Opažanje emocije → korištenje emocije da se olakša misao → razumijevanje emocije → upravljanje emocijom."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Opažanje — točno čitanje afektivnih signala na licu, u glasu i na tijelu.",
+          "Olakšavanje — doživljeno stanje usmjerava pažnju i pomaže kognitivnom zadatku, umjesto da se emocija tretira kao šum.",
+          "Razumijevanje — raščlamba smjesa, tijekova i vjerojatnog sljedećeg stanja (na primjer, razočaranje koje se stvrdnjava u cinizam).",
+          "Upravljanje — svjesna regulacija u sebi i u drugima u službi cilja, a ne potiskivanje osjećaja kao takvog."
+        ]
+      },
+      {
+        "type": "h",
+        "text": "Razrađen slučaj"
+      },
+      {
+        "type": "p",
+        "text": "Otkazivanje proizvoda sruši tim iz entuzijazma u sarkastičnu distancu. Emocionalno inteligentan voditelj ne nameće vedrinu."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Opažanje: tišina, izostala pitanja i sarkastičan humor na stojećim sastancima jesu tuga i ranjivost, a ne prkos.",
+          "Olakšavanje: oštro, nezadovoljno raspoloženje korisno je. Usmjeri ga u pravu obdukciju ranjivosti projekta.",
+          "Razumijevanje: nepriznat napor postaje osjećaj podcijenjenosti, koji se stvrdnjava u cinizam kao oklop protiv sljedećeg razočaranja.",
+          "Upravljanje: strukturirana retrospektiva imenuje otkazivanje bez korporativnog uvijanja, zatim timu daje moć djelovanja — oni biraju sljedeći tehnički problem velikog učinka. Resentiment se ne zaglađuje; preusmjerava se u zajedničku svrhu."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Gdje ovo stoji na atlasu",
+        "text": "Emocionalna inteligencija preklapa se s Gardnerovim interpersonalnim i intrapersonalnim modalitetima i korelira s dimenzijama ličnosti (osobito neuroticizam / emocionalna stabilnost). Drži je kao uvježban skup vještina, ne kao drugi IQ."
+      }
+    ]
+  },
+  "debate": {
+    "title": "Što dokazi zapravo kažu",
+    "eyebrow": "Obračun",
+    "tagline": "Gardner je moćna obrazovna karta. Psihometrija mu ne priznaje neovisne inteligencije. Obje činjenice mogu biti istinite.",
+    "operations": [
+      "Objasniti pozitivnu mnogostrukost kao problem za snažnu teoriju MI",
+      "Odvojiti nadarenost, ličnost i kognitivnu sposobnost"
+    ],
+    "body": [
+      {
+        "type": "p",
+        "text": "Gardnerova je teorija u školama postala popularna jer je humana: djetetu koje nije brzo u algebri kaže da um ima i druge sobe. To je pristojan moralni nagon. Sam po sebi to nije validiran model kognitivne arhitekture."
+      },
+      {
+        "type": "h",
+        "text": "Pozitivna mnogostrukost, opet"
+      },
+      {
+        "type": "p",
+        "text": "Središnji empirijski problem za snažno čitanje višestrukih inteligencija jest pozitivna mnogostrukost. Raznoliki kognitivni testovi kovariiraju. U Beyond g: Putting Multiple Intelligences Theory to the Test (2006.) Beth Visser, Michael Ashton i Philip Vernon zadali su zadatke izvedbe da uzorkuju Gardnerove domene. Konfirmatorna faktorska analiza pokazala je da su jezični, logičko-matematički, prostorni, naturalistički i interpersonalni zadaci znatno opterećivali isti faktor g."
+      },
+      {
+        "type": "h",
+        "text": "Sposobnost, vještina i ličnost nisu isti predmet"
+      },
+      {
+        "type": "p",
+        "text": "Lynn Waterhouse (2006.) i drugi tvrde da je Gardner nekoliko domena promaknuo u rang „inteligencije“, a psihologija ih već uže razvrstava:"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Tjelesno-kinestetičke i glazbene sposobnosti ponašaju se kao senzomotoričke nadarenosti i visoko uvježbane vještine, a ne kao opći mehanizam rasuđivanja.",
+          "Interpersonalne i intrapersonalne sposobnosti više se preklapaju s dimenzijama Velikih pet — ekstraverzijom, ugodnošću, neuroticizmom — nego s fluidnim rasuđivanjem.",
+          "Prijevodi za učionicu često su odlutali u industriju stilova učenja (VAK). Desetljeća testova pokazuju da usklađivanje poučavanja s navodnim „kinestetičkim učenikom“ ne poboljšava stvarne ishode."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Teorija CHC već ima mjesto za vidnu obradu, slušnu obradu, kristalizirano znanje i tako dalje. Ne mora ih proglasiti zasebnim inteligencijama da bi ih uzela ozbiljno."
+      },
+      {
+        "type": "h",
+        "text": "Što i dalje vrijedi vježbati"
+      },
+      {
+        "type": "p",
+        "text": "Znanstvena arhitektura i pedagoška karta različiti su alati. Psihometrijski postoji jedan opći kognitivni motor, strukturiran kao hijerarhija povezanih sposobnosti. U praksi pluralistički modeli ostaju koristan podsjetnik da se ljudski potencijal pokazuje kao različite nadarenosti, uloge i kulturna postignuća — i da kurikul koji samo mehanički buši vokabular i algebru ostavlja operacije neuvježbane."
+      },
+      {
+        "type": "quote",
+        "text": "Vježbaj operaciju pred sobom. Ne čekaj da se otkrije nova inteligencija i ne pretvaraj se da je stari g-faktor nestao jer je tako pisalo na plakatu u učionici."
+      },
+      {
+        "type": "h",
+        "text": "Izvori na kojima je ovaj atlas sazdan"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Teorija kognitivnih sposobnosti Cattell–Horn–Carroll.",
+          "Howard Gardner, Frames of Mind (1983.) i kasnije preformulacije višestrukih inteligencija.",
+          "Robert Sternberg, trijarhijska / uspješna inteligencija (1985.–).",
+          "Mayer, Salovey i Caruso, model sposobnosti emocionalne inteligencije i MSCEIT.",
+          "Visser, Ashton i Vernon (2006.), Beyond g.",
+          "Waterhouse (2006.) i srodne kritike MI kao kognitivne arhitekture."
+        ]
+      }
+    ]
+  }
+}

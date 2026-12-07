@@ -1,0 +1,1802 @@
+{
+  "be-d1": {
+    "p": "Propriocepcija je:",
+    "c": [
+      "Poznavanje položaja zgloba bez gledanja",
+      "Viđenje boje mete",
+      "Čuti koje je stopalo doskočilo",
+      "Planiranje opterećenja za sljedeći tjedan"
+    ],
+    "e": "Unutarnji osjet položaja udova. Vid može pomoći; on nije taj osjet."
+  },
+  "be-d2": {
+    "p": "Agonist je mišić koji:",
+    "c": [
+      "Suprotstavlja se namjeravanom djelovanju zgloba",
+      "Proizvodi namjeravano djelovanje zgloba",
+      "Samo javlja silu tetive",
+      "Određuje trajanje odmora"
+    ],
+    "e": "Agonist obavlja posao. Antagonist mu se suprotstavlja."
+  },
+  "be-d3": {
+    "p": "Antagonist je mišić koji:",
+    "c": [
+      "Proizvodi namjeravano djelovanje zgloba",
+      "Javlja duljinu mišića",
+      "Suprotstavlja se namjeravanom djelovanju zgloba",
+      "Niže sljedeći obrazac"
+    ],
+    "e": "Antagonist se suprotstavlja. Može se produljivati pod kontrolom, a ne utihnuti."
+  },
+  "be-d4": {
+    "p": "Od podloge do sprave kinetički lanac obično teče:",
+    "c": [
+      "Šaka → stopalo → kuk",
+      "Oči → uši → sprava",
+      "Sprava → podloga, uvijek najprije",
+      "Podloga → noga → kuk → trup → rame → ruka → sprava"
+    ],
+    "e": "Od proksimalnog prema distalnom. Obrne li se, račun plaćaju mali zglobovi."
+  },
+  "be-d5": {
+    "p": "Korekcija zatvorene petlje jest:",
+    "c": [
+      "Ispravak koji rabi dolazne osjetne podatke dok pokret još traje",
+      "Pohranjeni obrazac lansiran bez povratne informacije u letu",
+      "Pisani plan iz prošle sezone",
+      "Promjena sporta nakon pokušaja"
+    ],
+    "e": "Zatvorena petlja znači osjet → usporedi → prilagodi, u letu."
+  },
+  "be-d6": {
+    "p": "Obrazac otvorene petlje jest:",
+    "c": [
+      "Ispravak koji rabi vid na svakoj milisekundi",
+      "Pohranjeni obrazac lansiran prebrzo za veću korekciju u letu",
+      "Odmor između serija",
+      "Istezanje držano minutu"
+    ],
+    "e": "Balistički startovi i brza bacanja vode pripremljeni obrazac. Ispravci stižu poslije."
+  },
+  "be-d7": {
+    "p": "Zašto je 100 ms tvrd prozor za novi plan u bacanju:",
+    "c": [
+      "Satovi se zaustavljaju na toj oznaci",
+      "Vid je uvijek brži od refleksa na istezanje",
+      "Nova voljna kortikalna odluka obično je prespora; spinalne i cerebelarne petlje već moraju biti učitane",
+      "Broj 100 samo je slogan"
+    ],
+    "e": "«Ukrutit ću koljeno» stiže kasno. Petlja kratke latencije mora već znati posao."
+  },
+  "be-d8": {
+    "p": "Mišićna vretena ponajprije javljaju:",
+    "c": [
+      "Silu tetive",
+      "Kisik u krvi",
+      "Samo tlak u zglobnoj čahuri",
+      "Duljinu mišića i brzinu istezanja"
+    ],
+    "e": "Vretena su u trbuhu mišića i aktiviraju se pri istezanju. Golgijevi organi preuzimaju silu."
+  },
+  "be-d9": {
+    "p": "Golgijevi tetivni organi ponajprije javljaju:",
+    "c": [
+      "Napetost / silu u tetivi",
+      "Duljinu mišića",
+      "Temperaturu kože",
+      "Gibanje na mrežnici"
+    ],
+    "e": "Silu, ne duljinu. Vretena preuzimaju duljinu."
+  },
+  "be-d10": {
+    "p": "Posao malog mozga u bacanju najbliži je:",
+    "c": [
+      "Izmišljanju cilja bacanja",
+      "Umjeravanju tajminga i sile da lanac ostane tečan",
+      "Imenovanju događaja",
+      "Biranju sporta"
+    ],
+    "e": "Mali mozak je mlin tajminga i pogreške, ne planer bacanja."
+  },
+  "be-d11": {
+    "p": "Primarni motorički korteks izdaje silaznu naredbu iz:",
+    "c": [
+      "Okcipitalnog pola",
+      "Kalkaneusa",
+      "Precentralnog girusa",
+      "Pužnice"
+    ],
+    "e": "Precentralni girus. Okcipitalni pol je vid."
+  },
+  "be-d12": {
+    "p": "Bazalni gangliji najviše su vezani uz:",
+    "c": [
+      "Imenovanje boja",
+      "Olfaktorne mape",
+      "Visinu tona",
+      "Nizanje i odabir motoričkih obrazaca"
+    ],
+    "e": "Pokreni, zaustavi i nizaj. Nisu osjetna mapa boje ili mirisa."
+  },
+  "be-d13": {
+    "p": "Kokontrakcija oko zgloba služi:",
+    "c": [
+      "Ukrućenju zgloba protiv neočekivanog momenta",
+      "Povećanju opsega pokreta kao pravilu",
+      "Usporavanju zidnog sata",
+      "Imenovanju vježbe"
+    ],
+    "e": "Krutost je jeftin i brz način da se opterećenje skine s ligamenata."
+  },
+  "be-d14": {
+    "p": "«Koji je zglob propustio silu?» znači:",
+    "c": [
+      "Koji je zglob imao najveći opseg pokreta",
+      "Koji zglob nije prenio silu podloge uz lanac",
+      "Koji je zglob zadnji dosegnuo krajnji opseg",
+      "Koji je zglob imao najvišu temperaturu kože"
+    ],
+    "e": "Dijagnoza curenja pitanje je lanca: gdje se sila nije prenijela."
+  },
+  "be-d15": {
+    "p": "Kompenzacija je:",
+    "c": [
+      "Promjena pisanog cilja",
+      "Dan odmora",
+      "Zamjena drugdje u lancu da se zadatak ipak dovrši nakon curenja",
+      "Novi sport"
+    ],
+    "e": "Lanac trguje: manje podloge, više trupa; manje kuka, više lumbalnog dijela. Imenuj razmjenu."
+  },
+  "be-d16": {
+    "p": "Protokol izvan zaslona vježba je koju:",
+    "c": [
+      "Samo gledaš na snimci",
+      "Samo čitaš",
+      "Samo upisuješ u tablicu",
+      "Izvodiš tijelom, zatim imenuješ što si osjetio"
+    ],
+    "e": "Atlas može uvježbati nazive. Tijelo i dalje mora zatvoriti petlju izvan zaslona."
+  },
+  "be-d17": {
+    "p": "Sinergist je mišić koji:",
+    "c": [
+      "Pomaže agonistu dovršiti isti posao",
+      "Suprotstavlja se agonistu kao glavna kočnica",
+      "Javlja samo silu tetive",
+      "Određuje metronom"
+    ],
+    "e": "Sinergist pomaže. Antagonist se suprotstavlja. Stabilizator drži susjedni zglob."
+  },
+  "be-d18": {
+    "p": "Recipročna inhibicija jest:",
+    "c": [
+      "Agonist i antagonist oba na punoj sili",
+      "Pogon agonista uz smanjen pogon antagonista da se zglob može micati",
+      "Odmor između izmjena",
+      "Vestibularni nistagmus"
+    ],
+    "e": "Da se lakat flektira, biceps se aktivira, a triceps inhibira — osim ako se ne odabere kokontrakcija."
+  },
+  "be-d19": {
+    "p": "Koncentrično djelovanje jest:",
+    "c": [
+      "Produljivanje mišića pod opterećenjem",
+      "Javljanje sile tetive",
+      "Skraćivanje mišića pod opterećenjem",
+      "Odmor"
+    ],
+    "e": "Skraćivanje = koncentrično. Produljivanje pod opterećenjem = ekscentrično."
+  },
+  "be-d20": {
+    "p": "Ekscentrično djelovanje jest:",
+    "c": [
+      "Skraćivanje mišića pod opterećenjem",
+      "Odmor",
+      "Čisto izometrični izdržaj",
+      "Produljivanje mišića pod opterećenjem"
+    ],
+    "e": "Spuštanje tereta, doskok i kasno zatezanje bacanja ekscentrični su poslovi."
+  },
+  "be-d21": {
+    "p": "Čučanj je obrazac zatvorenog kinetičkog lanca jer:",
+    "c": [
+      "Stopalo ostaje fiksirano na podlozi dok se lanac miče",
+      "Stopalo je slobodno u zraku",
+      "Miče se samo jedan zglob",
+      "Vid je nužan"
+    ],
+    "e": "Zatvoreni lanac: distalni segment fiksiran. Otvoreni lanac: distalni segment slobodan (udarac nogom, bacanje šake)."
+  },
+  "be-d22": {
+    "p": "Ekstenzija koljena u sjedu obrazac je otvorenog kinetičkog lanca jer:",
+    "c": [
+      "Stopalo je fiksirano na podu",
+      "Distalni segment (potkoljenica/stopalo) je slobodan",
+      "Miče se samo kralježnica",
+      "Ne može opteretiti kvadriceps"
+    ],
+    "e": "Otvoreni lanac: kraj lanca je slobodan. Zatvoreni lanac: fiksiran je."
+  },
+  "be-d23": {
+    "p": "Vestibularni organi uglavnom javljaju:",
+    "c": [
+      "Duljinu mišića",
+      "Silu tetive",
+      "Ubrzanje glave i orijentaciju u odnosu na gravitaciju",
+      "Temperaturu kože"
+    ],
+    "e": "Kanali unutarnjeg uha i otoliti. S vidom i propriocepcijom čine par za ravnotežu."
+  },
+  "be-d24": {
+    "p": "Gruba motorika najbliža je:",
+    "c": [
+      "Prigušenju mikrokirurškog tremora",
+      "Pritisku jedne tipke",
+      "Uvlačenju konca u iglu",
+      "Velikim cjelotjelesnim radnjama kao što su hod, bacanje i skok"
+    ],
+    "e": "Grubo = veliki segmenti. Fino = mali segmenti i precizna sila."
+  },
+  "be-d25": {
+    "p": "Fina motorika najbliža je:",
+    "c": [
+      "Preciznoj sili malih segmenata, kao skalpel ili restauratorsko šilo",
+      "Startu sprinta",
+      "Vertikalnom skoku",
+      "Obaranju"
+    ],
+    "e": "Isti motorički sustav, manji efektori i tješnja tolerancija pogreške."
+  },
+  "be-d26": {
+    "p": "Refleks na istezanje jest:",
+    "c": [
+      "Dug pisani plan",
+      "Kontrakcija kratke latencije, vođena vretenom, kad se mišić istegne",
+      "Odmor",
+      "Promjena sporta"
+    ],
+    "e": "Udarac po patelarnoj tetivi, vretena se aktiviraju, kvadriceps trzne. Ta petlja stigne u prozor od 100 ms."
+  },
+  "be-d27": {
+    "p": "Proksimalno naspram distalnog u lancu bacanja:",
+    "c": [
+      "Šaka je proksimalna kuku",
+      "To su istoznačnice",
+      "Kuk i trup su proksimalni; ručni zglob i prsti distalni",
+      "Sprava je proksimalna podlozi"
+    ],
+    "e": "Sila se gradi proksimalno i predaje distalno. Distalni zglobovi slabi su motori i skupe kočnice."
+  },
+  "be-d28": {
+    "p": "Baza oslonca jest:",
+    "c": [
+      "Samo visina središta mase",
+      "Masa sprave",
+      "Oštrina vida na meti",
+      "Površina dodira s podlogom nad kojom se masa može uravnotežiti"
+    ],
+    "e": "Bočno poskliznuće stopala smanjuje ili pomiče bazu. Vraćanje mase nad novu bazu prvi je mehanički posao."
+  },
+  "be-d29": {
+    "p": "Pripremljena sinergija jest:",
+    "c": [
+      "Pohranjena kombinacija mišićnih uključenja koja može okinuti kao cjelina kad stigne obrazac poskliznuća",
+      "Nova zamisao sastavljena tijekom prozora od 80 ms",
+      "Pisani esej",
+      "Promjena cilja nakon pokušaja"
+    ],
+    "e": "Novi plan ne može se sastaviti u 80 ms. Može se okinuti pripremljena cjelina."
+  },
+  "be-d30": {
+    "p": "Unaprijedna sprega naspram povratne sprege:",
+    "c": [
+      "Povratna sprega lansira se prije pokreta; unaprijedna čeka pogrešku",
+      "Unaprijedna sprega je očekivana prilagodba; povratna sprega ispravak je iz dolaznog osjeta",
+      "Dva su naziva za odmor",
+      "Obje traže punu kortikalnu pripovijest"
+    ],
+    "e": "Tijelo se ukruti prije doskoka jer je očekivalo pod (unaprijedna sprega). Još se ukruti ako se pod pomaknuo (povratna sprega)."
+  },
+  "be-t1": {
+    "p": "Poznavanje kuta lakta zatvorenih očiju jest:",
+    "c": [
+      "Propriocepcija",
+      "Sluh",
+      "Vid boja",
+      "Vještina plana treninga"
+    ],
+    "e": "Položaj bez gledanja. To je unutarnji osjet."
+  },
+  "be-t2": {
+    "p": "U pregibaču za biceps triceps je:",
+    "c": [
+      "Agonist",
+      "Antagonist",
+      "Golgijev organ",
+      "Vestibularni organ"
+    ],
+    "e": "Biceps se skraćuje kao agonist. Triceps se suprotstavlja kao antagonist."
+  },
+  "be-t3": {
+    "p": "U pregibaču za biceps biceps je:",
+    "c": [
+      "Antagonist",
+      "Vestibularni organ",
+      "Agonist",
+      "Kožni receptor"
+    ],
+    "e": "Biceps proizvodi fleksiju lakta. To je posao agonista."
+  },
+  "be-t4": {
+    "p": "Koji je redoslijed lanca bacanja, od podloge do sprave?",
+    "c": [
+      "Šaka → stopalo",
+      "Oči → uši → sprava",
+      "Sprava → podloga",
+      "Podloga → noga → kuk → trup → rame → ruka → sprava"
+    ],
+    "e": "Od proksimalnog prema distalnom. Šaka je zadnja, ne prva."
+  },
+  "be-t5": {
+    "p": "Rabiti aktivaciju vretena da se ukruti gležanj koji kliže usred bacanja jest:",
+    "c": [
+      "Korekcija zatvorene petlje",
+      "Čisto lansiranje otvorene petlje bez osjeta",
+      "Odmor",
+      "Promjena pisanog cilja"
+    ],
+    "e": "Osjeti, usporedi, prilagodi dok bacanje još traje."
+  },
+  "be-t6": {
+    "p": "Uvježbani start sprinta u prvim desetcima ms uglavnom je:",
+    "c": [
+      "Vidno praćenje cilja zatvorenom petljom",
+      "Otvorena petlja — obrazac je lansiran prebrzo za veću korekciju",
+      "Spor izometrični izdržaj",
+      "Promjena cilja nakon startnog pucnja"
+    ],
+    "e": "Balistički startovi vode pohranjeni obrazac. Ispravci stižu poslije."
+  },
+  "be-t7": {
+    "p": "Unutar 100 ms nakon poskliznuća postavljenog stopala kanal koji može djelovati jest:",
+    "c": [
+      "Potpuno ispričan novi plan cijelog bacanja",
+      "Pisana uputa trenera",
+      "Spinalne i cerebelarne petlje već učitane za to poskliznuće",
+      "Verbalna analiza nakon pokušaja"
+    ],
+    "e": "Voljna pripovijest kasni. Refleks i mali mozak kratka su posada."
+  },
+  "be-t8": {
+    "p": "Duljinu trbuha mišića javljaju:",
+    "c": [
+      "Golgijevi tetivni organi",
+      "Mrežnica",
+      "Pužnica",
+      "Mišićna vretena"
+    ],
+    "e": "Vretena preuzimaju duljinu. Golgijevi organi preuzimaju silu."
+  },
+  "be-t9": {
+    "p": "Napetost u tetivi javljaju:",
+    "c": [
+      "Golgijevi tetivni organi",
+      "Mišićna vretena",
+      "Mrežnica",
+      "Pužnica"
+    ],
+    "e": "Silu, ne duljinu."
+  },
+  "be-t10": {
+    "p": "Umjeravanje tajminga i sile tijekom bacanja najbliže je poslu:",
+    "c": [
+      "Primarnog vidnog korteksa",
+      "Malog mozga",
+      "Olfaktornog bulbusa",
+      "Hipokampalne spreme naziva"
+    ],
+    "e": "Mali mozak je mlin tečnog izvođenja. Motorički korteks izdaje naredbu; bazalni gangliji pomažu je odabrati."
+  },
+  "be-t11": {
+    "p": "Precentralni girus jest:",
+    "c": [
+      "Vidni korteks",
+      "Peta",
+      "Primarni motorički korteks",
+      "Pužnica"
+    ],
+    "e": "Precentralni girus izdaje silaznu naredbu."
+  },
+  "be-t12": {
+    "p": "Odabir i nizanje motoričkog obrasca najviše je vezan uz:",
+    "c": [
+      "Mape mirisa",
+      "Imenovanje boja",
+      "Visinu tona",
+      "Bazalne ganglije"
+    ],
+    "e": "Pokreni, zaustavi, nizaj."
+  },
+  "be-t13": {
+    "p": "Nakon poskliznuća kokontrakcija mišića gležnja i koljena služi:",
+    "c": [
+      "Ukrućenju tih zglobova protiv neočekivanog momenta",
+      "Povećanju opsega pokreta",
+      "Usporavanju sata pokušaja",
+      "Promjeni pisanog cilja"
+    ],
+    "e": "Krutost rasterećuje ligamente koji bi inače primili trzaj."
+  },
+  "be-t14": {
+    "p": "Čisto postavljanje i spora sprava obično znače da je curenje bilo:",
+    "c": [
+      "Zatajenje refleksa na istezanje samo u stopalu",
+      "Prekid više u lancu — kuk, trup ili rame nisu prenijeli silu",
+      "Zatajenje vida boja",
+      "Promjena cilja nakon ispuštanja"
+    ],
+    "e": "Sila se predaje prema gore. Mrtva lopta uz čisto stopalo upućuje više."
+  },
+  "be-t15": {
+    "p": "Odgoditi ruku i rabiti više trupa nakon izgubljene sile reakcije podloge jest:",
+    "c": [
+      "Odmor",
+      "Novi sport",
+      "Kompenzacija — zamjena drugdje u lancu",
+      "Promjena pisanog cilja"
+    ],
+    "e": "Lanac može razmijeniti manje podloge za više trupa ako se tajming pomakne."
+  },
+  "be-t16": {
+    "p": "Koja vježba izvan zaslona doista zatvara petlju?",
+    "c": [
+      "Samo gledanje bacanja na snimci",
+      "Čitanje članka o ravnoteži",
+      "Upis sesije bez stajanja",
+      "Stajanje na jednoj nozi, oči zatvorene, imenuj prvi zglob koji se zaljulja, zatim ga ukruti"
+    ],
+    "e": "Osjeti, imenuj, ispravi. Sama snimka otvorena je petlja za tijelo."
+  },
+  "be-t17": {
+    "p": "U zgibu latissimus je agonist; biceps se najbolje svrstava kao:",
+    "c": [
+      "Sinergist koji također flektira lakat",
+      "Primarni antagonist leđa",
+      "Golgijev organ",
+      "Vestibularni organ"
+    ],
+    "e": "Oba te mogu povući gore. Latissimus je glavni pokretač; biceps pomaže."
+  },
+  "be-t18": {
+    "p": "Recipročna inhibicija tijekom čistog udarca nogom znači:",
+    "c": [
+      "Stražnja loža aktivira se jednako jako kao kvadriceps",
+      "Kvadriceps pogoni uz smanjen pogon stražnje lože da se koljeno može ispružiti",
+      "Oba mišića miruju",
+      "Rade samo oči"
+    ],
+    "e": "Agonist uključen, antagonist smanjen — osim ako se umjesto brzine odabere krutost."
+  },
+  "be-t19": {
+    "p": "Pri ustajanju sa stolice djelovanje kvadricepsa u koljenu jest:",
+    "c": [
+      "Ekscentrično",
+      "Samo izometrično",
+      "Koncentrično — mišić se skraćuje pod opterećenjem",
+      "Odmor"
+    ],
+    "e": "Tijelo se diže; kvadriceps se skraćuje. Polagano sjedenje ekscentrični je rođak."
+  },
+  "be-t20": {
+    "p": "Pri doskoku sa skoka djelovanje kvadricepsa u koljenu jest:",
+    "c": [
+      "Koncentrično skraćivanje",
+      "Odmor",
+      "Čisto govor otvorene petlje",
+      "Ekscentrično — mišić se produljuje pod opterećenjem"
+    ],
+    "e": "Koljeno se pri doskoku flektira dok kvadriceps koči. To je ekscentrični rad."
+  },
+  "be-t21": {
+    "p": "Koja je vježba zatvorenog kinetičkog lanca?",
+    "c": [
+      "Čučanj, jer stopala ostaju fiksirana",
+      "Ekstenzija koljena u sjedu",
+      "Udarac šakom bacanja u zraku",
+      "Udarac nogom sa slobodnim stopalom"
+    ],
+    "e": "Distalni segment fiksiran. Čučanj, sklek, zgib."
+  },
+  "be-t22": {
+    "p": "Koja je vježba otvorenog kinetičkog lanca?",
+    "c": [
+      "Čučanj",
+      "Ekstenzija koljena u sjedu, jer je stopalo slobodno",
+      "Sklek",
+      "Mrtvo dizanje u stojećem stavu"
+    ],
+    "e": "Distalni segment slobodan."
+  },
+  "be-t23": {
+    "p": "Spotting u okretu uglavnom rabi:",
+    "c": [
+      "Samo duljinu mišića na prstima",
+      "Samo silu tetive u ručnom zglobu",
+      "Vestibularnu i vidnu stabilnost glave u odnosu na prostoriju",
+      "Temperaturu kože"
+    ],
+    "e": "Trik pogleda i vestibularnog sustava da se svijet ne vrti dalje."
+  },
+  "be-t24": {
+    "p": "Uvlačenje konca u iglu ponajprije je:",
+    "c": [
+      "Grubi motorički hod",
+      "Vertikalni skok",
+      "Start sprinta",
+      "Fina motorika malih segmenata i sile"
+    ],
+    "e": "Mali efektori, tijesna pogreška. Iste petlje, manje mjerilo."
+  },
+  "be-t25": {
+    "p": "Vertikalni skok ponajprije je:",
+    "c": [
+      "Gruba motorika velikih segmenata",
+      "Prigušenje finog motoričkog tremora",
+      "Mikrokirurški zadatak",
+      "Zadatak pravopisa"
+    ],
+    "e": "Veliki segmenti, velika sila. Fina motorika rođak je skalpela."
+  },
+  "be-t26": {
+    "p": "Udarac po patelarnoj tetivi koji izbaci koljeno jest:",
+    "c": [
+      "Dug kortikalni esej",
+      "Refleks na istezanje — vretena u kvadricepsu, kratka spinalna petlja",
+      "Vestibularni nistagmus",
+      "Govor otvorene petlje"
+    ],
+    "e": "Dovoljno kratko za prozor od 100 ms. Pokreću ga vretena, ne Golgijevi organi."
+  },
+  "be-t27": {
+    "p": "U bacanju kuk je:",
+    "c": [
+      "Distalan ručnom zglobu",
+      "Distalan prstima",
+      "Proksimalan ramenu i šaci",
+      "Sprava"
+    ],
+    "e": "Kuk je rano u lancu. Ručni zglob je kasno."
+  },
+  "be-t28": {
+    "p": "Bočno poskliznuće postavljenog stopala od 5 cm najprije smanjuje ili pomiče:",
+    "c": [
+      "Duljinu ruke bacanja",
+      "Masu sprave",
+      "Oštrinu vida na meti",
+      "Bazu oslonca nad kojom se masa mora ponovno centrirati"
+    ],
+    "e": "Nova baza, zatim ponovno ukrućenje, pa ruka još može imati posao."
+  },
+  "be-t29": {
+    "p": "Novi plan bacanja ne može se sastaviti u 80 ms, ali može se:",
+    "c": [
+      "Okinuti pripremljena sinergija već učitana za taj obrazac poskliznuća",
+      "Napisati novi esej",
+      "Dozvati novu akciju s klupe",
+      "Promijeniti plan sezone"
+    ],
+    "e": "Pripremljena cjelina, ne nova skladba."
+  },
+  "be-t30": {
+    "p": "Ukrućenje prije nego što stopalo udari jer se pod očekivao jest:",
+    "c": [
+      "Povratna sprega iz dovršene pogreške",
+      "Unaprijedna sprega — očekivana prilagodba",
+      "Odmor",
+      "Promjena sporta"
+    ],
+    "e": "Očekivani pod = unaprijedna sprega. Pod koji se pomaknuo = povratna sprega povrh toga."
+  },
+  "bf-d1": {
+    "p": "Propriocepcija je:",
+    "c": [
+      "Viđenje vlastite šake",
+      "Poznavanje položaja zgloba bez gledanja",
+      "Slušanje publike",
+      "Planiranje treninga za sljedeći tjedan"
+    ],
+    "e": "Riječ imenuje unutarnji osjet položaja udova. Vid može pomoći, ali nije taj osjet."
+  },
+  "bf-d2": {
+    "p": "Bočno poskliznuće postavljenog stopala od 5 cm u bacanju najprije ugrožava:",
+    "c": [
+      "Resicu uha",
+      "Medijalni kolateralni ligament, preko neočekivanog valgusa",
+      "Nokte",
+      "Suprotno uho"
+    ],
+    "e": "Bočno curenje u stopalu trza koljeno u valgus. MCL sjedi na toj strani."
+  },
+  "bf-d3": {
+    "p": "Koja struktura javlja duljinu mišića?",
+    "c": [
+      "Golgijev tetivni organ",
+      "Mišićno vreteno",
+      "Mrežnica",
+      "Pužnica"
+    ],
+    "e": "Vretena su u trbuhu mišića i aktiviraju se pri istezanju. Golgijevi organi su u tetivi i aktiviraju se na silu."
+  },
+  "bf-d4": {
+    "p": "Posao malog mozga u bacanju najbliži je:",
+    "c": [
+      "Izmišljanju cilja bacanja",
+      "Umjeravanju tajminga i sile da lanac ostane tečan",
+      "Pohrani dječjih sjećanja",
+      "Vidu boja"
+    ],
+    "e": "Mali mozak je mlin tajminga i ispravka pogreške, ne planer «bacit ću»."
+  },
+  "bf-d5": {
+    "p": "Korekcija zatvorene petlje jest:",
+    "c": [
+      "Govor napisan prošle godine",
+      "Ispravak koji rabi dolazne osjetne podatke dok pokret još traje",
+      "Zanemarivanje tijela",
+      "Nešto što rabe samo strojevi"
+    ],
+    "e": "Zatvorena petlja znači osjet → usporedi → prilagodi, u letu."
+  },
+  "bf-d6": {
+    "p": "Ako je lopta spora, a noge su izgledale u redu, curenje je često:",
+    "c": [
+      "Kinetički lanac puknuo je u kuku, trupu ili ramenu, a ne u stopalu",
+      "Boja lopte",
+      "Buka publike",
+      "Kalendar"
+    ],
+    "e": "Sila se predaje uz lanac. Čisto stopalo s mrtvom loptom upućuje više."
+  },
+  "bf-d7": {
+    "p": "Sila u lancu bacanja predaje se:",
+    "c": [
+      "Od proksimalnog prema distalnom — svaki segment ubrzava sljedeći",
+      "Od distalnog prema proksimalnom kao pravilo",
+      "Samo kroz oči",
+      "Samo kroz pisani plan"
+    ],
+    "e": "Podloga, zatim kuk, zatim trup, zatim ruka. Preskoči zglob i sljedeći plaća račun."
+  },
+  "bf-d8": {
+    "p": "Zatvorena i otvorena petlja razlikuju se po:",
+    "c": [
+      "Je li sport imenovan",
+      "Mogu li osjetni podaci u letu još promijeniti obrazac",
+      "Je li mišić poprečno prugast",
+      "Boduje li se pokušaj"
+    ],
+    "e": "Zatvorena: osjeti i prilagodi. Otvorena: lansiraj pohranjeni obrazac."
+  },
+  "bf-d9": {
+    "p": "Agonist i antagonist u laktu tijekom faze praćenja brzog bacanja:",
+    "c": [
+      "Oba miruju",
+      "Radi samo koža",
+      "Triceps pogoni ekstenziju; biceps je ekscentrično koči",
+      "Rade samo oči"
+    ],
+    "e": "Isti par, dva posla u nizu: pogon, zatim hvatanje."
+  },
+  "bf-d10": {
+    "p": "Koji je zglob propustio silu ako je postavljanje bilo tiho, kuk se rotirao, a lakat zaostao?",
+    "c": [
+      "Stopalo",
+      "Kuk",
+      "Suprotni ručni zglob",
+      "Rame / lopatica — sila nikad nije stigla da lakat ostane gore"
+    ],
+    "e": "Čitaj lanac. Tiho stopalo i kuk uz zaostali lakat upućuju na lopaticu i tajming trupa."
+  },
+  "bf-d11": {
+    "p": "Kompenzacija nakon bočnog poskliznuća postavljanja treba početi na:",
+    "c": [
+      "Potpornom udu — ponovno ukruti i centriraj masu nad novom bazom",
+      "Najprije prstima bacanja",
+      "Samo očima",
+      "Pisanom planu"
+    ],
+    "e": "Spasi zglob, obnovi bazu, pa ruka još može imati posao."
+  },
+  "bf-d12": {
+    "p": "Otvorena petlja loš je opis sporog izdržaja ravnoteže na jednoj nozi jer:",
+    "c": [
+      "Izdržaj je odmor",
+      "Ima vremena rabiti dolaznu propriocepciju i vid da se ispravi njihanje",
+      "Ravnoteža se ne može vježbati",
+      "Mali mozak šuti u stavu"
+    ],
+    "e": "Spor stav zatvorena je petlja. Start sprinta nije."
+  },
+  "bf-d13": {
+    "p": "Biceps kao antagonist u ekstenziji tricepsa treba:",
+    "c": [
+      "Aktivirati se jače od tricepsa",
+      "U pravilu potpuno mirovati",
+      "Produljivati se pod kontrolom da lakat ne propadne",
+      "Određivati metronom"
+    ],
+    "e": "Antagonist je često ekscentrična kočnica, ne nijemi putnik."
+  },
+  "bf-d14": {
+    "p": "Ako se lumbalna kralježnica jako ispruži svaki put kad se kuk trebao ispružiti, curenje je:",
+    "c": [
+      "Ručni zglob",
+      "Oči",
+      "Uho",
+      "Kuk — lumbalni dio kompenzira izostalu ekstenziju kuka"
+    ],
+    "e": "Imenuj zglob koji je trebao obaviti posao. Glasni zglob često je zamjena."
+  },
+  "bf-d15": {
+    "p": "Vježba kinetičkog lanca izvan zaslona:",
+    "c": [
+      "Spor pregib u kuku sa štapom na kralježnici; stani na prvom zglobu koji napusti štap",
+      "Samo gledati pregibe na snimci",
+      "Čitati o pregibima",
+      "Upisati sesiju bez pregiba"
+    ],
+    "e": "Osjeti curenje, imenuj ga, ispravi ga. To je protokol."
+  },
+  "bf-d16": {
+    "p": "Ukrućenje gležnja kratke latencije nakon poskliznuća nose:",
+    "c": [
+      "Puna kortikalna pripovijest bacanja",
+      "Vretena i spinalne petlje, s malim mozgom odmah iza",
+      "Sastanak nakon pokušaja",
+      "Samo vidni korteks"
+    ],
+    "e": "Desetci milisekundi, ne stotine. Vid i govor kasne."
+  },
+  "bf-d17": {
+    "p": "Agonist ekstenzije kuka u ubrzanju bacanja najbliži je:",
+    "c": [
+      "Iliopsoasu",
+      "Tibialis anterioru",
+      "Gluteus maximusu (sa stražnjom ložom kao sinergistima)",
+      "Ekstenzorima ručnog zgloba"
+    ],
+    "e": "Ekstenzor kuka motor je lanca. Iliopsoas je antagonist-fleksor."
+  },
+  "bf-d18": {
+    "p": "Rotacija lopatice prema gore potrebna je da:",
+    "c": [
+      "Prsti na stopalu mogu flektirati",
+      "Oči se mogu zatvoriti",
+      "Lumbalna kralježnica može flektirati",
+      "Glenoid ostane pod humerusom i manšeta ne ostane visjeti"
+    ],
+    "e": "Propala lopatica čini rame curenjem."
+  },
+  "bf-d19": {
+    "p": "Doskok zatvorene petlje s visine treba:",
+    "c": [
+      "Ukrutiti kuk, koljeno i gležanj kao pripremljenu sinergiju, zatim prilagoditi prema aktivaciji vretena",
+      "Držati svaki zglob mlohavim kao pravilo",
+      "Skrenuti pogled s poda",
+      "Zadržati dah do sljedećeg dana"
+    ],
+    "e": "Pripremljena krutost plus osjet u letu. Mlohavi zglobovi prepuštaju opterećenje ligamentima."
+  },
+  "bf-d20": {
+    "p": "Koja uputa imenuje kompenzaciju, a ne novi cilj?",
+    "c": [
+      "Baciti drugu spravu",
+      "Odgodi ruku i pokrij trup — podloga je već propustila",
+      "Promijeniti sport",
+      "Prekinuti sezonu"
+    ],
+    "e": "Kompenzacija je zamjena u ovom pokušaju, ne novi projekt."
+  },
+  "bf-d21": {
+    "p": "Stražnja loža na koljenu postavljanja jest:",
+    "c": [
+      "Uvijek nijema",
+      "Agonist ekstenzije koljena",
+      "Antagonist kvadricepsa i kočnica prednjeg smicanja tibije",
+      "Vidni organi"
+    ],
+    "e": "Kvadriceps ispruža; stražnja loža koči i štiti prednji križni ligament. Par, ne solo."
+  },
+  "bf-d22": {
+    "p": "Sklek koji se ulegne u lumbalnoj kralježnici propustio je na:",
+    "c": [
+      "Samo ručnim zglobovima, uvijek",
+      "Očima",
+      "Ušima",
+      "Trupu — prednji trup nije održao lanac kao krutu dasku"
+    ],
+    "e": "Glasno uleknuće je zamjena. Nedostajuća krutost je curenje."
+  },
+  "bf-d23": {
+    "p": "Zatvorena petlja izvan zaslona za bacača:",
+    "c": [
+      "Stajanje na jednoj nozi, oči zatvorene, bočni dodir na kuk; imenuj gležanj, koljeno ili kuk kao prvo ljuljanje, zatim ukruti taj zglob",
+      "Samo gledati bacanja",
+      "Čitati povijest koplja",
+      "Kupiti težu spravu i sjediti"
+    ],
+    "e": "Vježba mora zatvoriti petlju: poremećaj, imenuj, ispravi."
+  },
+  "bf-d24": {
+    "p": "Unaprijedna kokontrakcija prije udarca petom jest:",
+    "c": [
+      "Odmor",
+      "Očekivano ukrućenje, ne petlja koja čeka pogrešku",
+      "Promjena sporta",
+      "Vestibularni nistagmus"
+    ],
+    "e": "Pod se očekivao. To je unaprijedna sprega. Poskliznuće zatim dodaje povratnu spregu."
+  },
+  "bf-d25": {
+    "p": "Koji je par agonist / antagonist za plantarnu fleksiju?",
+    "c": [
+      "Tibialis anterior / gastrocnemius",
+      "Biceps / triceps",
+      "Gastrocnemius–soleus / tibialis anterior",
+      "Deltoid / gluteus"
+    ],
+    "e": "List plantarno flektira; tibialis anterior dorzalno flektira. Taj par hvata poskliznuće u sagitalnoj ravnini."
+  },
+  "bf-d26": {
+    "p": "Ako je postavljeno stopalo stabilno, a trup se nikad ne rotira, curenje je:",
+    "c": [
+      "Nokti na prstima",
+      "Samo masa sprave",
+      "Oštrina vida",
+      "Rotacija trupa — rame zatim pokušava izmisliti brzinu koju trup nije predao"
+    ],
+    "e": "Tiho stopalo ne dokazuje čist lanac. Gledaj sljedeći segment."
+  },
+  "bf-d27": {
+    "p": "Mikrokirurška korekcija zatvorene petlje jest:",
+    "c": [
+      "Usporiti ciklus, podupri podlakticu, neka propriocepcija uhvati tremor prije sljedećeg milimetra",
+      "Jače pritiskati kroz prste kao prvi potez",
+      "Zadržati dah do modrila",
+      "Ubrzati da se prestigne tremor"
+    ],
+    "e": "Tremor je gori distalno i pod silom. Proksimalni oslonac i sporija petlja."
+  },
+  "bf-d28": {
+    "p": "Valgus u koljenu nakon bočnog poskliznuća jest:",
+    "c": [
+      "Uspjela kompenzacija",
+      "Curenje — koljeno je prepustilo silu frontalne ravnine koju su kuk i stopalo trebali dijeliti",
+      "Odmor",
+      "Vidna vještina"
+    ],
+    "e": "Valgus je propadanje. Kokontrahiraj i ponovno centriraj; ne dopusti da MCL plati račun."
+  },
+  "bf-d29": {
+    "p": "Protokol agonista/antagonista izvan zaslona:",
+    "c": [
+      "Gledati snimku pregibača",
+      "Čitati o bicepsu",
+      "Spor pregibač: imenuj biceps kao agonist na putu gore, triceps kao ekscentrični antagonist na putu dolje, zatim obrni",
+      "Upisati sesiju bez tereta"
+    ],
+    "e": "Imenuj oba posla. Put dolje i dalje je vještina."
+  },
+  "bf-d30": {
+    "p": "Temeljna operacija koju ova staza vježba jest:",
+    "c": [
+      "Razgovor o sportu",
+      "Kupnja sprava",
+      "Samo gledanje snimke",
+      "Imenovanje curenja, kompenzacije i petlje koja još može okinuti"
+    ],
+    "e": "Najprije nazivi, zatim tijelo može vježbati namjerno."
+  },
+  "bf-t1": {
+    "p": "Golgijevi tetivni organi ponajprije javljaju:",
+    "c": [
+      "Duljinu mišića",
+      "Napetost / silu u tetivi",
+      "Kisik u krvi",
+      "Visinu tona"
+    ],
+    "e": "Silu, ne duljinu. Vretena preuzimaju duljinu."
+  },
+  "bf-t2": {
+    "p": "Zašto je 100 ms tvrd prozor za poskliznuće u bacanju?",
+    "c": [
+      "Jer se satovi zaustavljaju",
+      "Kortikalna odluka je prespora; spinalne i cerebelarne petlje moraju okinuti prve",
+      "Jer je 100 okrugao broj",
+      "Jer publika trepne"
+    ],
+    "e": "Voljno «ukrutit ću koljeno» kasni. Petlja kratke latencije mora već znati posao."
+  },
+  "bf-t3": {
+    "p": "Kokontrakcija mišića gležnja i koljena nakon poskliznuća služi:",
+    "c": [
+      "Atletskom izgledu",
+      "Ukrućenju zglobova protiv neočekivanog momenta",
+      "Usporavanju sata",
+      "Davanju znaka sucu"
+    ],
+    "e": "Krutost je jeftin i brz način da se opterećenje skine s ligamenata."
+  },
+  "bf-t4": {
+    "p": "Primarni motorički korteks jest u:",
+    "c": [
+      "Okcipitalnom polu",
+      "Precentralnom girusu",
+      "Peti",
+      "Samo jeziku"
+    ],
+    "e": "Precentralni girus. Okcipitalni pol je vid."
+  },
+  "bf-t5": {
+    "p": "Plesačev spotting u okretu uglavnom štiti:",
+    "c": [
+      "Osjet gdje je glava u odnosu na prostoriju — vestibularna + vidna stabilnost",
+      "Boju prstiju",
+      "Porezno pravo",
+      "Samo plućni volumen"
+    ],
+    "e": "Spotting je trik pogleda i vestibularnog sustava da se svijet ne vrti."
+  },
+  "bf-t6": {
+    "p": "Otvorena naspram zatvorene petlje: uvježbani start sprinta uglavnom je:",
+    "c": [
+      "Otvorena petlja — obrazac je lansiran prebrzo za veću korekciju u prvim desetcima ms",
+      "Sastanak odbora",
+      "Čisto vidni",
+      "Nepovezan s motoričkom kontrolom"
+    ],
+    "e": "Balistički startovi vode pohranjeni obrazac. Ispravci stižu poslije."
+  },
+  "bf-t7": {
+    "p": "Bazalni gangliji najviše su vezani uz:",
+    "c": [
+      "Nizanje i odabir motoričkih obrazaca",
+      "Miris",
+      "Imenovanje boja",
+      "Pisano dijeljenje"
+    ],
+    "e": "Pokreni, zaustavi i nizaj. Nisu mapa mirisa."
+  },
+  "bf-t8": {
+    "p": "Ako se postavljeno stopalo posklizne, koristan prvi mehanički cilj jest:",
+    "c": [
+      "Odmah podići rame bacanja i napustiti noge",
+      "Ponovno ukrutiti potporni ud i centrirati masu nad novom bazom, zatim dovršiti lanac",
+      "Gledati u nebo",
+      "Ispustiti spravu"
+    ],
+    "e": "Spasi zglob, obnovi bazu, pa ruka još može imati posao."
+  },
+  "bf-t9": {
+    "p": "Ako se kuk nikad nije otvorio, a lumbalna kralježnica jest, curenje je:",
+    "c": [
+      "Kuk; lumbalna ekstenzija je kompenzacija",
+      "Ručni zglob",
+      "Oči",
+      "Uho"
+    ],
+    "e": "Glasni zglob često je zamjena. Imenuj nijemi."
+  },
+  "bf-t10": {
+    "p": "Obrazac prebrz da ga vid u letu usmjerava jest:",
+    "c": [
+      "Vidno praćenje zatvorenom petljom",
+      "Otvorena petlja pri lansiranju, s kasnom zatvorenom petljom samo na onome što ostane",
+      "Odmor",
+      "Promjena cilja"
+    ],
+    "e": "Prvi desetci ms: pohranjeni obrazac. Nakon toga, koja god petlja još ima vremena."
+  },
+  "bf-t11": {
+    "p": "Kvadriceps / stražnja loža pri doskoku jesu:",
+    "c": [
+      "Oba nijema",
+      "Oba uvijek koncentrična",
+      "Kvadriceps ekscentrično koči fleksiju; stražnja loža je sinergist i štiti od prednjeg smicanja",
+      "Samo vidni"
+    ],
+    "e": "Doskok je ekscentrični lanac. Oba para rade; kvadriceps preuzima glavnu kočnicu."
+  },
+  "bf-t12": {
+    "p": "Koja vježba izvan zaslona vježba imenovanje curenja u planku?",
+    "c": [
+      "Gledanje plankova",
+      "Čitanje o trupu",
+      "Upis planka bez izvođenja",
+      "Drži plank; na prvom uleknuću imenuj lumbalno naspram kuka naspram lopatice, zatim ponovno ukruti taj segment"
+    ],
+    "e": "Osjeti, imenuj, ispravi. Vrijeme u uleknuću nije vještina."
+  },
+  "bf-t13": {
+    "p": "Peroneus longus nakon bočnog poskliznuća rabi se da:",
+    "c": [
+      "Ukruti subtalarni zglob protiv daljnjeg propadanja u inverziju/everziju",
+      "Izmisli novi plan bacanja",
+      "Opusti cijeli potporni ud",
+      "Aktivira ruku po starom satu"
+    ],
+    "e": "Mišić stopala u frontalnoj ravnini. Dijeli propadanje da koljeno ne bude jedina kočnica."
+  },
+  "bf-t14": {
+    "p": "Odgođena unutarnja rotacija humerusa nakon izgubljene sile podloge jest:",
+    "c": [
+      "Odmor",
+      "Kompenzacija kinetičkog lanca koja kupuje vrijeme trupu",
+      "Promjena sporta",
+      "Vestibularni nistagmus"
+    ],
+    "e": "Manje podloge, više trupa — ako ruka pričeka. Ako ne pričeka, rame pojede curenje."
+  },
+  "bf-t15": {
+    "p": "Što je zatvorena petlja u prozoru od 100 ms?",
+    "c": [
+      "Novi ispričani plan cijelog bacanja",
+      "Pisana uputa čitana usred bacanja",
+      "Aktivacija vretena → spinalno ukrućenje uda postavljanja",
+      "Analiza nakon pokušaja"
+    ],
+    "e": "Petlja kratke latencije. Govor nije."
+  },
+  "bf-t16": {
+    "p": "Agonist rotacije lopatice prema gore u dohvatu najbliži je:",
+    "c": [
+      "Latissimusu kao jedinom pokretaču",
+      "Bicepsu",
+      "Tibialis anterioru",
+      "Serratus anterioru s gornjim i donjim trapezom"
+    ],
+    "e": "Serratus i trapez rotiraju lopaticu. Izostave li se, manšeta visi."
+  },
+  "bf-t17": {
+    "p": "Spotting je trik zatvorene petlje jer:",
+    "c": [
+      "Pogled i vestibularni unos rabe se tijekom okreta da se održi orijentacija",
+      "Okret se lansira bez ikakva osjeta",
+      "Rade samo prsti",
+      "Radi samo pisano brojanje"
+    ],
+    "e": "Prostorija se i dalje osjeća. To je petlja, ne čisto balistički spin."
+  },
+  "bf-t18": {
+    "p": "Ako je postavljanje čisto, kuk rotiran, trup rotiran, a lopta umre, gledaj:",
+    "c": [
+      "Ponovno stopalo",
+      "Lanac rame–lakat — curenje je sada distalno",
+      "Pisani plan",
+      "Govor zagrijavanja"
+    ],
+    "e": "Prođi lanac redom. Stani na prvom zglobu koji nije prenio silu."
+  },
+  "bf-t19": {
+    "p": "Ekscentrični biceps nakon bacanja štiti:",
+    "c": [
+      "Prste na stopalu",
+      "Uho",
+      "Lakat od propadanja u hiperekstenziju",
+      "Mrežnicu"
+    ],
+    "e": "Antagonist kao kočnica. Propusti li se, zglob preuzima zaustavljanje."
+  },
+  "bf-t20": {
+    "p": "Izometrični čučanj uza zid koristan je izvan zaslona jer:",
+    "c": [
+      "Mijenja tip vlakna u jednoj seriji",
+      "Vježba vid",
+      "To je odmor",
+      "Može se imenovati koji se zglob prvi otkloni u valgus, zatim ga ponovno ukrutiti"
+    ],
+    "e": "Čučanj je kontekst. Vještina je imenovanje curenja pod umorom."
+  },
+  "bf-t21": {
+    "p": "Otvoreni kinetički lanac naspram otvorene petlje:",
+    "c": [
+      "Otvoreni lanac znači da je distalni segment slobodan; otvorena petlja znači malo povratne informacije u letu",
+      "Dva su naziva za istu činjenicu",
+      "Oba znače da su oči zatvorene",
+      "Oba znače da pokušaj nije mjeren vremenom"
+    ],
+    "e": "Lanac je mehanički pojam. Petlja je pojam upravljanja. Ne stapaj ih."
+  },
+  "bf-t22": {
+    "p": "Udarac nogom (stopalo slobodno) i dalje može biti zatvorena petlja ako:",
+    "c": [
+      "Stopalo je fiksirano",
+      "Ima vremena rabiti podatke vretena i vestibularnog sustava da se ud usmjeri",
+      "Otvoreni lanac zabranjuje svaki osjet",
+      "Udarac je po definiciji bez vremena"
+    ],
+    "e": "Slobodan distalni segment ≠ otvorena petlja. Spor usmjeren udarac zatvorena je petlja."
+  },
+  "bf-t23": {
+    "p": "Prvi mehanički cilj nakon poskliznuća postavljanja jest:",
+    "c": [
+      "Aktivirati ruku po starom satu",
+      "Napustiti potporni ud",
+      "Ponovno ukrutiti potporni ud i centrirati masu, zatim dovršiti lanac",
+      "U pravilu ispustiti spravu"
+    ],
+    "e": "Spasi zglob, obnovi bazu, zatim distalni lanac ako ostane vremena."
+  },
+  "bf-t24": {
+    "p": "Latissimus u bacanju iznad glave jest:",
+    "c": [
+      "Samo abduktor ramena",
+      "Vestibularni organ",
+      "Kožni receptor",
+      "Most od trupa do ruke koji može preuzeti ekscentrično opterećenje kad podloga propusti"
+    ],
+    "e": "Lanac može razmijeniti: manje podloge, više latissimusa i trupa, ako se sat pomakne."
+  },
+  "bf-t25": {
+    "p": "Koji je protokol izvan zaslona i zatvorene petlje za rame bacanja?",
+    "c": [
+      "Klizanja uza zid: stani na prvom propadanju lopatice, imenuj ga, vrati rotaciju prema gore bez gledanja u rame",
+      "Gledati servise",
+      "Čitati o manšeti",
+      "Hladiti rame bez pokreta"
+    ],
+    "e": "Osjeti propadanje, imenuj ga, vrati. Snimka nije zamjena za tu petlju."
+  },
+  "bf-t26": {
+    "p": "Kokontrakcija je loš zadani izbor za brzo bacanje jer:",
+    "c": [
+      "Uvijek je nedopuštena",
+      "Krutost štiti, ali i koči brzinu; rabi je na postavljanju, ne kao cijeli lanac",
+      "Ne može ukrutiti zglob",
+      "Traži pisani plan"
+    ],
+    "e": "Pravi alat, pravi zglob. Postavljanje može trebati krutost. Lakat bacanja treba vremenski par, ne bravu."
+  },
+  "bf-t27": {
+    "p": "Koji opis imenuje curenje, a ne simptom?",
+    "c": [
+      "Lopta je bila spora",
+      "Publika je bila glasna",
+      "Kuk postavljanja nikad se nije rotirao, pa trup nije imao što predati",
+      "Sat je istekao"
+    ],
+    "e": "Spora lopta je simptom. Nijemi kuk je curenje."
+  },
+  "bf-t28": {
+    "p": "Mišićno vreteno naspram Golgijeva organa u poskliznuću:",
+    "c": [
+      "Oba javljaju boju",
+      "Oba javljaju samo vid",
+      "Nijema su u stavu",
+      "Vretena javljaju istezanje mišića koji je propao; Golgijevi organi javljaju skok sile u tetivi"
+    ],
+    "e": "Duljina i brzina naspram sile. Oba aferentna puta mogu hraniti kratku petlju."
+  },
+  "bf-t29": {
+    "p": "Pripremljena sinergija za bočno poskliznuće treba uključivati:",
+    "c": [
+      "Ukrućenje gležnja i koljena plus kontralateralne abduktore kuka da se zdjelica ponovno centrira",
+      "Samo fleksiju prstiju",
+      "Samo zatvaranje čeljusti",
+      "Samo novi plan sezone"
+    ],
+    "e": "Cjelina: ukruti, ponovno centriraj, zatim ruka ako ostane vremena."
+  },
+  "bf-t30": {
+    "p": "Provjera temeljnog odgovora jest:",
+    "c": [
+      "Imenuje li poznatog sportaša",
+      "Imenuje li zglob, petlju i kompenzaciju, ne samo sport",
+      "Je li dug",
+      "Rabi li latinski"
+    ],
+    "e": "Operacija je dijagnoza. Nazivi sportova su kulisa."
+  },
+  "ba-d1": {
+    "p": "Vodeće stopalo posklizne se 5 cm lateralno u ubrzanju bacanja koplja. Aferentni put koji može djelovati unutar desetaka ms jest:",
+    "c": [
+      "Pisano izvješće treneru",
+      "Mišićna vretena i Golgijevi organi → spinocerebelarni trakt → cerebelarne i spinalne petlje",
+      "Konferencija za novinare",
+      "Samo primarni vidni korteks"
+    ],
+    "e": "Nema vremena vidjeti poskliznuće i ispričati ga. Proprioceptivne petlje obave prvi posao."
+  },
+  "ba-d2": {
+    "p": "Valgus na koljenu postavljanja najviše se rasterećuje:",
+    "c": [
+      "Opuštanjem svega",
+      "Kokontrakcijom kvadricepsa, tibialis anteriora i peroneus longusa, uz ukrućenje koljena i subtalarnog zgloba",
+      "Podizanjem suprotne obrve",
+      "Zadržavanjem daha minutu"
+    ],
+    "e": "Ukruti zglobove koji bi inače prebacili moment u MCL."
+  },
+  "ba-d3": {
+    "p": "Izgubljena sila reakcije podloge nakon poskliznuća djelomično se može otkupiti:",
+    "c": [
+      "Duljim čekanjem",
+      "Odgađanjem unutarnje rotacije humerusa i preuzimanjem većeg ekscentričnog opterećenja kroz trup i latissimus",
+      "Osmijehom",
+      "Zatvaranjem očiju kao pravilom"
+    ],
+    "e": "Lanac može razmijeniti: manje podloge, više trupa, ako se tajming pomakne — ne ako ruka okine po starom satu."
+  },
+  "ba-d4": {
+    "p": "Zašto je «samo se više potrudi» loša uputa u prozoru od 100 ms:",
+    "c": [
+      "Napor je nemoralan",
+      "Prozor je prekratak za novu voljnu strategiju; treba pripremljena sinergija",
+      "Jače uvijek trga ligamente",
+      "Treneri ne vole glagole"
+    ],
+    "e": "Upute koje djeluju unaprijed su učitane: ukruti, pokrij, odgodi. Ne novi plan."
+  },
+  "ba-d5": {
+    "p": "Visok lakat u servisu koji stalno propada obično curi na:",
+    "c": [
+      "Noktima prstiju",
+      "Kontroli lopatice i tajmingu rotacije trupa, pa manšeta preuzima zaostatak",
+      "Publici",
+      "Marki lopte"
+    ],
+    "e": "Ruka je nizvodno. Kasni trup ili propala lopatica ostavlja manšetu da visi."
+  },
+  "ba-d6": {
+    "p": "Vježba zatvorene petlje izvan zaslona koja doista vježba osjet:",
+    "c": [
+      "Čitanje o ravnoteži",
+      "Stajanje na jednoj nozi, oči zatvorene, imenuj prvi zglob koji se zaljulja, zatim ga ukruti bez gledanja",
+      "Samo gledanje bacanja na snimci",
+      "Kupnja novih cipela bez stajanja"
+    ],
+    "e": "Vježba mora zatvoriti petlju: osjeti, imenuj, ispravi. Sama snimka otvorena je petlja za tijelo."
+  },
+  "ba-d7": {
+    "p": "Ako se vretena aktiviraju na 40 ms, a voljna uputa «ukruti» planira se na 180 ms, upotrebljiv kanal jest:",
+    "c": [
+      "Već učitana spinalna/cerebelarna sinergija, ne nova uputa",
+      "Nova uputa, jer je 180 < 200",
+      "Samo vid",
+      "Analiza nakon pokušaja"
+    ],
+    "e": "Uputa koja djeluje morala je biti učitana prije poskliznuća. 180 ms već je sljedeće bacanje."
+  },
+  "ba-d8": {
+    "p": "Čitanje inverznom dinamikom spore lopte uz čisto postavljanje:",
+    "c": [
+      "Stopalo je zatajilo",
+      "Proksimalno-distalni manjak momenta — kuk, trup ili rame nisu prenijeli moment",
+      "Oči su zatajile",
+      "Sat je zatajio"
+    ],
+    "e": "Kreni unatrag od sprave. Prvi nijemi moment je curenje."
+  },
+  "ba-d9": {
+    "p": "Unutarnja rotacija humerusa po starom satu nakon izgubljene sile reakcije podloge najvjerojatnije opterećuje:",
+    "c": [
+      "Samo plantarnu fasciju",
+      "Frekvenciju srca u mirovanju",
+      "Glenohumeralno zaostajanje i valgus u laktu, jer trup još nije zamijenio",
+      "Oštrinu vida"
+    ],
+    "e": "Stari distalni sat plus izostala sila podloge. Lakat i rame pojedu ostatak."
+  },
+  "ba-d10": {
+    "p": "Pripremljena sinergija pohranjena je da:",
+    "c": [
+      "Svaki mišić se planira govorom tijekom poskliznuća",
+      "Nova zamisao sastavlja se u svakom pokušaju",
+      "Plan sezone može se promijeniti usred bacanja",
+      "Obrazac poskliznuća može pokrenuti cjelinu ukruti–ponovno centriraj–odgodi bez novog plana"
+    ],
+    "e": "Novi plan ne može se sastaviti u 80 ms. Može se okinuti pripremljena cjelina."
+  },
+  "ba-d11": {
+    "p": "Protokol izvan zaslona koji vježba sinergiju postavljanja od 100 ms:",
+    "c": [
+      "Stajanje na jednoj nozi, oči zatvorene; neočekivani bočni dodir; ukruti gležanj/koljeno i povuci suprotni kuk bez gledanja, zatim imenuj prvi zglob koji se pomaknuo",
+      "Samo gledati poskliznuća na snimci",
+      "Samo čitati anatomiju MCL-a",
+      "Prepričati bacanje bez stajanja"
+    ],
+    "e": "Poremećaj mora biti stvaran i neimenovan do poslije. Zatim ga imenuj."
+  },
+  "ba-d12": {
+    "p": "Zašto kokontrakcija kvadricepsa, tibialis anteriora i peroneus longusa rasterećuje MCL:",
+    "c": [
+      "Produljuje MCL",
+      "Kruti koljeno i subtalarni zglob da se valgusni moment dijeli mišićem umjesto ligamentom",
+      "Najprije ispruža vratnu kralježnicu",
+      "Zadržava dah"
+    ],
+    "e": "Krutost dijeli propadanje. Ligament je posljednja struktura koja smije biti kočnica."
+  },
+  "ba-d13": {
+    "p": "Ako kontralateralni gluteus medius kasni nakon bočnog poskliznuća:",
+    "c": [
+      "Gležanj će se uvijek najprije invertirati",
+      "Ruka će uvijek prerano otpustiti",
+      "Zdjelica dodatno propada nad stopalom koje kliže i koljeno postavljanja preuzima više valgusa",
+      "Vid u pravilu zataji"
+    ],
+    "e": "Kuk u frontalnoj ravnini način je ponovnog centriranja bez drugog koraka. Kasni kuk, dodatni račun koljena."
+  },
+  "ba-d14": {
+    "p": "Visok lakat koji stalno propada na servisu, uz tiho postavljanje:",
+    "c": [
+      "Prsti su zatajili",
+      "Masa lopte je zatajila",
+      "Oštrina vida je zatajila",
+      "Kontrola lopatice i tajming rotacije trupa — manšeta visi jer lanac nikad nije stigao"
+    ],
+    "e": "Tiho postavljanje ne čisti lanac. Idi prema gore do prvog nijemog motora."
+  },
+  "ba-d15": {
+    "p": "Protokol za tremor fine motorike izvan zaslona:",
+    "c": [
+      "Podupri podlakticu, uspori ciklus, imenuj prvi zglob koji oscilira, zatim smanji distalnu silu dok se petlja ne smiri",
+      "U pravilu jače pritiskati kroz prste",
+      "Zadržati dah do modrila",
+      "Dodati distalnu masu alatu kao prvi potez"
+    ],
+    "e": "Tremor je gori distalno i pod silom. Podupri, uspori, smanji silu."
+  },
+  "ba-d16": {
+    "p": "Transkortikalni refleks duge petlje naspram refleksa na istezanje kratke latencije:",
+    "c": [
+      "Imaju istu latenciju",
+      "Kratka latencija je spinalna i može stati u desetke ms; transkortikalni je dulji i može promašiti prozor od 100 ms",
+      "Transkortikalni je uvijek brži",
+      "Nijedan ne može ukrutiti zglob"
+    ],
+    "e": "Znaj koju petlju vježbaš. Kratku za poskliznuća; dugu za sporije nišanjenje."
+  },
+  "ba-d17": {
+    "p": "Tajming agonista/antagonista pri postavljanju: kvadriceps i stražnja loža trebaju:",
+    "c": [
+      "Oba nijema",
+      "Samo kvadriceps, stražnja loža isključena kao pravilo",
+      "Kokontrahirati da se koljeno ukruti protiv valgusa i smicanja, zatim otpustiti u sljedeću rotaciju",
+      "Samo stražnja loža"
+    ],
+    "e": "Postavljanje je posao krutosti. Bacanje koje slijedi treba vremenski otpust, ne zauvijek zaključano koljeno."
+  },
+  "ba-d18": {
+    "p": "Ako se ekscentrično opterećenje trupa rabi da nadomjesti izgubljenu silu reakcije podloge, ruka mora:",
+    "c": [
+      "Okinuti ranije nego obično",
+      "Ostati na starom satu",
+      "Potpuno mirovati",
+      "Pričekati — zamjena postoji samo ako se distalni tajming pomakne"
+    ],
+    "e": "Lanac može razmijeniti samo ako sat razmijeni. Stari distalni sat + novi proksimalni manjak = curenje."
+  },
+  "ba-d19": {
+    "p": "Eferentna kopija korisna je u bacanju jer:",
+    "c": [
+      "Sustavu dopušta predvidjeti osjetne posljedice lansiranog obrasca i prepoznati poskliznuće kao nepodudaranje",
+      "Zamjenjuje svu propriocepciju",
+      "To je odmor",
+      "Imenuje sport"
+    ],
+    "e": "Predviđeni osjet minus stvarni osjet = pogreška. Poskliznuće je nepodudaranje, ne novi esej."
+  },
+  "ba-d20": {
+    "p": "Zatvorena petlja fine motorike restauratora pod umorom treba:",
+    "c": [
+      "Pritiskati jače",
+      "Skratiti seriju, podupri ručni zglob i spusti se na silu koju petlja vretena još može ispraviti",
+      "Zadržati dah",
+      "Dodati distalnu masu"
+    ],
+    "e": "Isto pravilo kao za kirurga. Umor diže tremor; petlji treba sporiji, poduprti ciklus."
+  },
+  "ba-d21": {
+    "p": "Dijagnoza kinetičkog lanca: postavljanje tiho, kuk tih, trup kasni, manšeta ljuta.",
+    "c": [
+      "Stopalo je propustilo",
+      "Kuk je propustio",
+      "Trup je propustio — manšeta je simptom",
+      "Boja sprave je propustila"
+    ],
+    "e": "Kreni od podloge. Prvi nijemi motor je curenje. Bol je često distalno od njega."
+  },
+  "ba-d22": {
+    "p": "Protokol izvan zaslona za tajming trupa:",
+    "c": [
+      "Samo snimka s medicinkom",
+      "Čitanje o kosim trbušnim mišićima",
+      "Upis rotacija",
+      "Korak i rotacija sa štapom: ako se štap okrene nakon šaka, imenuj trup kao kasni, zatim obrni — najprije trup, šake poslije"
+    ],
+    "e": "Štap čini redoslijed vidljivim. Imenuj kasni trup, zatim ga obrni."
+  },
+  "ba-d23": {
+    "p": "Uputa koja može djelovati unutar 100 ms mora biti:",
+    "c": [
+      "Unaprijed učitana kao sinergija (ukruti, pokrij, odgodi), ne novi plan sastavljen nakon poskliznuća",
+      "Cijela rečenica čitana tijekom bacanja",
+      "Novi sport",
+      "Prepis sezone"
+    ],
+    "e": "Upute koje djeluju već su u tijelu. Ne odlomak."
+  },
+  "ba-d24": {
+    "p": "Agonist rotacije trupa prema bacanju dešnjaka najbliži je:",
+    "c": [
+      "Samo lijevom tibialis anterioru",
+      "Desnom unutarnjem kosom mišiću i lijevom vanjskom kosom mišiću (kosi mišići kao par)",
+      "Samo desnim ekstenzorima ručnog zgloba",
+      "Samo gornjem trapezu"
+    ],
+    "e": "Kosa omča. Ako kasni, rame izmišlja rotaciju koju je trebalo primiti."
+  },
+  "ba-d25": {
+    "p": "Obdukcija nakon spašenog bacanja dio je vještine jer:",
+    "c": [
+      "Nazivi su kulisa",
+      "Snimka zamjenjuje tijelo",
+      "Atlas može uvježbati nazive, ali sinergiju i dalje treba osjetiti namjerno, najprije sporo pa brzo",
+      "Ligamenti uče iz tišine"
+    ],
+    "e": "Imenuj, spora proba, zatim brzina. Preskakanje obdukcije ostavlja staru sinergiju na čelu."
+  },
+  "ba-d26": {
+    "p": "Zatvorena naspram otvorene petlje u jednom bacanju:",
+    "c": [
+      "Cijelo bacanje je jedno ili drugo",
+      "Petlje se ne mogu miješati",
+      "Vid odlučuje naziv",
+      "Lansiranje je uglavnom otvorena petlja; pogreške postavljanja zatvorena su petlja na preostaloj latenciji"
+    ],
+    "e": "Ne biraj jednu riječ za 600 ms bacanja. Rastavi sat."
+  },
+  "ba-d27": {
+    "p": "Koja vježba izvan zaslona vježba rasterećenje valgusa bez koplja?",
+    "c": [
+      "Bočni poskok na jednoj nozi, zaustavi doskok, imenuj je li se koljeno pomaknulo prema unutra, zatim ponovno ukruti abduktore kuka i stopalo bez gledanja dolje",
+      "Gledati doskoke",
+      "Čitati o MCL-u",
+      "Sjediti i zamišljati valgus"
+    ],
+    "e": "Poremeti, imenuj, ispravi. Gledanje dolje pretvara je u vježbu vida."
+  },
+  "ba-d28": {
+    "p": "Ako se curenje imenuje «rame» kad god manšeta boli:",
+    "c": [
+      "Lanac se prolazi ispravno",
+      "Često se imenuje simptom; najprije provjeri rotaciju trupa i lopaticu",
+      "Stopalo ne može curiti",
+      "Bol uvijek označuje motor"
+    ],
+    "e": "Distalna bol, proksimalno curenje zadana je hipoteza. Pobijaj je redom."
+  },
+  "ba-d29": {
+    "p": "Recipročna inhibicija pogrešan je alat pri poskliznuću postavljanja jer:",
+    "c": [
+      "Postavljanje treba brzinu više nego krutost",
+      "Vid to zabranjuje",
+      "Posao je krutost — kokontrakcija, ne agonist uključen / antagonist isključen",
+      "Golgijevi organi zabranjuju sav mišić"
+    ],
+    "e": "Brzina traži recipročnu inhibiciju. Koljeno koje propada traži obje strane uključene."
+  },
+  "ba-d30": {
+    "p": "Napredna operacija jest:",
+    "c": [
+      "Imenovanje sporta",
+      "Kupnja sprava",
+      "Gledanje više snimke",
+      "Odabir petlje, para i kompenzacije da curenje od 100 ms ima pripremljen odgovor"
+    ],
+    "e": "Nepopustljivo čitanje tijela: ako poskliznuće i dalje može srušiti zglob, sinergija nije gotova."
+  },
+  "ba-t1": {
+    "p": "Poredaj prvih 100 ms nakon poskliznuća postavljenog stopala:",
+    "c": [
+      "Konferencija za novinare → san → bacanje",
+      "Aferentna salva → spinalno/cerebelarno ukrućenje → ponovno centriranje kuka/trupa → (možda) odgođena ruka",
+      "Najprije ruka, zatim primijetiti stopalo",
+      "Prepisati plan treninga"
+    ],
+    "e": "Osjeti, ukruti, obnovi bazu, zatim distalni lanac ako ostane vremena."
+  },
+  "ba-t2": {
+    "p": "Kontralateralni gluteus medius nakon bočnog poskliznuća rabi se da:",
+    "c": [
+      "Mahne navijačima",
+      "Pomakne zdjelicu i parkira masu nad novom, užom bazom",
+      "Fleksira prste bacanja",
+      "Zatvori čeljust"
+    ],
+    "e": "Kontrola kuka u frontalnoj ravnini način je ponovnog centriranja bez drugog koraka."
+  },
+  "ba-t3": {
+    "p": "Ako se ruka aktivira po starom satu nakon poskliznuća, vjerojatna cijena jest:",
+    "c": [
+      "Ljepše bacanje",
+      "Curenje energije plus dodatni valgus ili zaostajanje ramena — distalni zglob pojede ono što podloga više ne daje",
+      "Automatski pravni imunitet",
+      "Dulji zalet koji dodjeljuje fizika"
+    ],
+    "e": "Stari tajming pretpostavlja staru silu podloge. Te sile više nema."
+  },
+  "ba-t4": {
+    "p": "Tremor mikrokirurga raste. Prvi potez zatvorene petlje jest:",
+    "c": [
+      "Jače pritiskati kroz prste",
+      "Proksimalni oslonac (podlaktica) i sporiji ciklus da propriocepcija stigne uhvatiti pogrešku",
+      "Zadržati dah do modrila",
+      "Okriviti sestru"
+    ],
+    "e": "Tremor je gori distalno i pod silom. Podupri i uspori petlju."
+  },
+  "ba-t5": {
+    "p": "Koji kanal nije sposoban unutar 100 ms?",
+    "c": [
+      "Spinalni refleks na istezanje",
+      "Cerebelarna usporedba",
+      "Potpuno ispričan kortikalni plan cijelog bacanja",
+      "Ukrućenje gležnja kratke latencije"
+    ],
+    "e": "Pripovijedanje je sporo. Refleks i mali mozak kratka su posada."
+  },
+  "ba-t6": {
+    "p": "Kinetički lanac, od podloge do sprave. Uobičajeni redoslijed jest:",
+    "c": [
+      "Šaka → stopalo",
+      "Podloga → noga → kuk → trup → rame → ruka → sprava",
+      "Oči → uši → sprava",
+      "Sprava → podloga, uvijek najprije"
+    ],
+    "e": "Od proksimalnog prema distalnom. Obrne li se, račun plaćaju mali zglobovi."
+  },
+  "ba-t7": {
+    "p": "«Pripremljena sinergija» znači:",
+    "c": [
+      "Pjesmu",
+      "Pohranjenu kombinaciju mišićnih uključenja koja se može pokrenuti kao cjelina kad stigne obrazac poskliznuća",
+      "Novu zamisao svaki put",
+      "Porezni obrazac"
+    ],
+    "e": "Simfonija se ne može sastaviti u 80 ms. Može se odsvirati pripremljeni akord."
+  },
+  "ba-t8": {
+    "p": "Nakon što je bacanje spašeno, korak učenja jest:",
+    "c": [
+      "Zaboraviti",
+      "Imenovati zglob koji je curio i uvježbati sinergiju sporo, zatim brzinom — obdukcija je dio vještine",
+      "Samo kupiti teže koplje",
+      "Prekinuti sav rad donjeg dijela tijela"
+    ],
+    "e": "Atlas može uvježbati nazive. Tijelo i dalje mora namjerno osjetiti sinergiju."
+  },
+  "ba-t9": {
+    "p": "Odgovor ukrućenja gležnja od 40 ms nakon poskliznuća nose:",
+    "c": [
+      "Spinalne petlje kratke latencije hranjene vretenima, ne novi ispričani plan",
+      "Voljna uputa od 180 ms",
+      "Vidni korteks kao jedini put",
+      "Rečenica nakon pokušaja"
+    ],
+    "e": "Desetci milisekundi su spinalni. Stotine su voljne."
+  },
+  "ba-t10": {
+    "p": "Tiho postavljanje, tih kuk, kasni trup, ljuta manšeta. Curenje koje treba imenovati jest:",
+    "c": [
+      "Stopalo",
+      "Trup — manšeta je distalno od tišine",
+      "Masa sprave",
+      "Oštrina vida"
+    ],
+    "e": "Prođi lanac. Prvi nijemi motor. Bol nije motor po zadanoj pretpostavci."
+  },
+  "ba-t11": {
+    "p": "Pripremljena sinergija za bočno poskliznuće postavljanja, redom:",
+    "c": [
+      "Ruka, zatim govor, zatim stopalo",
+      "Zanemariti stopalo, zatim ruka",
+      "Ukruti potporni ud → kontralateralni abduktori kuka ponovno centriraju zdjelicu → odgodi ruku ako je sila reakcije podloge pala",
+      "Plan sezone, zatim odmor"
+    ],
+    "e": "Osjeti, ukruti, obnovi bazu, zatim distalni lanac ako ostane vremena."
+  },
+  "ba-t12": {
+    "p": "Transkortikalni refleks duge petlje rizična je oklada u prozoru postavljanja od 80 ms jer:",
+    "c": [
+      "Uvijek je brži od spinalnog",
+      "Ne postoji",
+      "Ne može ukrutiti mišić",
+      "Latencija mu često premašuje prozor koji još štiti MCL"
+    ],
+    "e": "Najprije kratka petlja. Duga je bonus ako bacanje još traje."
+  },
+  "ba-t13": {
+    "p": "Odgađanje ruke nakon izgubljene sile reakcije podloge djeluje samo ako:",
+    "c": [
+      "Trup i latissimus doista preuzmu ekscentričnu zamjenu prije nego što se ruka aktivira",
+      "Ruka okine po starom satu",
+      "Stopalo se zanemari",
+      "Uputa je novi odlomak"
+    ],
+    "e": "Razmjena sile traži razmjenu vremena."
+  },
+  "ba-t14": {
+    "p": "Doskok na jednoj nozi dok se koljeno pomiče medijalno: prva korekcija jest:",
+    "c": [
+      "Opustiti kuk",
+      "Ponovno ukrutiti stopalo i koljeno i pogurati zdjelicu nad stopalo gluteusom mediusom — ne dopustiti da MCL preuzme valgus",
+      "Aktivirati suprotnu ruku po starom satu",
+      "Gledati koljeno kao pravilo"
+    ],
+    "e": "Ukruti, ponovno centriraj. Gledanje je sporije od petlje koja treba."
+  },
+  "ba-t15": {
+    "p": "Eferentna kopija prepoznaje poskliznuće kao:",
+    "c": [
+      "Odmor",
+      "Novi sport",
+      "Nepodudaranje predviđene i stvarne propriocepcije",
+      "Promjenu pisanog cilja"
+    ],
+    "e": "Predviđeni osjet minus stvarni osjet. Poskliznuće je ostatak."
+  },
+  "ba-t16": {
+    "p": "Protokol izvan zaslona koji vježba imenovanje curenja u pregibu:",
+    "c": [
+      "Gledati pregibe",
+      "Čitati o kukovima",
+      "Upisivati bez pregiba",
+      "Pregib sa štapom na kralježnici, oči na oznaci, ne na podu; stani na prvom zglobu koji napusti štap i imenuj ga"
+    ],
+    "e": "Štap je osjet. Gledanje u pod pretvara zadatak u vidni."
+  },
+  "ba-t17": {
+    "p": "Zašto je manšeta loš motor za servis:",
+    "c": [
+      "Mala je i distalna; treba primiti tajming trupa i lopatice, ne izmišljati ga",
+      "Ne može se kontrahirati",
+      "Proksimalna je kuku",
+      "Javlja boju"
+    ],
+    "e": "Mali zglobovi plaćaju račun kad su veliki nijemi."
+  },
+  "ba-t18": {
+    "p": "Agonist/antagonist na laktu bacanja u kasnom zatezanju:",
+    "c": [
+      "Samo koncentrični triceps",
+      "Biceps i drugi fleksori ekscentrično koče zabačaj dok se bacanje još opterećuje",
+      "Oba nijema",
+      "Samo ekstenzori ručnog zgloba"
+    ],
+    "e": "Kasno zatezanje ekscentrično je hvatanje. Propusti li se, plaća ulnarni kolateralni ligament."
+  },
+  "ba-t19": {
+    "p": "Mikrokirurg koji ubrzava da «prođe kroz» tremor:",
+    "c": [
+      "Zatvara petlju",
+      "Podupire proksimalni segment",
+      "Otvara petlju i diže distalnu silu — oboje pogoršava tremor",
+      "Dobro rabi aktivaciju vretena"
+    ],
+    "e": "Uspori i podupri. Brzina je pogrešna kompenzacija."
+  },
+  "ba-t20": {
+    "p": "Obrnuti lanac (najprije ruka, kuk zadnji) i vjerojatna cijena jest:",
+    "c": [
+      "Dulji zalet koji dodjeljuje fizika",
+      "Automatska zaštita UCL-a",
+      "Bolja sila reakcije podloge",
+      "Distalni zglobovi izmišljaju silu koju su trebali primiti; lakat i rame plaćaju račun"
+    ],
+    "e": "Od proksimalnog prema distalnom nije slogan. To je tko plaća."
+  },
+  "ba-t21": {
+    "p": "Zatvoreni kinetički lanac ne povlači zatvorenu petlju jer:",
+    "c": [
+      "Čučanj se i dalje može lansirati kao brzi obrazac otvorene petlje; petlja je o povratnoj sprezi, lanac o fiksnom stopalu",
+      "Pojmovi su istoznačnice",
+      "Čučanj ne može rabiti vretena",
+      "Slobodno stopalo zabranjuje svaki osjet"
+    ],
+    "e": "Mehanika naspram upravljanja. Drži riječi odvojeno."
+  },
+  "ba-t22": {
+    "p": "Koja je vježba izvan zaslona zapravo otvorena petlja za tijelo?",
+    "c": [
+      "Stajanje na jednoj nozi s dodirom, uz imenovanje ljuljanja",
+      "Samo gledanje bacanja na snimci — vretena se nikad ne aktiviraju",
+      "Pregib zatvorenih očiju sa štapom",
+      "Spor pregibač uz imenovanje agonista i antagonista"
+    ],
+    "e": "Snimka vježba oči. Tijelo nije u petlji."
+  },
+  "ba-t23": {
+    "p": "Kontralateralni gluteus medius kasni; koljeno postavljanja već je u valgusu. Posao od 100 ms jest:",
+    "c": [
+      "Izmisli novi plan sezone",
+      "Aktivirati ruku ranije",
+      "Ukruti ono što je još dostupno i prekini dodatni valgus; ne dodaj distalnu brzinu po starom satu",
+      "Opustiti potporni ud"
+    ],
+    "e": "Kuk se ne može premotati. I dalje se može odbiti da bude gore."
+  },
+  "ba-t24": {
+    "p": "Obrazac poskliznuća koji treba pokrenuti ukrućenje postavljanja jest:",
+    "c": [
+      "Rečenica nakon pokušaja",
+      "Promjena sporta",
+      "Pisani odlomak",
+      "Neočekivano produljenje na plantarnom i medijalnom dijelu koljena plus pad očekivane sile reakcije podloge"
+    ],
+    "e": "Sinergiju pokreće osjet, ne govor."
+  },
+  "ba-t25": {
+    "p": "Uvježbavanje imenovane sinergije najprije sporo pa brzo djeluje jer:",
+    "c": [
+      "Pripremljena cjelina mora se ugraditi brzinom koju petlja još može ispravljati, zatim stisnuti u prozor od 100 ms",
+      "Spora vježba ne može se prenijeti",
+      "Prenosi se samo snimka",
+      "Ligamenti pohranjuju nazive"
+    ],
+    "e": "Ugradi pod zatvorenom petljom, zatim ubrzaj dok ne postane automatska cjelina."
+  },
+  "ba-t26": {
+    "p": "Koji je antagonistički par frontalne ravnine za bočno poskliznuće?",
+    "c": [
+      "Biceps / triceps",
+      "Abduktori kuka (gluteus medius) naspram aduktora, plus invertori/evertori na stopalu",
+      "Samo fleksori / ekstenzori ručnog zgloba",
+      "Samo gornji trapez / donji trapez"
+    ],
+    "e": "Propadanje je frontalno. Par koji ga hvata živi u kuku i stopalu."
+  },
+  "ba-t27": {
+    "p": "Ljuljanje gležnja plesača, oči zatvorene, prvi imenovani zglob jest gležanj. Korekcija jest:",
+    "c": [
+      "Gledati stopalo kao pravilo",
+      "Promijeniti glazbeni komad",
+      "Ukrutiti peroneuse i tibialis bez gledanja, zatim provjeriti je li kuk zapravo bio curenje",
+      "Flektirati prste"
+    ],
+    "e": "Imenovan je gležanj. Provjeri: ponekad je gležanj simptom tihog kuka."
+  },
+  "ba-t28": {
+    "p": "Koja je tvrdnja napredno pravilo zatvorene petlje?",
+    "c": [
+      "Uvijek okini po starom satu",
+      "Uvijek opusti postavljanje",
+      "Uvijek jače pritiskaj distalno",
+      "Osjeti, ukruti, ponovno centriraj, odgodi distalno ako je sila reakcije podloge pala; ne pripovijedaj novo bacanje"
+    ],
+    "e": "Četiri glagola. To je protokol od 100 ms."
+  },
+  "ba-t29": {
+    "p": "Naprezanje UCL-a u bacanju najviše raste kad:",
+    "c": [
+      "Trup kasni, a ruka je na vrijeme — lakat izmišlja manjkajući moment",
+      "Postavljanje je kruto i kuk je na vrijeme",
+      "Lopatica se na vrijeme rotira prema gore",
+      "Latissimus preuzima ekscentrično opterećenje na odgođenoj ruci"
+    ],
+    "e": "Kasni trup + ruka na vrijeme = račun lakta. To je curenje u jednoj rečenici."
+  },
+  "ba-t30": {
+    "p": "Napredni odgovor gotov je kad:",
+    "c": [
+      "Imenuje poznatog sportaša",
+      "Poskliznuće od 100 ms više nema neimenovan zglob, neodabranu petlju ni neodabranu kompenzaciju",
+      "Dug je",
+      "Rabi latinski"
+    ],
+    "e": "Nepopustljivo čitanje tijela. Ako poskliznuće i dalje može srušiti tijelo, nije gotovo."
+  }
+}

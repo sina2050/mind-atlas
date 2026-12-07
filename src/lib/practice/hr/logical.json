@@ -1,0 +1,1802 @@
+{
+  "me-d1": {
+    "p": "Dedukcija je:",
+    "c": [
+      "Izvođenje zaključka koji mora slijediti ako su premise istinite",
+      "Nagađanje sljedećeg slučaja iz uzorka",
+      "Imenovanje osjećaja o broju",
+      "Usrednjavanje dvaju mjerenja"
+    ],
+    "e": "Dedukcija ostaje unutar premisa. Ako su one istinite, zaključak ne može zatajiti."
+  },
+  "me-d2": {
+    "p": "Indukcija je:",
+    "c": [
+      "Dokaz koji ne može zatajiti",
+      "Skok od promatranih slučajeva prema široj ili kasnijoj tvrdnji",
+      "Preimenovanje varijable",
+      "Nabrajanje svih djelitelja od n"
+    ],
+    "e": "Indukcija poopćuje. Sljedeći slučaj već ne stoji u premisama."
+  },
+  "me-d3": {
+    "p": "Invarijanta je:",
+    "c": [
+      "Broj koji se uvijek mijenja",
+      "Nagađanje za koje se nadaš da je istinito",
+      "Svojstvo koje ostaje istinito kroz svaki slučaj procesa",
+      "Posljednji redak računa"
+    ],
+    "e": "Imenuj ono što se ne može pokvariti. Aritmetika je tada primjer te tvrdnje."
+  },
+  "me-d4": {
+    "p": "Afirmacija konsekventa pogreška je u:",
+    "c": [
+      "Ako P, onda Q; P; dakle Q",
+      "Ako P, onda Q; ne Q; dakle ne P",
+      "P i Q; dakle P",
+      "Ako P, onda Q; Q; dakle P"
+    ],
+    "e": "Q može vrijediti iz drugih razloga. Iz P→Q i Q ne smiješ zaključiti P."
+  },
+  "me-d5": {
+    "p": "Istodobni rast prodaje sladoleda i utapanja pokazuje:",
+    "c": [
+      "Korelaciju koja ne mora biti uzrok",
+      "Da sladoled uzrokuje utapanje",
+      "Da utapanje uzrokuje prodaju sladoleda",
+      "Da oba niza ne mogu biti stvarna"
+    ],
+    "e": "Zajedničko gibanje jest korelacija. Uzročnu strelicu još treba obrazložiti."
+  },
+  "me-d6": {
+    "p": "„Moraš imati 18 godina da bi glasao” čini 18 godina:",
+    "c": [
+      "Dovoljnim uvjetom za glasovanje",
+      "Nužnim uvjetom za glasovanje, samim po sebi nedovoljnim",
+      "Dokazom da svaki osamnaestogodišnjak glasa",
+      "Uzrokom kalendarske dobi"
+    ],
+    "e": "Bez 18 godina ne možeš glasati. S 18 još možeš nemati državljanstvo ili upis u birački popis."
+  },
+  "me-d7": {
+    "p": "Konfounder je:",
+    "c": [
+      "Ishod koji si se nadao vidjeti",
+      "Nedostajući redak u tablici",
+      "Treća varijabla koja pokreće obje od dviju koreliranih stvari",
+      "Pogreška zaokruživanja u zbroju"
+    ],
+    "e": "Zajednički uzrok otvara dvije cijevi i oponaša izravnu strelicu."
+  },
+  "me-d8": {
+    "p": "Selekcijska pristranost pogreška je kad:",
+    "c": [
+      "Slučajno dodijeliš tretman",
+      "Izmjeriš svakoga u navedenoj populaciji",
+      "Imenuješ konfoundera prije nego što pogledaš",
+      "Proučavaš samo ljude koji već pokazuju ishod"
+    ],
+    "e": "Uvjetovanje na ishodu (ili na tome tko je ušao u uzorak) iskrivljuje povezanost."
+  },
+  "me-d9": {
+    "p": "Uzročni graf je:",
+    "c": [
+      "Crtež toga koje varijable utječu na koje",
+      "Stupčasti grafikon prosjeka skupina",
+      "Popis rječničkih definicija",
+      "Raspored sjedenja za sastanak"
+    ],
+    "e": "Strelice su modelirani uzroci. Slika je tvrdnja, ne ukras."
+  },
+  "me-d10": {
+    "p": "U problemu ormarića ormarić n preklapa se jednom po svakom:",
+    "c": [
+      "Prostom broju manjem od n",
+      "Pozitivnom djelitelju od n",
+      "Parnom broju manjem od n",
+      "Kvadratu manjem od n"
+    ],
+    "e": "Prolaz k pogađa n točno kad k dijeli n. Broj preklapanja = broj djelitelja."
+  },
+  "me-d11": {
+    "p": "Modus ponens je:",
+    "c": [
+      "Ako P, onda Q; Q; dakle P",
+      "Ako P, onda Q; ne P; dakle ne Q",
+      "Ako P, onda Q; P; dakle Q",
+      "P ili Q; dakle P"
+    ],
+    "e": "Iz implikacije i njezina antecedenta slijedi konsekvent."
+  },
+  "me-d12": {
+    "p": "Jedan crni labud nasuprot „svi su labudovi bijeli”:",
+    "c": [
+      "Potvrđuje pravilo kontrastom",
+      "Sam je indukcija",
+      "Dedukcija je iz pravila",
+      "Pobija univerzalnu tvrdnju"
+    ],
+    "e": "Univerzalnu tvrdnju ubija jedan protuprimjer."
+  },
+  "me-d13": {
+    "p": "Postojanje rješenja samo po sebi ne daje:",
+    "c": [
+      "Jedinstvenost tog rješenja",
+      "Broj koji treba izračunati",
+      "Premisu od koje se kreće",
+      "Dijagram postave"
+    ],
+    "e": "„Barem jedno” nije „točno jedno”. Još treba argument sudara."
+  },
+  "me-d14": {
+    "p": "Neovisna bacanja novčića znače da niz glava:",
+    "c": [
+      "Čini da pismo dospijeva u sljedećem bacanju",
+      "Ne mijenja vjerojatnost sljedećeg bacanja",
+      "Dokazuje da je novčić pristran",
+      "Završava pokus"
+    ],
+    "e": "Neovisnost: prošlo bacanje nije uzrok sljedećega."
+  },
+  "me-d15": {
+    "p": "Kontrapozicija od „ako P, onda Q” jest:",
+    "c": [
+      "Ako Q, onda P",
+      "Ako P, onda ne Q",
+      "Ako ne Q, onda ne P",
+      "P i Q"
+    ],
+    "e": "¬Q→¬P ista je tvrdnja kao P→Q. Obrat Q→P nije."
+  },
+  "me-d16": {
+    "p": "Istrošene cipele i bol u leđima koji se javljaju zajedno mogu biti:",
+    "c": [
+      "Dokaz da cipele uzrokuju bol u leđima",
+      "Dokaz da bol u leđima uzrokuje trošenje cipela",
+      "Nepovezani po definiciji korelacije",
+      "Obrnuta uzročnost ili zajednički uzrok — korelacija još nije smjer"
+    ],
+    "e": "Zajedničko gibanje ne bira strelicu. Vrućina, dob ili posao mogu stajati iza obojega."
+  },
+  "me-d17": {
+    "p": "Dovoljan uvjet za Q jest takav P da:",
+    "c": [
+      "Ako P vrijedi, Q mora vrijediti",
+      "Q može vrijediti samo ako vrijedi P",
+      "P i Q dva su imena za jednu činjenicu",
+      "Poznato je da je P lažan"
+    ],
+    "e": "Dovoljnost je P→Q. Nužnost je Q→P, tj. Q samo ako P."
+  },
+  "me-d18": {
+    "p": "Nužan uvjet za Q jest takav P da:",
+    "c": [
+      "Sam P prisiljava Q",
+      "Q ne može vrijediti osim ako vrijedi P",
+      "P je izmjereni broj",
+      "Q je uzrok od P"
+    ],
+    "e": "Nema Q bez P. P još ne mora biti dovoljan da proizvede Q."
+  },
+  "me-d19": {
+    "p": "Najčišći test tvrdnje „X uzrokuje Y” jest:",
+    "c": [
+      "Pitati ljude koji već imaju Y jesu li učinili X",
+      "Gledati da se X i Y zajedno kreću u zapisima",
+      "Namjerno promijeniti X i vidjeti kreće li se Y",
+      "Definirati X kao isto što i Y"
+    ],
+    "e": "Intervencija plus usporedba. Odabir po Y, ili puko suživot, nije taj test."
+  },
+  "me-d20": {
+    "p": "Ormarić završava otvoren akko je preklopljen neparan broj puta akko:",
+    "c": [
+      "Ima parnu oznaku",
+      "Prost je",
+      "Veći je od polovice reda",
+      "Potpuni je kvadrat"
+    ],
+    "e": "Djelitelji se sparuju kao (a, n/a) osim kad je a=√n. Samo kvadrati imaju neparan broj."
+  },
+  "me-d21": {
+    "p": "Dedukcija, za razliku od indukcije:",
+    "c": [
+      "Ne može ići dalje od onoga što premise već sadrže",
+      "Uvijek predviđa sljedeći izlazak sunca",
+      "Treba anketu slučajeva",
+      "Vrsta je prosjeka"
+    ],
+    "e": "Ako zaključak treba novi skok, korak nije bio dedukcija."
+  },
+  "me-d22": {
+    "p": "Induktivna tvrdnja može biti:",
+    "c": [
+      "Sigurna čim je uzorak velik",
+      "Lažna čak i kad je svaki promatrani slučaj odgovarao",
+      "Isti predmet kao dokaz",
+      "Otporna na protuprimjere"
+    ],
+    "e": "Podudaranje dosad nije jamstvo. Jedan novi slučaj još može slomiti skok."
+  },
+  "me-d23": {
+    "p": "Pacijenti u bolnici izgledaju bolesnije od javnosti. Tu usporedbu iskrivljuje:",
+    "c": [
+      "Dovršen dokaz",
+      "Invarijanta parnosti",
+      "Selekcija: uzorkovao si ljude već dovoljno bolesne da budu primljeni",
+      "Nedostajući djelitelj od n"
+    ],
+    "e": "Uzorak nije populacija. Prijam je filtar."
+  },
+  "me-d24": {
+    "p": "„Ako pada kiša, ulica je mokra. Ulica je mokra. Dakle, padala je kiša.” Imenovana pogreška jest:",
+    "c": [
+      "Modus ponens",
+      "Modus tollens",
+      "Negiranje antecedenta",
+      "Afirmacija konsekventa"
+    ],
+    "e": "Mokroća je tretirana kao da imenuje svoj uzrok. Drugi uzroci moče ulicu."
+  },
+  "me-d25": {
+    "p": "Vrućina koja pokreće i prodaju sladoleda i plivanje (pa utapanja) jest:",
+    "c": [
+      "Konfounder — zajednički uzrok obaju promatranih nizova",
+      "Dokaz da je sladoled uzročan",
+      "Dedukcija iz broja utapanja",
+      "Invarijanta procesa ormarića"
+    ],
+    "e": "Dva učinka vrućine koreliraju međusobno. Nijedan ne mora uzrokovati drugi."
+  },
+  "me-d26": {
+    "p": "Zašto prolaz k preklapa ormarić n?",
+    "c": [
+      "Jer je k prost",
+      "Jer k dijeli n",
+      "Jer je n kvadrat",
+      "Jer je k paran"
+    ],
+    "e": "„Svaki k-ti ormarić” točno su višekratnici od k, tj. oni n koje k dijeli."
+  },
+  "me-d27": {
+    "p": "Slučajna dodjela rabi se jer:",
+    "c": [
+      "Čini da se svi oporave",
+      "Uklanja potrebu da se mjeri Y",
+      "Prekida vezu od konfoundera do toga tko dobiva tretman",
+      "Dokazuje da Y uzrokuje X"
+    ],
+    "e": "Ako se tretman dodjeljuje novčićem, pozadinski uzroci od Y više ne biraju X."
+  },
+  "me-d28": {
+    "p": "„Svi parni brojevi djeljivi su s 4” ubija:",
+    "c": [
+      "Velik paran broj koji je djeljiv s 4",
+      "Dokaz da neki parni brojevi prolaze",
+      "Dijagram parnog broja",
+      "Jedan paran, poput 6, koji nije djeljiv s 4"
+    ],
+    "e": "Jedan protuprimjer pobija univerzalnu tvrdnju. 6 je paran i 6=4×1+2."
+  },
+  "me-d29": {
+    "p": "Prije nego što brojiš koliko ormarića završava otvoreno, najprije trebaš:",
+    "c": [
+      "Iskazati invarijantu: otvoren akko je broj ormarića kvadrat",
+      "Zbrojiti brojeve ormarića",
+      "Pogoditi polovicu njih",
+      "Otvoriti samo ormarić 1"
+    ],
+    "e": "Dokaži zašto, pa broji. Popis kvadrata primjer je, ne načelo."
+  },
+  "me-d30": {
+    "p": "„Bilo je kašnjenja i prekoračenja” u usporedbi s „kašnjenje je uzrokovalo prekoračenja”:",
+    "c": [
+      "Kaže istu stvar dvaput",
+      "Prvo je suživot; drugo je uzročna tvrdnja",
+      "Prvo je već dokaz",
+      "Oboje su preklapanja ormarića"
+    ],
+    "e": "„I” ne obvezuje na strelicu. Uzrok treba uzročni glagol ili test."
+  },
+  "me-t1": {
+    "p": "Koji je argument dedukcija?",
+    "c": [
+      "Svi su sisavci toplokrvni; kit je sisavac; kit je toplokrvan",
+      "Vidio sam tri bijela labuda, pa je sljedeći bijel",
+      "Prodaja je rasla, pa ju je oglas uzrokovao",
+      "Ova dva niza kreću se zajedno, pa jedan uzrokuje drugi"
+    ],
+    "e": "Zaključak je već u premisama. Nema skoka na novi slučaj ni na uzrok."
+  },
+  "me-t2": {
+    "p": "Koji je argument indukcija?",
+    "c": [
+      "Ako je a=b i b=c, onda je a=c",
+      "Svaka je zima dosad ovdje bila hladna, pa će i sljedeća zima biti hladna",
+      "Kvadrat ima četiri stranice",
+      "P i Q, dakle P"
+    ],
+    "e": "Prošle zime uzorak su. Sljedeća zima novi je slučaj."
+  },
+  "me-t3": {
+    "p": "Koja rečenica imenuje invarijantu?",
+    "c": [
+      "Isprobat ću neke brojeve",
+      "Odgovor je vjerojatno paran",
+      "Veličina koja mora ostati istinita nakon svakog koraka procesa",
+      "Najprije zbroji, pa objasni"
+    ],
+    "e": "Invarijanta je očuvano svojstvo, ne slutnja i ne postupak."
+  },
+  "me-t4": {
+    "p": "„Ako je alarm aktiviran, zvoni. Zvonio je. Dakle, bio je aktiviran.” To je:",
+    "c": [
+      "Valjani modus ponens",
+      "Valjani modus tollens",
+      "Negiranje antecedenta",
+      "Afirmacija konsekventa"
+    ],
+    "e": "Zvono je tretirano kao da ga može proizvesti samo aktiviranje."
+  },
+  "me-t5": {
+    "p": "Dva niza koja rastu zajedno:",
+    "c": [
+      "Korelirani su; uzrok još treba pokazati",
+      "Moraju imati izravnu uzročnu strelicu od prvoga prema drugomu",
+      "Ne mogu dijeliti treći uzrok",
+      "Dokazuju da prvi uzrokuje drugi"
+    ],
+    "e": "Korelacija je opažanje. Uzrok je daljnja tvrdnja."
+  },
+  "me-t6": {
+    "p": "Kisik je nužan za vatru. To znači:",
+    "c": [
+      "Sam kisik uvijek zapali vatru",
+      "Nema vatre bez kisika; kisik sam po sebi nije dovoljan",
+      "Vatra je nužna za kisik",
+      "Dovoljnost i nužnost ista su relacija"
+    ],
+    "e": "Nužnost je „samo ako”. Gorivo i toplina još su potrebni."
+  },
+  "me-t7": {
+    "p": "Bogatstvo koje podiže i broj knjiga i rezultate testova jest:",
+    "c": [
+      "Ishod koji se mjeri",
+      "Preklapanje ormarića",
+      "Konfounder korelacije knjige–rezultati",
+      "Dokaz da knjige ne mogu biti važne"
+    ],
+    "e": "Bogatstvo → knjige i bogatstvo → rezultati. Izravna strelica knjige→rezultati još nije pokazana."
+  },
+  "me-t8": {
+    "p": "Zvati samo ljude koji su se već oporavili i pitati jesu li uzeli lijek jest:",
+    "c": [
+      "Slučajna dodjela",
+      "Intervencija na lijeku",
+      "Dovršen uzročni graf",
+      "Selekcija po ishodu"
+    ],
+    "e": "Uzorkovao si Y=oporavljen. Iz tog popisa ne možeš čitati uzrok oporavka."
+  },
+  "me-t9": {
+    "p": "U uzročnom grafu strelica X→Y znači:",
+    "c": [
+      "X je modeliran kao uzrok od Y",
+      "X i Y ista su varijabla",
+      "Y je definicija od X",
+      "Dva niza samo su imenovana"
+    ],
+    "e": "Strelica je uzročna tvrdnja. Odsutnost strelice također je tvrdnja."
+  },
+  "me-t10": {
+    "p": "Deset ormarića počinje zatvoreno; prolaz k preklapa svaki k-ti. Otvoreni na kraju:",
+    "c": [
+      "Svih deset",
+      "Kvadrati 1, 4, 9",
+      "Parni ormarići",
+      "Samo ormarić 10"
+    ],
+    "e": "Kvadrati među 1..10 jesu 1, 4, 9. Samo oni imaju neparan broj djelitelja."
+  },
+  "me-t11": {
+    "p": "Iz „ako P, onda Q” i P smiješ zaključiti:",
+    "c": [
+      "Ne Q",
+      "Ne P",
+      "Q",
+      "Ako Q, onda P"
+    ],
+    "e": "Modus ponens. Obrat je druga rečenica."
+  },
+  "me-t12": {
+    "p": "Jedan protuprimjer univerzalnoj tvrdnji „svi A jesu B”:",
+    "c": [
+      "Ostavlja univerzalnu tvrdnju na snazi",
+      "Dokazuje drugu univerzalnu tvrdnju na njezinu mjestu",
+      "Sam je indukcija iz A",
+      "Pobija je"
+    ],
+    "e": "„Svi” znači svaki. Jedan promašaj i „svi” je lažno."
+  },
+  "me-t13": {
+    "p": "Pokazati da postoji barem jedno rješenje jest:",
+    "c": [
+      "Postojanje, što nije jedinstvenost",
+      "Jedinstvenost",
+      "Konfounder",
+      "Selekcijska pristranost"
+    ],
+    "e": "Barem jedno ≠ točno jedno. Oboje treba obrazložiti ako si tvrdio oboje."
+  },
+  "me-t14": {
+    "p": "Pošten novčić upravo je pao na glavu četiri puta. Sljedeće bacanje jest:",
+    "c": [
+      "Sigurno pismo",
+      "Još 1/2 ako su bacanja neovisna",
+      "Sigurno glava",
+      "Nedefinirano kao vjerojatnost"
+    ],
+    "e": "Nema pamćenja. Niz nije ni kočnica ni motor."
+  },
+  "me-t15": {
+    "p": "¬Q→¬P jest:",
+    "c": [
+      "Obrat od P→Q",
+      "Inverz od P→Q, i ekvivalentan obratu",
+      "Kontrapozicija od P→Q, i njoj ekvivalentna",
+      "Konjunkcija P i Q"
+    ],
+    "e": "Kontrapozicija čuva istinu. Obrat i inverz ne čuvaju je."
+  },
+  "me-t16": {
+    "p": "Ljudi koji vježbaju imaju manju težinu. Jedan suparnik tvrdnji „vježbanje uzrokuje gubitak težine” jest:",
+    "c": [
+      "Invarijanta ormarića",
+      "Broj djelitelja",
+      "Dedukcija iz definicije",
+      "Ljudi koji su već lakši biraju vježbati (obrnuta uzročnost ili selekcija)"
+    ],
+    "e": "Strelica može ići u drugu stranu, ili treća varijabla može birati oboje."
+  },
+  "me-t17": {
+    "p": "Biti kvadrat dovoljno je za neparan broj djelitelja. To znači:",
+    "c": [
+      "Ako je n kvadrat, broj djelitelja je neparan",
+      "Postoje samo kvadrati",
+      "Neparan broj ne prisiljava ništa o n",
+      "Kvadrati moraju biti parni"
+    ],
+    "e": "Dovoljno = smjer „ako”. Kvadrati → neparan broj."
+  },
+  "me-t18": {
+    "p": "Djeljivost s 4 dovoljna je za parnost, ali nije nužna, jer:",
+    "c": [
+      "Svaki paran broj djeljiv je s 4",
+      "6 je paran i nije djeljiv s 4",
+      "4 je neparan broj",
+      "Nužnost i dovoljnost poklapaju se na ovom paru"
+    ],
+    "e": "4→paran vrijedi. Paran→djeljiv-s-4 pada na 6."
+  },
+  "me-t19": {
+    "p": "Opažanje da su se uzimači lijeka oporavili, bez kontrole, pada jer:",
+    "c": [
+      "Oporavak ne može nastupiti",
+      "Lijekovi se ne mogu imenovati",
+      "Nisi usporedio s onim što se događa bez lijeka",
+      "Uzorku je nedostajao broj ormarića"
+    ],
+    "e": "Uzrok treba kontrast. Netretirani put nedostajući je dio."
+  },
+  "me-t20": {
+    "p": "Ormarić 9 preklapa se u prolazima:",
+    "c": [
+      "2, 4 i 8",
+      "Samo prolaz 9",
+      "Samo prolazi 1 i 9",
+      "Prolazi 1, 3 i 9 — djelitelji od 9"
+    ],
+    "e": "Svaki djelitelj jedan je prolaz. Tri preklapanja, neparno, završava otvoren (počinje zatvoren)."
+  },
+  "me-t21": {
+    "p": "„Socrates je čovjek; svi su ljudi smrtni; dakle Socrates je smrtan” valjan je jer:",
+    "c": [
+      "Zaključak prisiljavaju premise",
+      "To je nagađanje o sutra",
+      "Smrtnost je anketirana u uzorku",
+      "Socrates je promatran mnogo dana"
+    ],
+    "e": "To je silogizam. Ne skače se na dodatni slučaj."
+  },
+  "me-t22": {
+    "p": "Sutrašnji izlazak sunca, izveden iz prošlih izlazaka, jest:",
+    "c": [
+      "Dedukcija iz definicije „izlazak sunca”",
+      "Indukcija: sljedeći slučaj nije unutar premisa",
+      "Uzročni graf bez varijabli",
+      "Preklapanje ormarića"
+    ],
+    "e": "Zapis ne sadrži sutra. Korak je induktivan."
+  },
+  "me-t23": {
+    "p": "Preživjeli u nesreći ispituju se o pojasevima. Ljudi koji nedostaju jesu:",
+    "c": [
+      "Konfounder po imenu vrućina",
+      "Invarijanta parnosti",
+      "Oni koji su umrli — uzorak je odabran po preživljavanju",
+      "Dovoljan uvjet za nesreću"
+    ],
+    "e": "Ako pojasevi mijenjaju tko živi, živi uzorak nije pošten prozor na pojaseve."
+  },
+  "me-t24": {
+    "p": "Mokre ulice ne dokazuju kišu jer:",
+    "c": [
+      "Kiša nikad ne moči ulicu",
+      "Implikacija od kiše prema mokroći ide unatrag",
+      "Mokroća je broj djelitelja",
+      "Drugi uzroci mogu smočiti ulicu — Q ne prisiljava P"
+    ],
+    "e": "Prskalice, puknuta cijev, poplava. Afirmacija konsekventa."
+  },
+  "me-t25": {
+    "p": "Zajednički uzrok od X i Y proizvodi:",
+    "c": [
+      "Korelaciju između X i Y bez potrebe za strelicom X→Y",
+      "Dokaz izravne strelice X→Y",
+      "Neovisnost X i Y",
+      "Jedinstveno brojčano rješenje"
+    ],
+    "e": "Dva učinka od Z kretat će se zajedno. To je obrazac konfoundera."
+  },
+  "me-t26": {
+    "p": "Djelitelji od 12 dolaze u parovima kao što su:",
+    "c": [
+      "Samo (1, 12)",
+      "(1, 12), (2, 6), (3, 4) — šest djelitelja, paran broj",
+      "(12, 12)",
+      "(5, 7)"
+    ],
+    "e": "Tri različita para, bez ponavljanja kvadratnog korijena. Paran broj, ormarić 12 završava zatvoren."
+  },
+  "me-t27": {
+    "p": "Kontrolna skupina tu je da:",
+    "c": [
+      "Učini da tretman izgleda uspješno",
+      "Zamijeni potrebu za slučajnom dodjelom",
+      "Pokaže što Y radi kad se X ne primjenjuje",
+      "Imenuje invarijantu od n"
+    ],
+    "e": "Kontrast je netretirani put. Bez njega imaš priču, ne test."
+  },
+  "me-t28": {
+    "p": "„Svi prosti brojevi su neparni.” Broj 2:",
+    "c": [
+      "Potvrđuje tvrdnju",
+      "Paran je, ali nije prost",
+      "Nije relevantan za tvrdnju o prostim brojevima",
+      "Protuprimjer je"
+    ],
+    "e": "2 je prost i paran. Univerzalna tvrdnja pada. (Popravljena tvrdnja ograničava se na proste > 2.)"
+  },
+  "me-t29": {
+    "p": "Razlog da se invarijanta iskaže najprije jest:",
+    "c": [
+      "Da kasniji broj bude primjer načela, ne nagađanje",
+      "Da se slučajevi posve preskoče",
+      "Da se izbjegnu brojevi",
+      "Da se imenuje konfounder prodaje"
+    ],
+    "e": "Korisna praksa: dokaži zašto, pa broji."
+  },
+  "me-t30": {
+    "p": "„Korelacija nije uzročnost” znači:",
+    "c": [
+      "Korelirani nizovi uopće nikad nemaju uzrok",
+      "Zajedničko gibanje samo po sebi ne bira uzročnu strelicu",
+      "Uzroci se ne mogu testirati",
+      "Uzročni grafovi su zabranjeni"
+    ],
+    "e": "Parola zabranjuje skok, ne kasniji test. Intervencija, mehanizam ili graf još imaju posla."
+  },
+  "mf-d1": {
+    "p": "Deset ormarića počinje zatvoreno. Prolaz k preklapa svaki k-ti ormarić. Koji ormarići završavaju otvoreni?",
+    "c": [
+      "Svi parni ormarići",
+      "Potpuni kvadrati: 1, 4, 9",
+      "Svi prosti",
+      "Samo ormarić 10"
+    ],
+    "e": "Ormarić se otvara ako je preklopljen neparan broj puta. Samo kvadrati imaju neparan broj djelitelja."
+  },
+  "mf-d2": {
+    "p": "Zašto nekvadrati imaju paran broj djelitelja?",
+    "c": [
+      "Jer su parni",
+      "Djelitelji dolaze u različitim parovima (a, n/a)",
+      "Jer su prosti",
+      "Jer je 2 paran"
+    ],
+    "e": "Parovi (2, 6) za 12, i tako dalje. Kvadrat ima jednog djelitelja sparenog sa samim sobom."
+  },
+  "mf-d3": {
+    "p": "Ako P, onda Q. Q je istinit. Što slijedi?",
+    "c": [
+      "P mora biti istinit",
+      "P može biti lažan — to je afirmacija konsekventa",
+      "P je nemoguć",
+      "Ne Q"
+    ],
+    "e": "Kiša implicira mokre ulice; mokre ulice ne impliciraju kišu."
+  },
+  "mf-d4": {
+    "p": "Što je indukcija, a ne dedukcija?",
+    "c": [
+      "Svi su ljudi smrtni; Socrates je čovjek; Socrates je smrtan",
+      "Sunce je izašlo svaki dan mog života, pa će izaći i sutra",
+      "Ako je a=b i b=c, onda je a=c",
+      "Kvadrat ima četiri prava kuta"
+    ],
+    "e": "Indukcija skače od promatranih slučajeva na sljedeći slučaj. Dedukcija ostaje unutar premisa."
+  },
+  "mf-d5": {
+    "p": "Prodaja sladoleda i utapanja rastu zajedno. Pravo sljedeće pitanje jest:",
+    "c": [
+      "Zabraniti sladoled",
+      "Koja treća varijabla (vrućina) može pokretati oboje?",
+      "Utapanja uzrokuju sladoled",
+      "Korelacija je lažna jer je pozitivna"
+    ],
+    "e": "Zajednički uzrok može proizvesti korelaciju bez izravne uzročne strelice."
+  },
+  "mf-d6": {
+    "p": "Zagonetka kaže da postoji jedinstven odgovor. Nađeš dva broja koji oba odgovaraju. Što je zakazalo?",
+    "c": [
+      "Aritmetika",
+      "Invarijanta jedinstvenosti — ograničenje nedostaje ili je krivo iskazano",
+      "Problem je o umjetnosti",
+      "Jedinstvenost se u matematici nikad ne rabi"
+    ],
+    "e": "Ako dva rješenja prežive, navedena ograničenja ne određuju predmet jednoznačno."
+  },
+  "mf-d7": {
+    "p": "Ormarić 12 počinje zatvoren. Koliko se puta preklapa i kako završava?",
+    "c": [
+      "Jednom; otvoren",
+      "Šest puta (djelitelji 1, 2, 3, 4, 6, 12); paran broj, završava zatvoren",
+      "Dvanaest puta; otvoren",
+      "Tri puta; otvoren"
+    ],
+    "e": "Broj preklapanja jednak je broju djelitelja. 12 nije kvadrat, pa je broj paran."
+  },
+  "mf-d8": {
+    "p": "Zašto ormarić 1 završava otvoren?",
+    "c": [
+      "Paran je",
+      "Prost je",
+      "Preklapa se samo u prolazu 1 — jedno preklapanje, neparno",
+      "Svaki ormarić završava otvoren"
+    ],
+    "e": "Jedini djelitelj od 1 jest 1. Neparan broj preklapanja, počinje zatvoren, završava otvoren."
+  },
+  "mf-d9": {
+    "p": "Dvadeset pet ormarića, isto pravilo preklapanja. Koliko ih završava otvoreno?",
+    "c": [
+      "25",
+      "12",
+      "5",
+      "1"
+    ],
+    "e": "Kvadrati od 1² do 5²: pet ormarića. Broj otvorenih jest floor(√N)."
+  },
+  "mf-d10": {
+    "p": "Ako P, onda Q; ne P; dakle ne Q. Pogreška je:",
+    "c": [
+      "Modus ponens",
+      "Modus tollens",
+      "Afirmacija konsekventa",
+      "Negiranje antecedenta"
+    ],
+    "e": "Iz P→Q neuspjeh od P ne govori ništa o Q. Q može vrijediti iz drugih razloga."
+  },
+  "mf-d11": {
+    "p": "Obrat od P→Q jest Q→P. U odnosu na izvornik on je:",
+    "c": [
+      "Ista tvrdnja (ekvivalentna)",
+      "Druga tvrdnja, nije zajamčena",
+      "Uvijek lažan",
+      "Kontrapozicija"
+    ],
+    "e": "Kiša→mokro ne daje mokro→kiša. Ekvivalencija treba kontrapoziciju, ne obrat."
+  },
+  "mf-d12": {
+    "p": "„Polaganje ispita dovoljno je za svjedodžbu.” Ako položiš:",
+    "c": [
+      "Još možeš nemati svjedodžbu",
+      "Imaš svjedodžbu; ova rečenica ne isključuje druge putove",
+      "Polaganje je bilo i nužno",
+      "Nitko drugi ne može dobiti svjedodžbu"
+    ],
+    "e": "Dovoljno je smjer „ako”. Nužnost bi rekla da svjedodžbu ne možeš dobiti ni na koji drugi način."
+  },
+  "mf-d13": {
+    "p": "Bolnice koje liječe više pacijenata bilježe više smrti. Prije nego što okriviš bolnice, pitaj:",
+    "c": [
+      "Je li smrt broj",
+      "Ulaze li bolesniji ljudi u veće bolnice (konfounder / mješavina)",
+      "Radi li zbrajanje",
+      "Jesu li ormarići umiješani"
+    ],
+    "e": "Opseg slučajeva i težina mogu pokretati i volumen i smrti. To je konfounder."
+  },
+  "mf-d14": {
+    "p": "Knjiga intervjuira samo milijardere-osnivače koji „nikad nisu uzeli plaću”. Pristranost je:",
+    "c": [
+      "Slučajna dodjela",
+      "Dovršena dedukcija",
+      "Selekcija po uspjehu: neuspjeli neplaćeni osnivači nedostaju",
+      "Invarijanta od N"
+    ],
+    "e": "Uzorkovao si ishod „uspjelo je”. Strategija je tada neprovjerena na onima kojima nije."
+  },
+  "mf-d15": {
+    "p": "Na zabavi je broj ljudi koji su se rukovali neparan broj puta:",
+    "c": [
+      "Uvijek neparan",
+      "Uvijek paran — invarijanta parnosti grafa rukovanja",
+      "Jednak broju gostiju",
+      "Nepovezan sa sparivanjem"
+    ],
+    "e": "Svako rukovanje diže dva stupnja. Zbroj stupnjeva je paran, pa broj neparnih mora biti paran."
+  },
+  "mf-d16": {
+    "p": "Šahovska ploča kojoj su uklonjena dva nasuprotna kuta ne može se popločati dominama jer:",
+    "c": [
+      "Ostalo je previše polja",
+      "Oba uklonjena polja iste su boje, pa se brojevi boja više ne poklapaju",
+      "Domine su pravokutnici",
+      "64 je paran"
+    ],
+    "e": "Svaka domina pokriva jedno crno i jedno bijelo. Dvije rupe iste boje ostavljaju višak boje — invarijanta pada."
+  },
+  "mf-d17": {
+    "p": "„Zaustavljamo se samo ako test ne uspije.” To daje:",
+    "c": [
+      "Neuspjeh je dovoljan za zaustavljanje, i ništa drugo nije rečeno",
+      "Neuspjeh je nužan za zaustavljanje; zaustavljanje još može trebati drugi uvjet",
+      "Test uvijek ne uspije",
+      "Zaustavljanje je nemoguće"
+    ],
+    "e": "„Samo ako” jest nužnost, ne dovoljnost. Ljudi to često pišu kad misle akko."
+  },
+  "mf-d18": {
+    "p": "Svi kvadrati su pravokutnici. Lik F je kvadrat. Dakle F je pravokutnik. To je:",
+    "c": [
+      "Afirmacija konsekventa",
+      "Valjana dedukcija (univerzalna instancijacija plus uključenost)",
+      "Indukcija iz uzorka kvadrata",
+      "Konfounder"
+    ],
+    "e": "Uključenost kategorije plus pripadnost prisiljava zaključak. Nema dodatnog skoka."
+  },
+  "mf-d19": {
+    "p": "Svi kvadrati su pravokutnici. Lik F je pravokutnik. Dakle F je kvadrat. To je:",
+    "c": [
+      "Valjani modus ponens",
+      "Indukcija",
+      "Afirmacija konsekventa / nedopuštena konverzija uključenosti",
+      "Dokaz jedinstvenosti"
+    ],
+    "e": "Pravokutnik ne implicira kvadrat. Svojstvo je tretirano kao da imenuje kategoriju."
+  },
+  "mf-d20": {
+    "p": "Broj vatrogasnih vozila i šteta od požara rastu zajedno. Graf kojega se treba bojati jest:",
+    "c": [
+      "Vozila → šteta, i ništa drugo",
+      "Veličina požara → vozila i veličina požara → šteta, s malo izravnog vozila→šteta",
+      "Šteta → kalendar",
+      "Vozila su definicija štete"
+    ],
+    "e": "Zajednički uzrok (koliko je požar velik) šalje više vozila i proizvodi veću štetu."
+  },
+  "mf-d21": {
+    "p": "Ulaznica je nužna za ulaz. Prostorija još može biti puna. Dakle ulaznica je:",
+    "c": [
+      "Dovoljna kao i nužna",
+      "Nužna, ali ne dovoljna",
+      "Ni nužna ni dovoljna",
+      "Uzrok zgrade"
+    ],
+    "e": "Nema ulaza bez ulaznice. Ulaznica plus slobodno mjesto dovoljan je svežanj."
+  },
+  "mf-d22": {
+    "p": "Djelitelji od 16 jesu 1, 2, 4, 8, 16. Ormarić 16 završava otvoren jer:",
+    "c": [
+      "16 je paran",
+      "16 je potencija od dva",
+      "4 je sparen sa samim sobom (√16), pa je broj neparan",
+      "16 je veći od 9"
+    ],
+    "e": "Pet djelitelja. Ponovljeno sparivanje kvadratnog korijena cijeli je razlog što je broj neparan."
+  },
+  "mf-d23": {
+    "p": "Ljudi koji završe tečaj osposobljavanja kasnije zarađuju više. Usporedba onih koji završe i onih koji odustanu iskrivljena je zbog:",
+    "c": [
+      "Slučajne dodjele na tečaj",
+      "Selekcije: tko završi već se razlikuje po motivaciji ili sposobnosti",
+      "Invarijante ormarića",
+      "Dedukcije iz nastavnog plana"
+    ],
+    "e": "Usporedio si preživjele tečaja s onima koji su otišli. To nije uzročni učinak tečaja."
+  },
+  "mf-d24": {
+    "p": "„Ako si licenciran, smiješ voziti. Voziš. Dakle, licenciran si.” Imenovana pogreška:",
+    "c": [
+      "Modus tollens",
+      "Negiranje antecedenta",
+      "Afirmacija konsekventa — vožnja može biti i bez licence",
+      "Valjan silogizam"
+    ],
+    "e": "Pravilo daje licenca→dopuštenje. Dopuštenje (ili čin) ne dokazuje licencu."
+  },
+  "mf-d25": {
+    "p": "„Kontrola” sastavljena od ljudi koji su odbili lijek loš je kontrast jer:",
+    "c": [
+      "Odbijanje jest slučajna dodjela",
+      "Odbijanje je samo izbor, često vezan uz zdravlje — konfounder toga tko je netretiran",
+      "Kontrole se nikad ne rabe",
+      "Lijekovi se ne mogu uspoređivati"
+    ],
+    "e": "Netretirana grana ne smije biti samoodabrana po istim uzrocima koji pomiču Y."
+  },
+  "mf-d26": {
+    "p": "1+2+…+n = n(n+1)/2 dokazuje se sparivanjem prvoga s posljednjim. Invarijanta je:",
+    "c": [
+      "Svaki par zbraja se u n+1, i ima n/2 takvih parova (ili srednji član ako je n neparan)",
+      "Brojevi su parni",
+      "Zbrajanje je neobavezno",
+      "n je prost"
+    ],
+    "e": "Sparivanje je načelo. Zatvorena formula jest broj toga načela."
+  },
+  "mf-d27": {
+    "p": "Ormarić 7 u redu od deset počinje zatvoren. Završava:",
+    "c": [
+      "Otvoren, jer je 7 neparan",
+      "Zatvoren: djelitelji 1 i 7, paran broj preklapanja",
+      "Otvoren: 7 je prost",
+      "Otvoren: 7 je veći od 4"
+    ],
+    "e": "Prosti brojevi imaju točno dva djelitelja. Dva je parno. Zatvoren ostaje zatvoren."
+  },
+  "mf-d28": {
+    "p": "Da se pokaže da je broj n sa zadanim svojstvom jedinstven, standardni potez jest:",
+    "c": [
+      "Dati drugi primjer",
+      "Pretpostaviti da i m ima svojstvo i dokazati m=n",
+      "Nacrtati veći lik",
+      "Usrednjiti n s 0"
+    ],
+    "e": "Sudar: dva rješenja ne mogu oba odgovarati. To je polovica jedinstvenosti."
+  },
+  "mf-d29": {
+    "p": "„Svaki labud kojeg sam vidio bijel je, pa je većina labudova bijela.” Jedan crni labud:",
+    "c": [
+      "Odmah pobija tvrdnju o „većini”",
+      "Ubija „sve”, a „većinu” samo slabi ovisno o ostatku uzorka",
+      "Dokazuje da je sljedeći labud crn",
+      "Dedukcija je iz tvrdnje"
+    ],
+    "e": "Univerzalne tvrdnje umiru od jednog promašaja. Statistički skokovi umiru samo ako je promašaj dovoljno velik da slomi stopu."
+  },
+  "mf-d30": {
+    "p": "U uzročnom grafu vilica Z→X, Z→Y bez X→Y slika je:",
+    "c": [
+      "Medijatora",
+      "Konfoundera koji proizvodi neuzročnu korelaciju X i Y",
+      "Definicije od Y",
+      "Neovisnosti X i Y bez ikakva uvjeta"
+    ],
+    "e": "Uvjetovanje na Z blokira stražnja vrata. Ostaviti Z otvorenim čini da se X i Y kreću zajedno."
+  },
+  "mf-t1": {
+    "p": "100 žarulja, preklapanje svakog k-tog. Koliko ih je uključeno na kraju?",
+    "c": [
+      "100",
+      "50",
+      "10",
+      "1"
+    ],
+    "e": "Kvadrati od 1² do 10². Deset žarulja."
+  },
+  "mf-t2": {
+    "p": "Zašto je 36 uključeno, a 32 isključeno?",
+    "c": [
+      "36 je paran",
+      "36 je 6², pa ima neparan broj djelitelja; 32 nije kvadrat",
+      "32 je veći",
+      "36 je djeljiv s 3"
+    ],
+    "e": "Kvadrat nasuprot nekvadratu cijela je invarijanta. Parnost samog broja odvlači pozornost."
+  },
+  "mf-t3": {
+    "p": "Ako ne Q, onda ne P. To je ekvivalentno:",
+    "c": [
+      "Ako P, onda Q",
+      "Ako Q, onda P",
+      "P i Q",
+      "Ne P i Q"
+    ],
+    "e": "Kontrapozicija od P→Q jest ¬Q→¬P. Ista tvrdnja."
+  },
+  "mf-t4": {
+    "p": "Pošten novčić. Pet glava zaredom. Vjerojatnost da je sljedeće bacanje glava jest:",
+    "c": [
+      "Gotovo nula",
+      "Još 1/2, ako su bacanja neovisna",
+      "1",
+      "5/6"
+    ],
+    "e": "Neovisnost znači da niz nije uzročna kočnica."
+  },
+  "mf-t5": {
+    "p": "Da se testira uzrokuje li lijek oporavak, željeni nacrt jest:",
+    "c": [
+      "Intervjuirati poklonike lijeka",
+      "Slučajna dodjela na lijek nasuprot kontroli, zatim usporedba oporavka",
+      "Zabilježiti da su oporavljeni ljudi uzeli lijek",
+      "Podići cijenu"
+    ],
+    "e": "Intervencija plus usporedba jest uzročni test. Selekcija po ishodu nije."
+  },
+  "mf-t6": {
+    "p": "„Svi labudovi koje sam vidio bijeli su, dakle svi su labudovi bijeli.” Jedan crni labud:",
+    "c": [
+      "Ne čini ništa",
+      "Pobija univerzalnu tvrdnju",
+      "Dokazuje da su labudovi sivi",
+      "Dedukcija je iz tvrdnje"
+    ],
+    "e": "Univerzalnu tvrdnju ubija jedan protuprimjer."
+  },
+  "mf-t7": {
+    "p": "x + y = 10 i x − y = 4. Jedinstveni par jest:",
+    "c": [
+      "x=7, y=3",
+      "x=6, y=4",
+      "x=10, y=0",
+      "Nema jedinstvenog para"
+    ],
+    "e": "Dvije neovisne linearne jednadžbe u dvije nepoznanice određuju jedan par."
+  },
+  "mf-t8": {
+    "p": "Invarijantu moraš odabrati prije računa. Za problem ormarića ta invarijanta jest:",
+    "c": [
+      "Ormarići vole parne brojeve",
+      "Otvoren akko neparan broj preklapanja akko neparan broj djelitelja akko kvadrat",
+      "Uvijek otvori prvi ormarić",
+      "Broji do 100 dvaput"
+    ],
+    "e": "Lanac akko jest načelo. Popis kvadrata samo je primjer."
+  },
+  "mf-t9": {
+    "p": "Ormarić 18 počinje zatvoren. Djelitelji 1, 2, 3, 6, 9, 18. Završava:",
+    "c": [
+      "Otvoren",
+      "Zatvoren — šest preklapanja, parno",
+      "Otvoren jer je 18 paran",
+      "Otvoren jer ga 9 dijeli"
+    ],
+    "e": "Paran broj djelitelja, nije kvadrat. Zatvoren ostaje zatvoren."
+  },
+  "mf-t10": {
+    "p": "Ako P, onda Q; Q; dakle P. Imenuj pogrešku i sliku:",
+    "c": [
+      "Valjani tollens; kiša i mokre ulice",
+      "Afirmacija konsekventa; mokre ulice ne dokazuju kišu",
+      "Negiranje antecedenta; licenca i automobil",
+      "Promašaj jedinstvenosti"
+    ],
+    "e": "Konsekvent je tretiran kao potpis antecedenta."
+  },
+  "mf-t11": {
+    "p": "Koji je argument dedukcija, a ne indukcija?",
+    "c": [
+      "Sljedeće bacanje bit će glava jer je posljednjih pet bilo",
+      "Svi višekratnici od 4 parni su; 12 je višekratnik od 4; 12 je paran",
+      "Prodaja i oglasi rasli su zajedno, pa su oglasi uzrokovali prodaju",
+      "Svaka je zima dosad bila hladna, pa će i sljedeća biti"
+    ],
+    "e": "Zaključak je već u dvjema premisama. Ne skače se na novi slučaj."
+  },
+  "mf-t12": {
+    "p": "„Vrućina je zajednički uzrok prodaje sladoleda i utapanja.” U grafu to je:",
+    "c": [
+      "Lanac prodaja→utapanja",
+      "Vilica od vrućine u oba niza, bez potrebe za izravnom strelicom prodaja→utapanja",
+      "Kolider u vrućini",
+      "Definicija utapanja"
+    ],
+    "e": "Vilica = konfounder. Blokiranje vrućine (usporedba dana jednake temperature) testira preostalu strelicu."
+  },
+  "mf-t13": {
+    "p": "Anketa živih stogodišnjaka nalazi da su mnogi pili vino. Problem nacrta jest:",
+    "c": [
+      "Vino je broj",
+      "Selekcija po preživljavanju: oni koji su pili i rano umrli nedostaju",
+      "Dedukcija iz recepta",
+      "Paran broj djelitelja"
+    ],
+    "e": "Uzorkovao si po tome što su živi u 100. godini. Navike mrtvih nisu u kadru."
+  },
+  "mf-t14": {
+    "p": "Djeljivost s 6 dovoljna je za parnost. Nužan uvjet za djeljivost s 6 jest:",
+    "c": [
+      "Biti neparan",
+      "Biti djeljiv s 2, i također s 3 — sama parnost nije dovoljna",
+      "Biti kvadrat",
+      "Biti veći od 6"
+    ],
+    "e": "6→paran. Paran ↛ djeljiv-s-6 (svjedok 8). Treba oba prosta faktora."
+  },
+  "mf-t15": {
+    "p": "floor(√100)=10 i floor(√99)=9. Nakon 99 prolaza procesa ormarića očekuješ:",
+    "c": [
+      "99 otvorenih",
+      "50 otvorenih",
+      "9 otvorenih (kvadrati do 81)",
+      "10 otvorenih"
+    ],
+    "e": "Otvoren skup jesu kvadrati ≤N. 100 još nije u rasponu, pa 9, ne 10."
+  },
+  "mf-t16": {
+    "p": "Negiranje antecedenta jest:",
+    "c": [
+      "P→Q, ne Q, dakle ne P",
+      "P→Q, ne P, dakle ne Q — nevaljano",
+      "P→Q, P, dakle Q",
+      "P ili Q, ne P, dakle Q"
+    ],
+    "e": "Neuspjeh od P ne ubija Q. Taj nevaljani korak imenovani je rođak afirmacije konsekventa."
+  },
+  "mf-t17": {
+    "p": "Dvije boje čarapa u ladici. Invarijanta koja jamči par koji se podudara nakon dovoljno izvlačenja (bez gledanja) jest:",
+    "c": [
+      "Ukupan broj čarapa",
+      "Princip pretinaca: tri izvlačenja prisiljavaju barem dvije iste boje",
+      "Marka čarapa",
+      "Je li 12 kvadrat"
+    ],
+    "e": "Najgori slučaj jest po jedna od svake; sljedeća mora odgovarati jednoj od njih. To je invarijanta pretinaca."
+  },
+  "mf-t18": {
+    "p": "Ljudi koji nose upaljače imaju više stope raka. Konfounder kojeg treba najprije imenovati jest:",
+    "c": [
+      "Plastika upaljača",
+      "Pušenje, koje uzrokuje i nošenje upaljača i rak",
+      "Boja upaljača",
+      "Dijeljenje s 2"
+    ],
+    "e": "Upaljač je posrednik za pušenje. Put stražnjih vrata jest pušenje→upaljač i pušenje→rak."
+  },
+  "mf-t19": {
+    "p": "x+y=5 i x+y=7. Rješenja:",
+    "c": [
+      "Jedinstven par",
+      "Beskonačno mnogo",
+      "Nijedno — ograničenja se proturječe",
+      "Samo x=0"
+    ],
+    "e": "Dva usporedna ograničenja koja ne mogu oba vrijediti. Postojanje pada; jedinstvenost se ne javlja."
+  },
+  "mf-t20": {
+    "p": "„Ako i samo ako test ne uspije, zaustavljamo se.” Ako test prođe, pravilo kaže:",
+    "c": [
+      "Svejedno se zaustavi",
+      "Ne zaustavljaj se",
+      "Možda se zaustavi",
+      "Pitaj treću stranu"
+    ],
+    "e": "Akko su dvije strelice: neuspjeh→zaustavljanje i prolaz→ne-zaustavljanje. Prolaz ubija zastoj."
+  },
+  "mf-t21": {
+    "p": "Klinika oglašava da se 90% njezinih pacijenata poboljša. Da ne vjeruješ uzročnom čitanju, možeš pitati:",
+    "c": [
+      "Je li 90 velik",
+      "Tko je postao pacijent (selekcija) i što bi se dogodilo bez klinike (kontrola)",
+      "Je li poboljšanje riječ",
+      "Ima li klinika natpis"
+    ],
+    "e": "Filtar prijema plus nedostajuća protuchinjenica. Stopa među tretiranim nije učinak."
+  },
+  "mf-t22": {
+    "p": "Svi A jesu B. x nije B. Dakle x nije A. To je:",
+    "c": [
+      "Afirmacija konsekventa",
+      "Valjani modus tollens / kontrapozicija uključenosti",
+      "Indukcija",
+      "Kolider"
+    ],
+    "e": "Ne-B ubija A, jer bi A bio prisilio B. To je tollens, ne skok."
+  },
+  "mf-t23": {
+    "p": "Zašto je 1 kvadrat u problemu ormarića?",
+    "c": [
+      "1 je neparan",
+      "1=1², pa ima ponovljeni djelitelj 1; broj preklapanja 1, neparan",
+      "1 je prost",
+      "1 je paran"
+    ],
+    "e": "Ista priča o sparivanju pokriva 1. Ne izdvajaj ga kao amajliju."
+  },
+  "mf-t24": {
+    "p": "Novine javljaju da gradovi s više policije imaju više kriminala. Graf koji treba nacrtati prije zaključka da policija uzrokuje kriminal jest:",
+    "c": [
+      "Samo policija → kriminal",
+      "Kriminal → policija (obrnuta uzročnost) i siromaštvo → oboje (konfounder)",
+      "Policija je definicija kriminala",
+      "Red ormarića"
+    ],
+    "e": "Službe se šire ondje gdje kriminal već jest, a zajednički uzroci stoje iza obaju brojeva."
+  },
+  "mf-t25": {
+    "p": "Induktivni korak „ako vrijedi za k, onda vrijedi za k+1”, bez osnovnog slučaja, pada jer:",
+    "c": [
+      "Korak je uvijek lažan",
+      "Lanac nema od čega početi — invarijanta nikad nije usidrena",
+      "k je paran",
+      "Indukcija jest dedukcija"
+    ],
+    "e": "Ljestve kojima je svaka prečka vezana za sljedeću još trebaju prvu prečku."
+  },
+  "mf-t26": {
+    "p": "Nužno nasuprot dovoljnom: putovnica je često nužna za ukrcaj na međunarodni let, a nije dovoljna, jer:",
+    "c": [
+      "Putovnica te uvijek ukrca",
+      "Još možeš nemati vizu, kartu ili podudarnu provjeru identiteta",
+      "Putovnice su kvadratni brojevi",
+      "Dovoljnost je isto što i nužnost"
+    ],
+    "e": "Ako nedostaje bilo koji dodatni traženi dio, nužni ne prisiljava ishod."
+  },
+  "mf-t27": {
+    "p": "Slučajno dodijeliti sat poduke, pa usporediti kasnije rezultate, bolje testira uzrok nego gledati tko već traži poduku jer:",
+    "c": [
+      "Slučajni brojevi su sretni",
+      "Dodjela prekida put konfoundera od motivacije/bogatstva do toga tko dobiva poduku",
+      "Rezultati se inače ne mogu mjeriti",
+      "Poduka je ormarić"
+    ],
+    "e": "Novčić, ne obitelj, izabrao je X. To je poanta intervencije."
+  },
+  "mf-t28": {
+    "p": "Prost p ima koliko pozitivnih djelitelja i kako završava ormarić p (počinje zatvoren)?",
+    "c": [
+      "Jedan; otvoren",
+      "Dva (1 i p); parno; zatvoren",
+      "p; otvoren",
+      "Tri; otvoren"
+    ],
+    "e": "Točno par (1, p). Paran broj, završava zatvoren. 1 je iznimka među „gotovo prostima”."
+  },
+  "mf-t29": {
+    "p": "„Tretirana skupina se oporavila, dakle lijek djeluje.” Nedostajući dio jest:",
+    "c": [
+      "Ime lijeka",
+      "Kakav je bio oporavak u inače sličnoj netretiranoj skupini",
+      "Djelitelj",
+      "Obrat"
+    ],
+    "e": "Nema kontrasta, nema učinka. Suživot uzimanja i oporavka nije strelica."
+  },
+  "mf-t30": {
+    "p": "Vještina koju ova staza vježba, na temelju, jest:",
+    "c": [
+      "Računati brže od stroja",
+      "Imenovati invarijantu, pogrešku ili dodatnu varijablu prije aritmetike",
+      "Pamtiti proste brojeve",
+      "Izbjegavati sve grafove"
+    ],
+    "e": "Najprije načelo. Broj, silogizam ili intervencija jest primjer."
+  },
+  "ma-d1": {
+    "p": "Žarulja n preklapa se jednom po djelitelju. Za n=p²q, gdje su p i q različiti prosti, broj preklapanja jest:",
+    "c": [
+      "Paran, dakle isključena",
+      "Neparan, dakle uključena",
+      "Prost",
+      "Nula"
+    ],
+    "e": "n nije kvadrat (eksponenti su 2 i 1). Broj djelitelja (2+1)(1+1)=6, paran, isključena."
+  },
+  "ma-d2": {
+    "p": "Porez politike pri vađenju nasuprot potrošačkom povratu. Koja tvrdnja govori o gubitku mrtvog tereta, ne o pravednosti?",
+    "c": [
+      "Povrat se biračima čini ljepšim",
+      "Uzvodni porez rabi jedno usko grlo i svugdje stavlja cijenu na eksternaliju",
+      "Siromašna kućanstva zaslužuju transfere",
+      "Povrati su suvremeni"
+    ],
+    "e": "Učinkovitost je o tome gdje klin stoji i koliko dodatnog otpada stvara. Pravednost je druga os."
+  },
+  "ma-d3": {
+    "p": "Opažaš da škole s više knjiga imaju više rezultate. Uzročni graf kojega se treba bojati jest:",
+    "c": [
+      "Knjige → rezultati, i ništa drugo",
+      "Bogatstvo → knjige i bogatstvo → rezultati, s malo izravnog knjige→rezultati",
+      "Rezultati → tvornice papira",
+      "Knjige su brojevi"
+    ],
+    "e": "Konfounder koji otvara dvije cijevi oponaša izravni uzrok."
+  },
+  "ma-d4": {
+    "p": "Dokaz jedinstvenosti pao je jer je autor pokazao samo postojanje. Što nedostaje?",
+    "c": [
+      "Drugi primjer",
+      "Argument da dva različita rješenja ne mogu oba zadovoljiti ograničenja",
+      "Dijagram",
+      "Veći broj"
+    ],
+    "e": "Postojanje ≠ jedinstvenost. Još treba argument sudara."
+  },
+  "ma-d5": {
+    "p": "Modus tollens je:",
+    "c": [
+      "P→Q, P, dakle Q",
+      "P→Q, ¬Q, dakle ¬P",
+      "P ili Q, P, dakle ¬Q",
+      "P, dakle P i Q"
+    ],
+    "e": "Poreći konsekvent znači poreći antecedent. To je tollens."
+  },
+  "ma-d6": {
+    "p": "Algoritam koji je točan na svim parnim n, a neprovjeren na neparnim n, jest:",
+    "c": [
+      "Dokazan",
+      "Konjektura za neparan slučaj — invarijanta još nije opća",
+      "Brži",
+      "Neizračunljiv"
+    ],
+    "e": "Dokaz mora pokriti particiju koju nisi isprobao."
+  },
+  "ma-d7": {
+    "p": "n=p^a q^b s različitim prostim brojevima. n je kvadrat akko:",
+    "c": [
+      "a+b je paran",
+      "a i b oba su parna",
+      "a i b oba su neparna",
+      "p=q"
+    ],
+    "e": "Svaki eksponent u rastavu na proste faktore mora biti paran. Jedan neparan eksponent ubija kvadrat."
+  },
+  "ma-d8": {
+    "p": "Broj djelitelja τ(n)=∏(e_i+1). Za n=2^4·3^1, τ(n) i stanje ormarića (počinje zatvoren) jesu:",
+    "c": [
+      "5; uključen",
+      "10; isključen",
+      "8; isključen",
+      "4; uključen"
+    ],
+    "e": "(4+1)(1+1)=10, paran, isključen. Neparan eksponent na 3 već je rekao „nije kvadrat”."
+  },
+  "ma-d9": {
+    "p": "X→M→Y bez drugih strelica. M je medijator. Prilagodba za M kad želiš ukupni učinak X na Y:",
+    "c": [
+      "Blokira jedini put i može sakriti učinak koji si došao mjeriti",
+      "Potrebna je da ukloni konfoundera",
+      "Stvara kvadratni ormarić",
+      "Isto je što i slučajno dodijeliti X"
+    ],
+    "e": "Medijator je na prednjem putu, ne na stražnjim vratima. Zatvoriti ga jest pretjerana kontrola."
+  },
+  "ma-d10": {
+    "p": "X→Z←Y (dva uzroka jednog zabilježenog događaja). Uvjetovanje na Z može:",
+    "c": [
+      "Blokirati konfoundera",
+      "Otvoriti kolider i stvoriti neuzročnu povezanost X–Y",
+      "Dokazati da X uzrokuje Y",
+      "Prisiliti neovisnost X i Y u populaciji"
+    ],
+    "e": "Berkson / pristranost kolidera: dva neovisna uzroka postaju ovisna čim sjediš unutar njihova zajedničkog učinka."
+  },
+  "ma-d11": {
+    "p": "Instrument za X, u jednostavnoj slici, jest varijabla koja:",
+    "c": [
+      "Uzrokuje Y samo kroz X i sama nije konfoundirana s Y",
+      "Kolider je od X i Y",
+      "Ishod je Y pod drugim imenom",
+      "Mora biti kvadratni broj"
+    ],
+    "e": "Z→X→Y, bez Z→Y i bez zajedničkog uzroka od Z i Y. Tada je potisak od Z poluga na X."
+  },
+  "ma-d12": {
+    "p": "Povezanost na razini skupine koja se preokrene unutar svake podskupine jest:",
+    "c": [
+      "Preklapanje ormarića",
+      "Simpsonov paradoks — agregacija je sakrila konfoundera ili težinu",
+      "Dokaz da su podskupine nedopuštene",
+      "Afirmacija konsekventa"
+    ],
+    "e": "Rubna tablica i stratificirane tablice mogu se razići. Graf (i težine) odlučuju koje je čitanje učinak."
+  },
+  "ma-d13": {
+    "p": "Dokaz po slučajevima „n paran ili n neparan” potpun je samo ako:",
+    "c": [
+      "Voliš dva slučaja",
+      "Te dvije klase razdijele domenu koju si tvrdio — nema preostalog n",
+      "Provjeriš n=0 dvaput",
+      "Preskočiš neparan slučaj"
+    ],
+    "e": "Skrivena treća klasa (prazan ulaz, negativan, necjelobrojan) uobičajena je rupa."
+  },
+  "ma-d14": {
+    "p": "Jaka indukcija treba se kad:",
+    "c": [
+      "Osnovni slučaj je lažan",
+      "Korak za n treba tvrdnju na više nego samo n−1",
+      "n je paran",
+      "Tvrdnja je egzistencijalna"
+    ],
+    "e": "Smiješ pretpostaviti sve manje slučajeve. Rabi to samo kad jedan prethodnik ne dostaje."
+  },
+  "ma-d15": {
+    "p": "Prazna istina: „svaki element praznog skupa je paran.” Rečenica je:",
+    "c": [
+      "Lažna, jer nema svjedoka",
+      "Istinita — univerzalna tvrdnja pada samo protuprimjerom, a prazan skup ne daje nijedan",
+      "Nedefinirana",
+      "Indukcija"
+    ],
+    "e": "¬∃x u ∅ s ¬P(x). Univerzalne tvrdnje nad praznim domenama vrijede. Postojanje nad njima pada."
+  },
+  "ma-d16": {
+    "p": "P akko Q raspakira se kao:",
+    "c": [
+      "P ili Q",
+      "(P→Q) i (Q→P) — nužnost i dovoljnost zajedno",
+      "P i ne Q",
+      "Samo P→Q"
+    ],
+    "e": "Jedna strelica jest dovoljnost. Druga jest nužnost. Akko je par."
+  },
+  "ma-d17": {
+    "p": "Nakon N prolaza ormarića broj uključenih jest floor(√N). Za N=50 to je:",
+    "c": [
+      "50",
+      "7 (kvadrati 1..49)",
+      "8 (uključujući 64)",
+      "25"
+    ],
+    "e": "7²=49≤50, 8²=64>50. Sedam otvorenih ormarića. Formula je invarijanta, ne ponovni broj."
+  },
+  "ma-d18": {
+    "p": "n=72=2^3·3^2. τ(72) i ormarić:",
+    "c": [
+      "(3+1)(2+1)=12, paran, isključen",
+      "Neparan, uključen",
+      "Prost, uključen",
+      "Nula, isključen"
+    ],
+    "e": "Eksponenti 3 i 2: jedan je neparan, pa nije kvadrat. Dvanaest preklapanja."
+  },
+  "ma-d19": {
+    "p": "Dokaz da su „svi parni n>2 zbroj dvaju prostih” provjerio mnogo n, ali nikad opći slučaj, jest:",
+    "c": [
+      "Dovršena dedukcija",
+      "Dokazni materijal za induktivnu konjekturu, ne dokaz — Goldbach u tom obliku ostaje otvoren",
+      "Argument jedinstvenosti",
+      "Kolider"
+    ],
+    "e": "Velika konačna provjera još je indukcija. Dedukcija bi načelom pokrila svaki paran n>2."
+  },
+  "ma-d20": {
+    "p": "Bolnički prijam kao filtar uzorka, kad i bolest i simptom šalju ljude unutra, može učiniti da simptom izgleda zaštitno. To je:",
+    "c": [
+      "Slučajna dodjela",
+      "Stratifikacija kolidera: uvjetovao si na prijam, zajednički učinak",
+      "Kvadrat ormarića",
+      "Modus ponens"
+    ],
+    "e": "Prijam je Z u X→Z←Y. Unutar bolnice dva uzroka idu jedan nauštrb drugoga."
+  },
+  "ma-d21": {
+    "p": "Da se procijeni ukupni uzročni učinak X na Y, skup prilagodbe stražnjih vrata jest skup varijabli koji:",
+    "c": [
+      "Uključuje medijator od X→Y",
+      "Blokira svaki put stražnjih vrata od X do Y i ne uključuje potomka od X",
+      "Sam je ishod",
+      "Uvijek mora biti prazan"
+    ],
+    "e": "Zatvori vilice iza X; ne zatvaraj prednje putove. To je kriterij stražnjih vrata u jednoj rečenici."
+  },
+  "ma-d22": {
+    "p": "Indukcija s točnim korakom i osnovnim slučajem n=1, tvrđena za sve cijele n≥0, pada na:",
+    "c": [
+      "Svakom n",
+      "n=0, koji nikad nije usidren",
+      "n=2",
+      "Koraku"
+    ],
+    "e": "Lanac počinje ondje gdje si dokazao da počinje. 0 je bio skriveni slučaj."
+  },
+  "ma-d23": {
+    "p": "x+2y=5, 2x+4y=9. Rješenja:",
+    "c": [
+      "Beskonačno mnogo",
+      "Jedinstven par",
+      "Nijedno — drugo nije višekratnik prvoga, a dva pravca su usporedna",
+      "Samo cijeli brojevi"
+    ],
+    "e": "Nesuglasna usporedna ograničenja. Postojanje pada. (Suprotno 2x+4y=10, što bi bilo ovisno.)"
+  },
+  "ma-d24": {
+    "p": "Linearnost očekivanja E[X+Y]=E[X]+E[Y] invarijanta je koja:",
+    "c": [
+      "Traži da X i Y budu neovisni",
+      "Vrijedi bilo da su X i Y neovisni ili ne",
+      "Traži da X bude kvadrat",
+      "Traži da Y bude binaran"
+    ],
+    "e": "Neovisnost je za umnoške i za varijance. Zbrojevi očekivanja ne traže je."
+  },
+  "ma-d25": {
+    "p": "„Samo ako” nasuprot „ako”: „Odbor zaustavlja lansiranje samo ako Legal potpiše.” Ako Legal nikad ne potpiše:",
+    "c": [
+      "Zaustavljanje još može nastupiti iz drugih razloga? Ne — zaustavljanje ne može nastupiti bez potpisa; potpis još ne mora biti dovoljan da zaustavi",
+      "Lansiranje je dokazano zaustavljenim",
+      "Legal je potpisao",
+      "Dovoljnost je bila dana"
+    ],
+    "e": "Samo-ako = nužnost potpisa za zaustavljanje. Dovoljnost potpisa druga je rečenica."
+  },
+  "ma-d26": {
+    "p": "Beskonačni spust na pozitivnim cijelim brojevima (nema beskonačnog strogo padajućeg niza) rabi se kao:",
+    "c": [
+      "Anketa",
+      "Stroj jedinstvenosti ili nemogućnosti: navodni protuprimjer zauvijek bi rađao manji",
+      "Uzročni graf",
+      "Afirmacija konsekventa"
+    ],
+    "e": "Dobro uređenje u drugom kaputu. Ako najmanji protuprimjer ne može postojati, tvrdnja vrijedi."
+  },
+  "ma-d27": {
+    "p": "Opažanje medijatora M na X→M→Y, bez konfoundera, čini X i Y:",
+    "c": [
+      "Bezuvjetno neovisnima",
+      "Ovisnima preko otvorenog puta; uvjetno na M mogu postati neovisni (put je blokiran)",
+      "Parom kolidera",
+      "Nedefiniranima"
+    ],
+    "e": "Lanac se blokira uvjetovanjem na sredini. To je suprotno od kolidera."
+  },
+  "ma-d28": {
+    "p": "Ekološka zabluda jest:",
+    "c": [
+      "Rabiti invarijantu ormarića",
+      "Čitati uzrok na razini pojedinca iz korelacije na razini skupine",
+      "Valjana dedukcija",
+      "Slučajna dodjela"
+    ],
+    "e": "Države s više X mogu imati više Y, dok unutar svake države ljudi s X imaju manje Y. Agregacija nije jedinica tvrdnje."
+  },
+  "ma-d29": {
+    "p": "„Dokaz” da je svaki konj iste boje, indukcijom po veličini stada, obično pada jer:",
+    "c": [
+      "Konji nisu brojevi",
+      "Korak od 1 do 2 (ili od n=1 do n=2) rupa je — preklapajući podskupovi su prazni",
+      "Baza n=1 je lažna",
+      "Boja je konfounder"
+    ],
+    "e": "Klasičan skriveni slučaj: induktivni korak pretpostavlja neprazno preklapanje koje n=1 ne daje."
+  },
+  "ma-d30": {
+    "p": "Napredna operacija na ovoj stazi jest:",
+    "c": [
+      "Brža aritmetika",
+      "Iskazati invarijantu, graf ili nedostajući slučaj tako da neprijateljski čitatelj ne može ponovno otvoriti rupu",
+      "Izbjegavati sve simbole",
+      "Tretirati korelaciju kao uzrok"
+    ],
+    "e": "Neprijateljsko čitanje jest ispit: drugo rješenje, druga strelica, druga klasa koju nisi pokrio."
+  },
+  "ma-t1": {
+    "p": "Nakon 100 prolaza žarulja 81 je uključena jer:",
+    "c": [
+      "81 je neparan",
+      "81=9², pa je 9 ponovljeni djelitelj",
+      "81 je djeljiv s 3",
+      "81 je manji od 100"
+    ],
+    "e": "Sparivanje kvadratnim korijenom jedini je razlog što je broj djelitelja neparan."
+  },
+  "ma-t2": {
+    "p": "Koja intervencija bolje testira „vrijeme pred ekranom uzrokuje loš san”?",
+    "c": [
+      "Anketirati tko već loše spava",
+      "Slučajno dodijeliti tjedan smanjenih ekrana i mjeriti san",
+      "Pitati roditelje za mišljenja",
+      "Zabraniti frazu „vrijeme pred ekranom”"
+    ],
+    "e": "Promijeni navodni uzrok; gledaj učinak. Ne odabiri po učinku."
+  },
+  "ma-t3": {
+    "p": "P XOR Q je istinit. P je istinit. Tada je Q:",
+    "c": [
+      "Istinit",
+      "Lažan",
+      "Nepoznat",
+      "Jednak P"
+    ],
+    "e": "Isključivo ili: točno jedan od P, Q. P zauzima mjesto, Q ispada."
+  },
+  "ma-t4": {
+    "p": "Magični kvadrat 3×3 rabi 1–9 jednom. Invarijanta svakog retka jest:",
+    "c": [
+      "9",
+      "15",
+      "18",
+      "10"
+    ],
+    "e": "Zbroj 1..9 jest 45, tri retka, svaki 15."
+  },
+  "ma-t5": {
+    "p": "Dokaz protuslovljem počinje tako da:",
+    "c": [
+      "Pretpostaviš da je tvrdnja istinita i izvedeš laž",
+      "Pretpostaviš da je tvrdnja lažna i izvedeš laž",
+      "Provjeriš jedan primjer",
+      "Provedeš anketu"
+    ],
+    "e": "Pretpostaviš ¬tvrdnju i pokažeš da to ne može vrijediti."
+  },
+  "ma-t6": {
+    "p": "Dvije jednadžbe: x+2y=5 i 2x+4y=10. Rješenja:",
+    "c": [
+      "Jedinstveno (1, 2)",
+      "Nijedno",
+      "Beskonačno mnogo — drugo je višekratnik prvoga",
+      "Samo cijeli brojevi"
+    ],
+    "e": "Ovisne jednadžbe ne dodaju ograničenje. Invarijanta jedinstvenosti pada."
+  },
+  "ma-t7": {
+    "p": "Porez na ugljik u rafineriji nasuprot subvenciji za električna vozila. Argument učinkovitosti za porez jest:",
+    "c": [
+      "Birači vole poreze",
+      "Jedno usko grlo određuje cijenu svih nizvodnih uporaba; subvencija promašuje emisije mreže i plaća inframarginalne kupce",
+      "Električna vozila su ružna",
+      "Porezi su stariji"
+    ],
+    "e": "Gubitak mrtvog tereta i pokrivenost, ne estetika."
+  },
+  "ma-t8": {
+    "p": "Invarijantu moraš imenovati u jednoj rečenici prije aritmetike. Odaberi dovoljnu rečenicu za ormariće:",
+    "c": [
+      "Preklopit ću neka vrata.",
+      "Vrata završavaju otvorena akko su potpuni kvadrat, jer samo kvadrati imaju neparan broj djelitelja.",
+      "Ima mnogo vrata.",
+      "Kvadrati su lijepi."
+    ],
+    "e": "Rečenica ima i akko i razlog. To je invarijanta, ne dojam."
+  },
+  "ma-t9": {
+    "p": "Za n=p^k, τ(n)=k+1. Ormarić p^k (počinje zatvoren) uključen je akko:",
+    "c": [
+      "k je paran, pa je k+1 neparan — tj. akko je n kvadrat (k paran)",
+      "k je neparan",
+      "p je neparan",
+      "samo k=0"
+    ],
+    "e": "p^k je kvadrat akko je k paran akko je k+1 neparan akko je broj preklapanja neparan."
+  },
+  "ma-t10": {
+    "p": "n=12=2^2·3. Nije kvadrat, τ=9? Preračunaj:",
+    "c": [
+      "τ=(2+1)(1+1)=6, paran, isključen — 9 je bio krivi broj od 3²",
+      "τ=9, uključen",
+      "τ=3, isključen",
+      "τ=1, uključen"
+    ],
+    "e": "Eksponenti 2 i 1. (2+1)(1+1)=6. Djelitelji od 12 šest su imena, ne devet."
+  },
+  "ma-t11": {
+    "p": "Želiš ukupni učinak programa osposobljavanja X na plaće Y. Prilagodba za kasnije zanimanje M opasna je ako:",
+    "c": [
+      "M je konfounder od X",
+      "M je medijator (osposobljavanje → vrsta posla → plaće) — blokirao bi dio učinka",
+      "M je neovisan o oboma",
+      "Zanimanje je ormarić"
+    ],
+    "e": "Zanimanje stoji nizvodno. Zatvoriti ga odgovara na drugo pitanje (samo izravni učinak)."
+  },
+  "ma-t12": {
+    "p": "Dvije bolesti neovisno podižu bolnički prijam. Unutar bolnice izgledaju negativno povezane. Potez grafa koji je stvorio vezu jest:",
+    "c": [
+      "Blokiranje lanca",
+      "Otvaranje kolidera (prijam) odabirom hospitaliziranih",
+      "Slučajno dodijeliti bolest",
+      "Sparivanje kvadratnim korijenom"
+    ],
+    "e": "Selekcija po zajedničkom učinku. Povezanost nije u općoj populaciji."
+  },
+  "ma-t13": {
+    "p": "Valjan instrument Z za učinak X na Y ne smije:",
+    "c": [
+      "Utjecati na X",
+      "Imati otvoren put do Y osim kroz X (nema izravnog Z→Y, nema zajedničkog uzroka od Z i Y)",
+      "Biti dodijeljen",
+      "Biti binaran"
+    ],
+    "e": "Isključenje i to da Z nije konfoundiran. Ako Z može doći do Y drugim putem, poluga je onečišćena."
+  },
+  "ma-t14": {
+    "p": "Tretman izgleda koristan u svakoj dobnoj skupini, a štetan u spojenoj tablici. Najprije imenuj:",
+    "c": [
+      "Dedukciju iz dobi",
+      "Simpson: dobna mješavina razlikuje se po tretmanu, a dob također pomiče ishod",
+      "Afirmaciju konsekventa",
+      "Nedostajući ormarić"
+    ],
+    "e": "Težine plus konfounder (ili kolider). Stratificiraj, ili nacrtaj graf, prije nego što vjeruješ rubu."
+  },
+  "ma-t15": {
+    "p": "floor(√N) za N=10^6 jest 1000. Broj uključenih ormarića jest 1000 jer:",
+    "c": [
+      "Milijun je paran",
+      "1000²=10^6, pa su kvadrati 1²..1000² točno otvoren skup",
+      "1000 je prost",
+      "Paran N uvijek daje 500"
+    ],
+    "e": "Formula je broj kvadrata, ne pola broja. Uključi N kad je i sam N kvadrat."
+  },
+  "ma-t16": {
+    "p": "P→Q i Q→P zajedno. Iz ne Q smiješ zaključiti:",
+    "c": [
+      "Q",
+      "Ne P, tollensom na prvoj strelici (a druga za taj korak nije potrebna)",
+      "P",
+      "P ili Q"
+    ],
+    "e": "Kontrapozicija bilo koje strelice dostupna je. Akko su dvije jednosmjerne tvrdnje."
+  },
+  "ma-t17": {
+    "p": "Argument jedinstvenosti „najviše jedan” plus argument postojanja „barem jedan” daje:",
+    "c": [
+      "Ništa",
+      "Točno jedan",
+      "Beskonačno mnogo",
+      "Nijedan"
+    ],
+    "e": "Dvije polovice različiti su poslovi. Zajedno određuju predmet."
+  },
+  "ma-t18": {
+    "p": "n=p²q²=(pq)². τ(n) je neparan jer:",
+    "c": [
+      "p i q su neparni",
+      "Svi eksponenti u n=p²q² parni su, pa je n kvadrat i √n je ponovljeni djelitelj",
+      "τ je uvijek neparan",
+      "q² je paran"
+    ],
+    "e": "τ=(2+1)(2+1)=9, neparan. Test kvadrata na eksponentima bio je dovoljan prije množenja."
+  },
+  "ma-t19": {
+    "p": "Induktivna konjektura „istinita za prvih 10^12 cijelih brojeva” još nije dokaz jer:",
+    "c": [
+      "Veliki brojevi su lažni",
+      "Domena je beskonačna; konačan prefiks ostavlja neprovjerenu preostalu klasu",
+      "Indukcija je nedopuštena",
+      "Protuprimjeri ne mogu postojati nakon 10^12"
+    ],
+    "e": "Skriveni slučaj jest „neki još veći n”. Dedukcija mora zatvoriti tu klasu."
+  },
+  "ma-t20": {
+    "p": "Kontrolirati kolider Z na X→Z←Y, kad se procjenjuje učinak X na Y, pogreška je jer:",
+    "c": [
+      "Z je medijator",
+      "Otvaraš neuzročni put i iskrivljuješ procjenu",
+      "Kolideri uvijek trebaju biti u skupu prilagodbe",
+      "Z je uzrok od X"
+    ],
+    "e": "Prilagodba stražnjih vrata zabranjuje potomke od X koji sjede u koliderima. Uvjetovanje stvara ovisnost."
+  },
+  "ma-t21": {
+    "p": "Protuslovlje: pretpostavi da je √2 racionalan p/q u skraćenom obliku, tada su p i q oba parna. Invarijanta koja puca jest:",
+    "c": [
+      "Zbrajanje",
+      "Skraćeni oblik — javlja se zajednički faktor 2, pa razlomak nije bio skraćen",
+      "Parnost ormarića",
+      "Konfounder po imenu 2"
+    ],
+    "e": "Spust (oba parna → krati 2 → manji par) proturječi minimalnosti zapisa."
+  },
+  "ma-t22": {
+    "p": "E[X+Y]=E[X]+E[Y] primijenjen na indikatorske varijable preklapajućih događaja dopušten je jer:",
+    "c": [
+      "Događaji moraju biti disjunktni",
+      "Linearnost ne traži disjunktnost ni neovisnost",
+      "Indikatori se ne mogu zbrajati",
+      "X mora biti kvadrat"
+    ],
+    "e": "Uključivanje preklapanja već je u zbroju indikatora; uzeti E ne traži disjunktnu razdiobu."
+  },
+  "ma-t23": {
+    "p": "„Legal potpisuje samo ako se odbor sastao.” Ako se odbor nije sastao:",
+    "c": [
+      "Legal još može potpisati",
+      "Legal nije potpisao — sastanak je nužan za potpis",
+      "Odbor se sastao",
+      "Tvrdila se dovoljnost sastanka"
+    ],
+    "e": "Samo-ako stavlja sastanak na nužnu stranu potpisa. Nema sastanka, nema potpisa."
+  },
+  "ma-t24": {
+    "p": "Lanac X→M→Y, nema drugih strelica. X i Y su neovisni uvjetno na M. Ta d-separacija kaže:",
+    "c": [
+      "M je kolider",
+      "Jedini put blokiran je opažanjem medijatora",
+      "X ne uzrokuje Y bezuvjetno",
+      "Prilagodba za M potrebna je za ukupni učinak"
+    ],
+    "e": "Uz dano M, X više ništa ne govori o Y. Bezuvjetno su još ovisni preko lanca."
+  },
+  "ma-t25": {
+    "p": "Na razini skupine „države s više knjižnica imaju višu pismenost, dakle knjižnica uzrokuje pismenost djeteta” riskira:",
+    "c": [
+      "Promašaj ormarića",
+      "Ekološku zabludu, plus konfounder bogatstva i obrazovne politike",
+      "Modus tollens",
+      "Višak jedinstvenosti"
+    ],
+    "e": "Kriva jedinica, i vilica od bogatstva/politike u oba broja. Dvije rupe, jedna parola."
+  },
+  "ma-t26": {
+    "p": "Induktivni korak za „n²−n je paran” može rabiti n i n+1 jer:",
+    "c": [
+      "Kvadrati su uvijek parni",
+      "Parnost od n²−n ovisi o n(n−1), dva uzastopna cijela broja, jedan od njih paran — invarijanta kojoj ne treba dug lanac",
+      "n mora biti prost",
+      "Tvrdnja je egzistencijalna"
+    ],
+    "e": "Ponekad je invarijanta lokalna (dva uzastopna cijela broja) i indukcija je neobavezna. To imenuj najprije."
+  },
+  "ma-t27": {
+    "p": "x−y=2 i 2x−2y=4. U usporedbi s x−y=2 i 2x−2y=5:",
+    "c": [
+      "Oba jedinstvena",
+      "Prvo beskonačno mnogo (ovisno); drugo nijedno (nesuglasno usporedno)",
+      "Oba nijedno",
+      "Oba jedinstvena u (2, 0)"
+    ],
+    "e": "Isti smjer, podudarna konstanta nasuprot nepodudarnoj konstanti. Ovisnost nasuprot protuslovlju."
+  },
+  "ma-t28": {
+    "p": "Neprijateljski čitatelj uzročne tvrdnje treba, redom, pokušati:",
+    "c": [
+      "Šalu, pa anketu",
+      "Obrnutu uzročnost, vilicu konfoundera, selekciju/kolider, zatim nedostajuću intervenciju",
+      "Samo broj ormarića",
+      "Afirmaciju antecedenta"
+    ],
+    "e": "Ta četiri ponovno otvaraju većinu opažajnih strelica. Ako sva padnu, tvrdnja ima posla iza sebe."
+  },
+  "ma-t29": {
+    "p": "Zašto test eksponenata pobjeđuje nabrajanje djelitelja za n=2^10?",
+    "c": [
+      "Nabrajanje je nemoguće",
+      "τ=11, neparan, uključen — 2^10=(2^5)² je kvadrat; eksponenti su to već rekli bez pisanja 11 imena",
+      "2^10 je prost",
+      "Parni eksponenti čine τ parnim"
+    ],
+    "e": "Načelo: svi eksponenti parni ⇔ kvadrat ⇔ neparan τ. Nabrajanje je primjer."
+  },
+  "ma-t30": {
+    "p": "Znaš da je napredni prepis dokaza ili grafa gotov kad:",
+    "c": [
+      "Dulji je",
+      "Čitatelj plaćen da ga slomi ne može naći drugo rješenje, drugu strelicu ni klasu koju nisi pokrio",
+      "Rabi više simbola",
+      "Izbjegava imenovati invarijantu"
+    ],
+    "e": "Neprijateljsko čitanje jest ispit. Postojanje, jedinstvenost, slučajevi i uzročna slika moraju ga preživjeti."
+  }
+}
